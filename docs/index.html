@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>キーワードニュース</title>
+<meta name="description" content="登録したキーワードのニュースを日本語・英語で集めて、AIの今日のまとめと一緒に読めるニュースリーダー。">
+<meta name="theme-color" content="#0b1f4b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ニュース">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 通信社の速報端末のように落ち着いて速い。主役は見出し、飾りは最小限
+   IDEA: キーワードごとの「チャンネル」を切り替えて読むニュースワイヤー
+   PICTURE: 記事リストそのもの。上に今日のまとめを紙面のリードのように置く
+   COLOUR and TYPE: オックスフォードブルーの帯、白い紙面、マゼンタは未読とお気に入りだけ。Red Hat Display/Text＋日本語はシステム書体
+   LAYOUT: 帯（タイトル・更新・キーワード）→ 絞り込み → まとめ → 日付ごとの記事。最大幅 880px、スマホは1列 */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#070f26);--panel:light-dark(#f3f5f9,#0e1a3b);--line:light-dark(#dfe3eb,#1f2c52);
+  --ink:light-dark(#0b1530,#e9edf6);--mute:light-dark(#56607a,#9aa6c2);--band:#0b1f4b;--accent:light-dark(#e0115f,#ff4f8b);
+  --fd:"Red Hat Display","Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;--ft:"Red Hat Text","Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--ft);overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:880px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left))}
+.band{background:var(--band);color:#fff;padding-top:max(18px,env(safe-area-inset-top))}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:700 clamp(24px,5vw,34px)/1.1 var(--fd);margin:0;letter-spacing:.01em}
+.upd{margin:4px 0 0;font-size:14px;color:#b9c4e0}
+.actions{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-weight:500}
+.btn svg{width:18px;height:18px}
+.band .btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);color:#fff}
+.band .btn:hover{background:rgba(255,255,255,.18)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn[disabled]{opacity:.5;cursor:default}
+.spin svg{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-top:16px;padding-bottom:14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;cursor:pointer;white-space:nowrap;font-weight:500}
+.chip .c{display:inline-block;width:9px;height:9px;border-radius:50%}
+.chip .n{font-size:13px;min-width:22px;padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.16);text-align:center}
+.chip[aria-pressed=true]{background:#fff;color:#0b1f4b;border-color:#fff}
+.chip[aria-pressed=true] .n{background:#e0115f;color:#fff}
+main{padding-bottom:48px}
+.notice{margin:16px 0 0;padding:14px 16px;border-radius:12px;background:var(--panel);color:var(--ink)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{min-height:44px;padding:0 14px;border:0;background:transparent;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.tog{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--accent)}
+#q{flex:1 1 200px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px}
+#digest:empty{display:none}
+.dg{margin-top:20px;padding:18px 20px;border-radius:14px;background:var(--panel)}
+.dg h2{font:700 18px/1.3 var(--fd);margin:0}
+.dg .dmeta{font-size:13px;color:var(--mute);margin:2px 0 10px}
+.dg .lead{font-weight:700;margin:0 0 6px}
+.dg ul{margin:0;padding-left:1.2em}.dg li{margin:3px 0}
+.dg details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.dg summary{cursor:pointer;color:var(--mute);min-height:32px}
+.dg .past{margin-top:10px}.dg .past h3{font-size:14px;margin:12px 0 4px;color:var(--mute)}
+.dgall{display:grid;gap:2px}
+.dgrow{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:baseline;text-align:left;border:0;background:transparent;padding:8px 0;cursor:pointer;border-top:1px solid var(--line)}
+.dgrow:first-of-type{border-top:0}
+.dgrow b{white-space:nowrap}
+.hint{font-size:14px;color:var(--mute)}
+.listhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:26px}
+.listhead h2{font:700 20px/1.2 var(--fd);margin:0}
+.link{border:0;background:none;color:var(--mute);text-decoration:underline;cursor:pointer;min-height:44px;padding:0}
+.day{font-size:14px;font-weight:700;color:var(--mute);margin:22px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.art{display:grid;grid-template-columns:1fr 44px;gap:2px 8px;padding:14px 0;border-bottom:1px solid var(--line)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:13px;color:var(--mute)}
+.meta .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.art.read .dot{visibility:hidden}
+.meta .src{font-weight:700;color:var(--ink)}
+.meta time,.meta .ago{white-space:nowrap}
+.lg{font-size:11px;font-weight:700;padding:0 6px;border:1px solid var(--line);border-radius:4px}
+.tag{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}.tag i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.t{grid-column:1;font-size:17px;font-weight:700;line-height:1.45;text-decoration:none;overflow-wrap:anywhere}
+.t:hover{text-decoration:underline}
+.art.read .t{font-weight:500;color:var(--mute)}
+.sum{grid-column:1;margin:2px 0 0;font-size:14px;color:var(--mute)}
+.star{grid-column:2;grid-row:1/span 3;align-self:start;width:44px;height:44px;border:0;background:none;color:var(--mute);cursor:pointer;border-radius:10px}
+.star svg{width:22px;height:22px}
+.star[aria-pressed=true]{color:var(--accent)}.star[aria-pressed=true] path{fill:currentColor}
+.empty{padding:40px 0;text-align:center;color:var(--mute)}
+#more{width:100%;justify-content:center;margin-top:16px}
+footer{border-top:1px solid var(--line);padding:20px 0 calc(28px + env(safe-area-inset-bottom));font-size:13px;color:var(--mute)}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);max-width:min(92vw,520px);padding:12px 18px;border-radius:12px;background:var(--ink);color:var(--bg);font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.on{opacity:1}
+dialog{width:min(720px,100vw);max-height:min(92vh,100dvh);padding:0;border:0;border-radius:16px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(5,10,30,.55)}
+.dlg{padding:20px}
+.dlghead{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dlghead h2{font:700 24px/1.2 var(--fd);margin:0}
+.x{width:44px;height:44px;border:0;border-radius:10px;background:var(--panel);font-size:22px;cursor:pointer}
+.dlg section{margin-top:22px}
+.dlg h3{font-size:16px;margin:0 0 8px}
+.rows{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:12px}
+.rows li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;padding:10px 12px;border-top:1px solid var(--line)}
+.rows li:first-child{border-top:0}
+.rows .sub{font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.rows .del{grid-column:2;grid-row:1/span 2;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);cursor:pointer;font-size:14px}
+.form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px;align-items:end}
+.form label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.form input,.form select{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px;color:var(--ink)}
+.form .btn{grid-column:1/-1;justify-content:center}
+.msg{min-height:1.5em;margin:16px 0 0;font-weight:500}
+.msg.err{color:var(--accent)}
+.dlgfoot{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:12px}
+@media(max-width:600px){.form{grid-template-columns:minmax(0,1fr)}.tools .seg{flex:1 1 auto}.seg button{flex:1}#q{flex-basis:100%}.dlg{padding:16px}}
+@media(prefers-reduced-motion:reduce){.spin svg{animation:none}#toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap top">
+    <div>
+      <h1>キーワードニュース</h1>
+      <p id="updated" class="upd">読み込み中…</p>
+    </div>
+    <div class="actions">
+      <button id="refreshBtn" class="btn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg><span>更新</span></button>
+      <button id="settingsBtn" class="btn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>設定</span></button>
+    </div>
+  </div>
+  <nav class="wrap chips" id="chips" aria-label="キーワード"></nav>
+</header>
+
+<main class="wrap">
+  <p id="notice" class="notice" hidden></p>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="言語">
+      <button type="button" data-lang="all">すべて</button><button type="button" data-lang="ja">日本語</button><button type="button" data-lang="en">英語</button>
+    </div>
+    <label class="tog"><input type="checkbox" id="unreadOnly">未読のみ</label>
+    <input id="q" type="search" placeholder="記事を検索" aria-label="記事を検索" autocomplete="off">
+  </div>
+  <section id="digest" aria-label="今日のまとめ"></section>
+  <div class="listhead"><h2 id="listTitle">記事</h2><button id="markAll" class="link" type="button">表示中をすべて既読に</button></div>
+  <div id="list"></div>
+  <button id="more" class="btn" type="button" hidden>もっと見る</button>
+</main>
+
+<footer><div class="wrap">ニュースはGoogleニュースと登録したサイトのRSSから1時間ごとに集めています。既読とお気に入りは、この端末のブラウザにだけ保存されます。</div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <div class="dlg">
+    <div class="dlghead"><h2 id="dlgTitle">設定</h2><button type="button" class="x" id="dlgClose" aria-label="閉じる">×</button></div>
+    <section>
+      <h3>キーワード</h3>
+      <ul id="kwList" class="rows"></ul>
+      <div class="form">
+        <label>表示名<input id="kwLabel" placeholder="例：トヨタ"></label>
+        <label>日本語の検索語<input id="kwJa" placeholder="例：トヨタ"></label>
+        <label>英語の検索語<input id="kwEn" placeholder="例：Toyota"></label>
+        <button type="button" class="btn" id="kwAdd">キーワードを追加</button>
+      </div>
+      <p class="hint">「A OR B」と書くと、どちらかを含むニュースを探します。英語の検索語を空にすると、英語のニュースは集めません。</p>
+    </section>
+    <section>
+      <h3>必ずチェックするサイト（RSS）</h3>
+      <ul id="siteList" class="rows"></ul>
+      <div class="form">
+        <label>サイト名<input id="stName" placeholder="例：ITmedia"></label>
+        <label>RSSのURL<input id="stUrl" type="url" placeholder="https://…" inputmode="url"></label>
+        <label>言語<select id="stLang"><option value="ja">日本語</option><option value="en">英語</option></select></label>
+        <button type="button" class="btn" id="stAdd">サイトを追加</button>
+      </div>
+      <p class="hint">登録したサイトの記事のうち、キーワードを含むものだけが一覧に入ります。</p>
+    </section>
+    <section>
+      <h3>GitHubへの保存</h3>
+      <p class="hint">変更はGitHubに保存すると反映されます（数分後にニュースを集め直します）。保存と「今すぐ更新」には、このリポジトリに書き込めるトークンが必要です。トークンはこの端末のブラウザにだけ保存されます。</p>
+      <div class="form">
+        <label>ユーザー名<input id="ghOwner" autocomplete="off" autocapitalize="off"></label>
+        <label>リポジトリ名<input id="ghRepo" autocomplete="off" autocapitalize="off"></label>
+        <label>トークン<input id="ghToken" type="password" autocomplete="off"></label>
+      </div>
+      <p class="hint"><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">トークンを作る</a>（対象はこのリポジトリだけ、権限は Contents と Actions を「Read and write」）。<span id="editLink"></span></p>
+    </section>
+    <p id="saveMsg" class="msg" role="status"></p>
+    <div class="dlgfoot"><button type="button" class="btn" id="discard">変更を取り消す</button><button type="button" class="btn primary" id="save">GitHubに保存</button></div>
+  </div>
+</dialog>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '#';
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+const COLORS = ['#e0115f','#2563d6','#138a7e','#b07812','#7044c9','#d93a22'];
+const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
+
+const host = location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] : '';
+const prefs = store.get('kn.prefs', {});
+const S = {
+  cfg: { keywords: [], sites: [], settings: {} }, news: { articles: [] }, digests: { items: [] },
+  loaded: false, newsMissing: false, lastLoad: 0,
+  k: prefs.k || 'all', lang: prefs.lang || 'all', unread: !!prefs.unread, q: '', limit: 60,
+  read: new Set(store.get('kn.read', [])), fav: store.get('kn.fav', {}),
+  gh: Object.assign({ owner: host, repo: host ? (location.pathname.split('/')[1] || host + '.github.io') : '', token: '' }, store.get('kn.gh', {})),
+  draft: null
+};
+const savePrefs = () => store.set('kn.prefs', { k: S.k, lang: S.lang, unread: S.unread });
+const saveRead = () => store.set('kn.read', [...S.read].slice(-6000));
+const saveFav = () => store.set('kn.fav', S.fav);
+
+function toast(text) {
+  const t = $('#toast'); t.textContent = text; t.classList.add('on');
+  clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 4200);
+}
+
+async function getJSON(u) {
+  const r = await fetch(u + '?t=' + Date.now(), { cache: 'no-store' });
+  if (!r.ok) throw new Error(String(r.status));
+  return r.json();
+}
+async function load() {
+  const [c, n, d] = await Promise.allSettled([getJSON('config.json'), getJSON('data/news.json'), getJSON('data/digests.json')]);
+  if (c.status === 'fulfilled') S.cfg = c.value;
+  if (n.status === 'fulfilled') S.news = n.value;
+  if (d.status === 'fulfilled') S.digests = d.value;
+  S.newsMissing = n.status !== 'fulfilled' && !S.news.articles.length;
+  S.loaded = true; S.lastLoad = Date.now();
+  if (S.k !== 'all' && S.k !== 'fav' && !S.cfg.keywords.some(k => k.id === S.k)) S.k = 'all';
+  render();
+}
+
+const kwInfo = id => { const i = S.cfg.keywords.findIndex(k => k.id === id); return i < 0 ? null : { ...S.cfg.keywords[i], color: COLORS[i % COLORS.length] }; };
+const pad = n => String(n).padStart(2, '0');
+const dayKey = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const hm = d => pad(d.getHours()) + ':' + pad(d.getMinutes());
+const WD = '日月火水木金土';
+const mdw = d => `${d.getMonth() + 1}月${d.getDate()}日（${WD[d.getDay()]}）`;
+function ago(d) {
+  const m = Math.round((Date.now() - d) / 60000);
+  if (m < 1) return 'たった今';
+  if (m < 60) return m + '分前';
+  if (m < 60 * 24) return Math.floor(m / 60) + '時間前';
+  return Math.floor(m / 1440) + '日前';
+}
+
+function render() { renderHeader(); renderChips(); renderTools(); renderDigest(); renderList(); }
+
+function renderHeader() {
+  const u = S.news.updated ? new Date(S.news.updated) : null;
+  let t = u ? `最終更新 ${mdw(u)} ${hm(u)}（${ago(u)}）` : (S.loaded ? 'まだニュースがありません' : '読み込み中…');
+  if (S.news.errors && S.news.errors.length) t += `・取得できなかった情報源 ${S.news.errors.length}件`;
+  $('#updated').textContent = t;
+  $('#updated').title = (S.news.errors || []).join('\n');
+  const nt = $('#notice');
+  nt.hidden = !S.newsMissing;
+  nt.textContent = 'まだニュースがありません。GitHubで最初の取得が終わると、ここに表示されます（数分かかります）。';
+}
+
+function unreadCount(id) {
+  return S.news.articles.filter(a => (id === 'all' || a.kw.includes(id)) && !S.read.has(a.id)).length;
+}
+function renderChips() {
+  const chips = [{ id: 'all', label: 'すべて', n: unreadCount('all') }]
+    .concat(S.cfg.keywords.map((k, i) => ({ id: k.id, label: k.label, n: unreadCount(k.id), color: COLORS[i % COLORS.length] })))
+    .concat([{ id: 'fav', label: 'お気に入り', n: Object.keys(S.fav).length }]);
+  $('#chips').innerHTML = chips.map(c => `<button type="button" class="chip" data-k="${esc(c.id)}" aria-pressed="${c.id === S.k}">` +
+    (c.color ? `<span class="c" style="background:${c.color}"></span>` : '') + `${esc(c.label)}<span class="n">${c.n}</span></button>`).join('');
+}
+function renderTools() {
+  document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === S.lang)));
+  $('#unreadOnly').checked = S.unread;
+  $('#unreadOnly').disabled = S.k === 'fav';
+}
+
+function digestBody(text) {
+  const lines = String(text || '').split(/\n+/).map(s => s.trim()).filter(Boolean);
+  const out = []; let ul = [];
+  const flush = () => { if (ul.length) { out.push('<ul>' + ul.join('') + '</ul>'); ul = []; } };
+  lines.forEach((l, i) => {
+    if (/^[・\-•*]/.test(l)) ul.push('<li>' + esc(l.replace(/^[・\-•*]\s*/, '')) + '</li>');
+    else { flush(); out.push(`<p class="${i === 0 ? 'lead' : ''}">${esc(l)}</p>`); }
+  });
+  flush();
+  return out.join('');
+}
+function todayJST() { return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date()); }
+function dateLabel(s) { const [y, m, d] = s.split('-').map(Number); return mdw(new Date(y, m - 1, d)); }
+function renderDigest() {
+  const el = $('#digest'); const items = S.digests.items || [];
+  if (S.k === 'fav' || !S.loaded) { el.innerHTML = ''; return; }
+  const today = todayJST();
+  if (S.k === 'all') {
+    const rows = S.cfg.keywords.map(k => items.find(d => d.kw === k.id && d.date === today)).filter(Boolean);
+    if (!rows.length) { el.innerHTML = ''; return; }
+    el.innerHTML = `<div class="dg"><h2>今日のまとめ</h2><p class="dmeta">${esc(dateLabel(today))}・AIが見出しからまとめたものです</p><div class="dgall">` +
+      rows.map(d => { const k = kwInfo(d.kw); const lead = String(d.text).split('\n')[0];
+        return `<button type="button" class="dgrow" data-k="${esc(d.kw)}"><b><span class="tag"><i style="background:${k ? k.color : '#888'}"></i>${esc(k ? k.label : d.label)}</span></b><span>${esc(lead)}</span></button>`; }).join('') +
+      '</div></div>';
+    return;
+  }
+  const mine = items.filter(d => d.kw === S.k).sort((a, b) => b.date.localeCompare(a.date));
+  if (!mine.length) {
+    el.innerHTML = `<div class="dg"><h2>今日のまとめ</h2><p class="hint" style="margin:6px 0 0">毎朝7時ごろ、AIがこのキーワードの24時間分のニュースをまとめます。</p></div>`;
+    return;
+  }
+  const [cur, ...past] = mine;
+  const created = cur.created ? hm(new Date(cur.created)) + '作成・' : '';
+  el.innerHTML = `<div class="dg"><h2>${cur.date === today ? '今日のまとめ' : esc(dateLabel(cur.date)) + 'のまとめ'}</h2>` +
+    `<p class="dmeta">${esc(dateLabel(cur.date))} ${esc(created)}記事${Number(cur.count) || 0}件から・AIが見出しからまとめたものです</p>${digestBody(cur.text)}` +
+    (past.length ? `<details><summary>過去のまとめ（${past.length}日分）</summary><div class="past">` +
+      past.map(d => `<h3>${esc(dateLabel(d.date))}</h3>${digestBody(d.text)}`).join('') + '</div></details>' : '') + '</div>';
+}
+
+function currentList() {
+  let arr = S.k === 'fav'
+    ? Object.values(S.fav).sort((a, b) => String(b.savedAt).localeCompare(String(a.savedAt)))
+    : S.news.articles.filter(a => S.k === 'all' || a.kw.includes(S.k));
+  if (S.lang !== 'all') arr = arr.filter(a => a.lang === S.lang);
+  if (S.unread && S.k !== 'fav') arr = arr.filter(a => !S.read.has(a.id));
+  if (S.q) { const q = S.q.toLowerCase(); arr = arr.filter(a => (a.title + ' ' + a.source + ' ' + (a.summary || '')).toLowerCase().includes(q)); }
+  return arr;
+}
+function rowHTML(a) {
+  const d = new Date(a.published); const read = S.read.has(a.id); const fav = !!S.fav[a.id];
+  const tags = S.k === 'all' || S.k === 'fav' ? (a.kw || []).map(kwInfo).filter(Boolean)
+    .map(k => `<span class="tag"><i style="background:${k.color}"></i>${esc(k.label)}</span>`).join('') : '';
+  return `<article class="art${read ? ' read' : ''}" data-id="${esc(a.id)}">` +
+    `<div class="meta"><span class="dot" aria-hidden="true"></span><span class="src">${esc(a.source)}</span>` +
+    `<time datetime="${esc(a.published)}">${hm(d)}</time><span class="ago">${ago(d)}</span>` +
+    `<span class="lg">${a.lang === 'en' ? 'EN' : 'JP'}</span>${tags}</div>` +
+    `<a class="t" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a>` +
+    (a.summary ? `<p class="sum">${esc(a.summary)}</p>` : '') +
+    `<button type="button" class="star" aria-pressed="${fav}" aria-label="${fav ? 'お気に入りから外す' : 'お気に入りに追加'}">${STAR}</button></article>`;
+}
+function renderList() {
+  const k = kwInfo(S.k);
+  $('#listTitle').textContent = S.k === 'fav' ? 'お気に入り' : k ? k.label + 'の記事' : 'すべての記事';
+  $('#markAll').hidden = S.k === 'fav';
+  if (!S.loaded) { $('#list').innerHTML = '<p class="empty">読み込み中…</p>'; $('#more').hidden = true; return; }
+  const arr = currentList();
+  if (!arr.length) {
+    const msg = S.k === 'fav' ? '星を付けた記事がここに表示されます。' : S.q || S.unread || S.lang !== 'all' ? '条件に合う記事はありません。' : 'まだ記事がありません。';
+    $('#list').innerHTML = `<p class="empty">${msg}</p>`; $('#more').hidden = true; return;
+  }
+  const today = dayKey(new Date()); const y = new Date(); y.setDate(y.getDate() - 1); const yest = dayKey(y);
+  let html = '', last = '';
+  arr.slice(0, S.limit).forEach(a => {
+    const d = new Date(a.published); const key = dayKey(d);
+    if (key !== last) { html += `<h3 class="day">${key === today ? '今日 ' : key === yest ? '昨日 ' : ''}${mdw(d)}</h3>`; last = key; }
+    html += rowHTML(a);
+  });
+  $('#list').innerHTML = html;
+  $('#more').hidden = arr.length <= S.limit;
+  $('#more').textContent = `もっと見る（残り${arr.length - S.limit}件）`;
+}
+
+/* ---------- 操作 ---------- */
+$('#chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  S.k = b.dataset.k; S.limit = 60; savePrefs(); render();
+  b.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+});
+$('#digest').addEventListener('click', e => {
+  const b = e.target.closest('.dgrow'); if (!b) return;
+  S.k = b.dataset.k; S.limit = 60; savePrefs(); render(); window.scrollTo({ top: 0 });
+});
+document.querySelector('.seg').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  S.lang = b.dataset.lang; S.limit = 60; savePrefs(); renderTools(); renderList();
+});
+$('#unreadOnly').addEventListener('change', e => { S.unread = e.target.checked; S.limit = 60; savePrefs(); renderList(); });
+$('#q').addEventListener('input', e => { S.q = e.target.value.trim(); S.limit = 60; renderList(); });
+$('#more').addEventListener('click', () => { S.limit += 60; renderList(); });
+$('#markAll').addEventListener('click', () => {
+  const arr = currentList(); if (!arr.length) return;
+  arr.forEach(a => S.read.add(a.id)); saveRead(); render(); toast(`${arr.length}件を既読にしました`);
+});
+function findArticle(id) { return S.news.articles.find(a => a.id === id) || S.fav[id]; }
+function markRead(id, row) { if (S.read.has(id)) return; S.read.add(id); saveRead(); row.classList.add('read'); renderChips(); }
+$('#list').addEventListener('click', e => {
+  const row = e.target.closest('.art'); if (!row) return;
+  const id = row.dataset.id;
+  if (e.target.closest('.t')) { markRead(id, row); return; }
+  const star = e.target.closest('.star'); if (!star) return;
+  if (S.fav[id]) delete S.fav[id];
+  else { const a = findArticle(id); if (!a) return; S.fav[id] = { id: a.id, kw: a.kw, title: a.title, link: a.link, source: a.source, lang: a.lang, published: a.published, summary: a.summary || '', savedAt: new Date().toISOString() }; }
+  saveFav();
+  const on = !!S.fav[id]; star.setAttribute('aria-pressed', String(on)); star.setAttribute('aria-label', on ? 'お気に入りから外す' : 'お気に入りに追加');
+  renderChips(); if (S.k === 'fav') renderList();
+});
+$('#list').addEventListener('auxclick', e => { const row = e.target.closest('.art'); if (row && e.target.closest('.t')) markRead(row.dataset.id, row); });
+
+/* ---------- GitHub ---------- */
+const repoPath = () => `/repos/${encodeURIComponent(S.gh.owner)}/${encodeURIComponent(S.gh.repo)}`;
+async function gh(path, opt = {}) {
+  const headers = { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + S.gh.token, 'X-GitHub-Api-Version': '2022-11-28' };
+  if (opt.body) headers['Content-Type'] = 'application/json';
+  const r = await fetch('https://api.github.com' + path, { ...opt, headers });
+  if (!r.ok) { const err = new Error('GitHub ' + r.status); err.status = r.status; throw err; }
+  return r.status === 204 ? null : r.json();
+}
+function ghError(e) {
+  if (e.status === 401) return 'トークンが正しくないか、期限が切れています。';
+  if (e.status === 403 || e.status === 404) return 'トークンの権限が足りないか、ユーザー名・リポジトリ名が違います。';
+  if (e.status === 409 || e.status === 422) return 'GitHub側の内容と食い違いました。少し待ってもう一度保存してください。';
+  return 'GitHubと通信できませんでした。時間をおいてもう一度お試しください。';
+}
+const b64 = s => { let t = ''; for (const x of new TextEncoder().encode(s)) t += String.fromCharCode(x); return btoa(t); };
+const ready = () => S.gh.owner && S.gh.repo && S.gh.token;
+
+let polling = null;
+$('#refreshBtn').addEventListener('click', async () => {
+  const btn = $('#refreshBtn');
+  if (!ready()) { await load(); toast('最新のデータを読み込みました'); return; }
+  btn.disabled = true; btn.classList.add('spin');
+  try {
+    await gh(repoPath() + '/actions/workflows/fetch-news.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main' }) });
+    toast('ニュースの取得を始めました。2〜3分で反映されます');
+    const before = S.news.updated; let n = 0;
+    clearInterval(polling);
+    polling = setInterval(async () => {
+      n++; await load();
+      if (S.news.updated !== before || n >= 12) {
+        clearInterval(polling); btn.disabled = false; btn.classList.remove('spin');
+        toast(S.news.updated !== before ? '最新のニュースに更新しました' : 'まだ反映されていません。少し後でもう一度開いてください');
+      }
+    }, 30000);
+  } catch (e) { btn.disabled = false; btn.classList.remove('spin'); toast(ghError(e)); }
+});
+
+/* ---------- 設定 ---------- */
+const dlg = $('#dlg');
+const clone = o => JSON.parse(JSON.stringify(o));
+const dirty = () => JSON.stringify(S.draft) !== JSON.stringify(S.cfg);
+function setMsg(t, err) { const m = $('#saveMsg'); m.textContent = t; m.classList.toggle('err', !!err); }
+function renderSettings() {
+  const d = S.draft;
+  $('#kwList').innerHTML = d.keywords.length ? d.keywords.map((k, i) =>
+    `<li><span><b>${esc(k.label)}</b></span><span class="sub">日本語：${esc(k.ja || '（なし）')}／英語：${esc(k.en || '（なし）')}</span>` +
+    `<button type="button" class="del" data-kw="${i}" aria-label="${esc(k.label)}を削除">削除</button></li>`).join('') : '<li><span class="sub">キーワードがありません</span></li>';
+  $('#siteList').innerHTML = d.sites.length ? d.sites.map((s, i) =>
+    `<li><span><b>${esc(s.name)}</b>（${s.lang === 'ja' ? '日本語' : '英語'}）</span><span class="sub">${esc(s.url)}</span>` +
+    `<button type="button" class="del" data-st="${i}" aria-label="${esc(s.name)}を削除">削除</button></li>`).join('') : '<li><span class="sub">サイトがありません</span></li>';
+  $('#ghOwner').value = S.gh.owner || ''; $('#ghRepo').value = S.gh.repo || ''; $('#ghToken').value = S.gh.token || '';
+  const edit = S.gh.owner && S.gh.repo ? `https://github.com/${encodeURIComponent(S.gh.owner)}/${encodeURIComponent(S.gh.repo)}/edit/main/docs/config.json` : '';
+  $('#editLink').innerHTML = edit ? ` トークンを使わない場合は、<a href="${esc(edit)}" target="_blank" rel="noopener">GitHubで設定ファイルを直接編集</a>できます。` : '';
+  $('#save').disabled = !dirty(); $('#discard').disabled = !dirty();
+}
+$('#settingsBtn').addEventListener('click', () => {
+  S.draft = clone({ keywords: [], sites: [], settings: {}, ...S.cfg }); setMsg(''); renderSettings();
+  if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+});
+$('#dlgClose').addEventListener('click', () => dlg.close());
+function slug(s) { return String(s).toLowerCase().replace(/"/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 30); }
+$('#kwAdd').addEventListener('click', () => {
+  const label = $('#kwLabel').value.trim(), ja = $('#kwJa').value.trim(), en = $('#kwEn').value.trim();
+  if (!label) return setMsg('表示名を入力してください。', true);
+  if (!ja && !en) return setMsg('日本語か英語の検索語を、少なくとも1つ入力してください。', true);
+  if (S.draft.keywords.some(k => k.label === label)) return setMsg('同じ表示名のキーワードがすでにあります。', true);
+  let id = slug(en) || slug(label) || 'kw'; const base = id; let n = 2;
+  while (S.draft.keywords.some(k => k.id === id) || id === 'all' || id === 'fav') id = base + '-' + n++;
+  S.draft.keywords.push({ id, label, ja, en });
+  $('#kwLabel').value = $('#kwJa').value = $('#kwEn').value = '';
+  setMsg(`「${label}」を追加しました。GitHubに保存すると反映されます。`); renderSettings();
+});
+$('#stAdd').addEventListener('click', () => {
+  const name = $('#stName').value.trim(), url = $('#stUrl').value.trim(), lang = $('#stLang').value;
+  if (!name) return setMsg('サイト名を入力してください。', true);
+  if (!/^https?:\/\/\S+$/i.test(url)) return setMsg('RSSのURLは https:// から始まる形で入力してください。', true);
+  if (S.draft.sites.some(s => s.url === url)) return setMsg('同じURLのサイトがすでにあります。', true);
+  S.draft.sites.push({ name, url, lang });
+  $('#stName').value = $('#stUrl').value = '';
+  setMsg(`「${name}」を追加しました。GitHubに保存すると反映されます。`); renderSettings();
+});
+dlg.addEventListener('click', e => {
+  const b = e.target.closest('.del'); if (!b) return;
+  if (b.dataset.kw) S.draft.keywords.splice(Number(b.dataset.kw), 1);
+  if (b.dataset.st) S.draft.sites.splice(Number(b.dataset.st), 1);
+  setMsg('削除しました。GitHubに保存すると反映されます（「変更を取り消す」で元に戻せます）。'); renderSettings();
+});
+['ghOwner', 'ghRepo', 'ghToken'].forEach(id => $('#' + id).addEventListener('change', () => {
+  S.gh = { owner: $('#ghOwner').value.trim(), repo: $('#ghRepo').value.trim(), token: $('#ghToken').value.trim() };
+  store.set('kn.gh', S.gh); renderSettings();
+}));
+$('#discard').addEventListener('click', () => { S.draft = clone(S.cfg); setMsg('変更を取り消しました。'); renderSettings(); });
+$('#save').addEventListener('click', async () => {
+  if (!ready()) return setMsg('保存するには、ユーザー名・リポジトリ名・トークンを入力してください。', true);
+  const btn = $('#save'); btn.disabled = true; setMsg('保存しています…');
+  try {
+    const path = repoPath() + '/contents/docs/config.json';
+    const cur = await gh(path + '?ref=main');
+    await gh(path, { method: 'PUT', body: JSON.stringify({ message: 'キーワード設定を更新', branch: 'main', sha: cur.sha, content: b64(JSON.stringify(S.draft, null, 2) + '\n') }) });
+    S.cfg = clone(S.draft); render(); renderSettings();
+    setMsg('保存しました。数分後に新しい設定でニュースが集め直されます。');
+  } catch (e) { setMsg(ghError(e), true); btn.disabled = false; }
+});
+
+/* ---------- 起動 ---------- */
+render();
+load();
+setInterval(() => { if (document.visibilityState === 'visible') load(); }, 10 * 60 * 1000);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - S.lastLoad > 3 * 60 * 1000) load(); });
+}
+</script>
+</body>
+</html>

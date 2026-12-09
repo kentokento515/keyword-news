@@ -1,0 +1,20 @@
+{
+  "keywords": [
+    { "id": "tesla", "label": "テスラ", "ja": "テスラ", "en": "Tesla" },
+    { "id": "spacex", "label": "SpaceX", "ja": "スペースX OR SpaceX", "en": "SpaceX" },
+    { "id": "musk", "label": "イーロン・マスク", "ja": "イーロン・マスク", "en": "\"Elon Musk\"", "match": ["マスク氏", "Musk"] }
+  ],
+  "sites": [
+    { "name": "Teslarati", "url": "https://www.teslarati.com/feed/", "lang": "en" },
+    { "name": "Electrek", "url": "https://electrek.co/feed/", "lang": "en" },
+    { "name": "Spaceflight Now", "url": "https://spaceflightnow.com/feed/", "lang": "en" },
+    { "name": "sorae", "url": "https://sorae.info/feed", "lang": "ja" }
+  ],
+  "exclude": ["株価・株式情報", "株価チャート", "stock price today"],
+  "settings": {
+    "digestHourJST": 7,
+    "keepDays": 7,
+    "maxPerKeyword": 200,
+    "model": "gemini-3.5-flash-lite"
+  }
+}
