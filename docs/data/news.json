@@ -1,7 +1,126 @@
 {
- "updated": "2026-12-16T02:46:25Z",
- "errors": [],
+ "updated": "2026-12-16T03:43:50Z",
+ "errors": [
+  "sorae: mismatched tag: line 93, column 2"
+ ],
  "articles": [
+  {
+   "id": "d288f98684e2bc7d",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX says 'small fire' at Massey site extinguished",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnZWREJ0RE54Q3ptNHBaTldkMmFIU09zX2pBSFk3bnN0WWdEc1pnTjlpRjQ5a1ktNFF0d1MwcGxldGtaVk90Y3dTZGlTekg5U1dMTkNQYk1aVzhBYml5TzZpNjcxd2tzVVVUa2lVWFVGd3gzeENGRUt3UUNyVHBmMXFiMmphVmFpdzZQZHRSZlltd25sTlhZa2xHVlJSZw?oc=5",
+   "source": "Breakingthenews.net",
+   "lang": "en",
+   "published": "2026-12-16T03:29:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
+  {
+   "id": "e6563d57acc6ed06",
+   "kw": [
+    "spacex"
+   ],
+   "title": "ライアン・フルニエ：SpaceXのテキサス拠点で火災が発生したとの報道",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb2xnVC14Vk5URmxwRGRHQl9pWVhXXzEzbDNBZEhWRkJabTFaV3BpLVBpX04tY3lReGNLaFhTc05YLW9RNnZOVW9Wb2FrSTc0bXRzeDZRcDltV29HbE9SOTVZRTBKNmZLajl5MlVhSmt3YXdqOTV1ZXprOVN3QkVwQ21SUlpvVTJuUEpuZ3ZLZw?oc=5",
+   "source": "Traders Union",
+   "lang": "ja",
+   "published": "2026-12-16T03:26:23Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
+  {
+   "id": "54b91316cff558fd",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX reports small fire at Starbase test site in Texas, none injured",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnBtMzByLUtEeUl5eDZ1NURRUlgxeFdOdEJqUldSNDVZVDlkbEFUNkpneUE4aHU4bW1INHRkNnliZF96SFBsZW9IV01EY1BBbWVWeDY4bnN1M0wxaDJnalY0YkZqWVBFcFNBaWEtamd2dTVVU05QcTJuN042RGpoMjdlRFJXNkpFdzhQOHV3YjFoS1p3WjRGaXF5cXpCSzg1Z3JwNzRuR2NsTXhhRjBhUnYwUVpzQlQyRURzc0g1MA?oc=5",
+   "source": "Reuters",
+   "lang": "en",
+   "published": "2026-12-16T03:16:33Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
+  {
+   "id": "33ac394e5c97c735",
+   "kw": [
+    "spacex"
+   ],
+   "title": "スペースXが「スターシップ」第16回飛行試験を日本時間12月21日にも実施予定 初の全段キャッチへ",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFY0U2T01aRnZadTNiUURpcERWNV9tUktNUHV3aHpUQ1RYUDJIX1RjRjZXX3YtMmd4Yi1VTjJsc25rNVFNMXRZSEFSdUJsVEgxZk5lWXRodnFUVmIyWkHSAWNBVV95cUxPNDBCTURnU1JvVVVsVGtkU3RlNWtBbFNkWFc3bUtYOEV4cHRjN3NJaXZ4ak44VVp5S2xXQnhqRncxeERiaHVCTXE1TTdjQ29pRG43R2tXM29MZFBfR05MUHhxOEk?oc=5",
+   "source": "Infoseek",
+   "lang": "ja",
+   "published": "2026-12-16T03:11:04Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
+  {
+   "id": "52b6a717aa805b74",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Wells Fargo Cuts Price Target, but SpaceX’s Long-Term Investment Thesis Remains Intact",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWhPSVV4SWk4TjRvUWhhSE9GYmZRc3NDMkNYVTIxZHNJZGNjd183TjhyczAxdlI3aVk2dTRCZE5ydnhoaE96Ry0xT0lzamZ6dGx6blR5dU9PQXJEdFBiSVBNemJRQzFMTGRtclRQNUhWMDAtY01SbS15TGwzLVZybHVCN0xFZktUWlEzT3Rfa2REMjFmSnZRYzUycVhxVmc1TXNpblRXWm1Ja2hyeVlWa1VFYTFhVzhr?oc=5",
+   "source": "NAI500",
+   "lang": "en",
+   "published": "2026-12-16T02:50:48Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
+  {
+   "id": "c0b6db3fb8692083",
+   "kw": [
+    "musk"
+   ],
+   "title": "世界一の富豪、イーロン・マスク氏の「君主論」",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13LVN1SGJGa0JleEZ2Snh4ZGF6VVZXeGlyV0JnYkpzVUJJUHRGeWFUdXc3THI5MjVZa1pjVVBKcWpYRS16NWNCdDdlbWhsalBQclVudHVXSUNZejA?oc=5",
+   "source": "アゴラ 言論プラットフォーム",
+   "lang": "ja",
+   "published": "2026-12-16T02:50:44Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
+  {
+   "id": "277428028918c246",
+   "kw": [
+    "tesla"
+   ],
+   "title": "10〜15分のちょい足しで十分！ 自宅充電派のテスラ乗りが見つけた、ストレスゼロの充電スタイル（THE EV TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaEVERU1SLThjYm52enhnbk5YSmZHMUxGWTZTbFFub1ZnQk45YUc0eV9KN0VaVnBNdnpiUVZYVHNDdEYzLTJuQ1lCM0xTaVJkX1k0WXloVHNyY1pYMHVxS1BSQzZnRnhiMUZJcFJDQUpxZ25YZ1RqODJFTE9hcGliUmU2bDd0TkY4SnVNS1hn?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "published": "2026-12-16T02:50:02Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
+  {
+   "id": "22866b8f2bb3d513",
+   "kw": [
+    "spacex"
+   ],
+   "title": "スペースX、スターシップ第16回試験で初の両段回収に再挑戦―日本時間12月21日朝を目標",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBua1dacGFyMVQ3RjQxMFBRNG5kaS02M2duc1I5OE9BUHRWM1NBckRaQktMYjJESDJQUHJoSzlfdzNxTzlady1ranhmd0xKSUEwOHhfcnltdFRYdWJzZ3Z5em1sONIBaEFVX3lxTE1Cak1sRVpEMHlDaXY3MlVJVFVraFFnVTBzSVh0LVRab0psT0k0R0dCUDZxc2RaTER3U2tINmlpemY5TjhCQVgzSkx6eFExeU02WXg5NGhnYjZfaTAyMjhFRkVhVUo5M2NF?oc=5",
+   "source": "財経新聞",
+   "lang": "ja",
+   "published": "2026-12-16T02:48:30Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
+  {
+   "id": "54b92291e04ef603",
+   "kw": [
+    "spacex"
+   ],
+   "title": "WATCH: Fire seen at SpaceX’s ground testing facility in Texas",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGNoQWg0Ui12MkpZcUZvX09NeU1UUHBQd3ROS1lsZzYxRVlFcjdRUzduVVNyR2xJNWtJNkg1MktKTFo1NEZiMlh3cy05ZUM2TXRNa01vMGFEOGx3cmdvQk9QVXBvWUM4Ylo5QWtBaWpRU2h4SHJFa0ZMTVo5VWlkT1puS0VodGowdVYybXJuVHpBcUNPTFNv?oc=5",
+   "source": "Stuff",
+   "lang": "en",
+   "published": "2026-12-16T02:46:57Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
   {
    "id": "74400e4a56e0e7eb",
    "kw": [
@@ -136,7 +255,8 @@
   {
    "id": "0a3eee3e5299f48d",
    "kw": [
-    "spacex"
+    "spacex",
+    "musk"
    ],
    "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNcm1aLWdYcU83WlVCSWhRa2V4Z2w4RkZIM0FxSDNyazE1bU5RdXRHcHVrZHlwT0lUZmhhcUZTYzQyN21OWWJMdlNSVHlyNWFENFU1OUtLTUN1STg4cWc0QmsyRVhPMUFBMnBaVHhXelNIQW1ldklpeW51c2NyN2dfODFidUR6czh3b2IyWGNjXzEzNE5HVXdjLWhGdDExMnNyN0dvVmtJVEJfQzRXVzdJZlBzMTh4TFUteE5BWGdnc0xDVmlXSjVFNzF6WUVLQjl1akE0cmpXRU5HUUVaUS1zaTJXVU9neW9BV3ZwZXNScTZvb3U5ZWlpTlI2NlhHbmhpNENQMng2X3lzNWtTNmpVSXlOU3MyekpoQW1MUzRDMHQtUQ?oc=5",
@@ -373,7 +493,8 @@
   {
    "id": "ffc3ddf6b8174f60",
    "kw": [
-    "musk"
+    "musk",
+    "tesla"
    ],
    "title": "Tesla Cybercab Gets Stumped By A Cat In Miami, Elon Musk Responds",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbjVtakhWa2RWLW9ZRHBZR2R4SGtEWUNvbkxJUXU2eXlRb3R2ODlGa0pacUZUYTU1dzRGaXFhT2lFZ0dIcGoxZlJWMzB3M3FQc3M5QmN1bDR6eThDWlF2eF9GSS1UcFlNSi1HUQ?oc=5",
@@ -539,6 +660,19 @@
    "published": "2026-12-15T23:32:21Z",
    "summary": "",
    "firstSeen": "2026-12-16T00:16:49Z"
+  },
+  {
+   "id": "7f937fd4d109460b",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Syria Grants SpaceX License For Nationwide Starlink Service: 9 outlets compared",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWWJ2UVZ2VkFiX2tXYmRfM3ozdF85WTliV0gxVi00S1FOa2M5UkVibkxOM0diQVpFNVd3MnAwMHdBSjlSaXM5emFRcGdsN1lFQy1wdlhac1puLURNSHZCN3huNWJMX0N3Y0hYaUlLSUtDYTFuekwzTDVPNHA4MDhra0MwM3BwSUZ1RHFMQWxqcWhMTGhBaHctUmJ1RnRZUlh3M1Z4ZWlFVzEzYWI3VmV3S3Z1RWtUc0wyenlWZzZqeHFldWx2?oc=5",
+   "source": "NewsCord",
+   "lang": "en",
+   "published": "2026-12-15T23:26:21Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
   },
   {
    "id": "1c3dd59c0a8de366",
@@ -4557,19 +4691,6 @@
    "firstSeen": "2026-12-15T12:33:59Z"
   },
   {
-   "id": "8f80cc12d7964b92",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla's assisted driving system wins EU-wide approval",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5",
-   "source": "Reuters",
-   "lang": "en",
-   "published": "2026-12-15T12:15:58Z",
-   "summary": "",
-   "firstSeen": "2026-12-15T12:33:59Z"
-  },
-  {
    "id": "4cad984e3203c250",
    "kw": [
     "tesla",
@@ -6365,6 +6486,19 @@
    "firstSeen": "2026-12-15T00:13:00Z"
   },
   {
+   "id": "60f133a64454cbb1",
+   "kw": [
+    "musk"
+   ],
+   "title": "Elon Musk’s Tesla and SpaceX story just took an awkward turn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNl8wcVlKVURlZ2VDVW1feEhuY2Rmdi1oVlNud0RiRnc4WTJCejVheS0wc29Ma2tMcmxQMnFuYmNYZ1NxaHdYSzkxdVR4UFhneHpyZDFQMEEyeWZWckRfdXFQcnJoUVdMckwzMERNX2JkdzNjOERXYmhNNkZMZUpOVUNYNk0zZGd2WmNzSXFfS1dUeVViS1ZYLVUwb01QUE1IWHRhaWVra1hydXBC?oc=5",
+   "source": "TheStreet",
+   "lang": "en",
+   "published": "2026-12-14T23:07:30Z",
+   "summary": "",
+   "firstSeen": "2026-12-16T03:43:50Z"
+  },
+  {
    "id": "db78f0f009835513",
    "kw": [
     "spacex"
@@ -6830,19 +6964,6 @@
    "firstSeen": "2026-12-15T00:13:00Z"
   },
   {
-   "id": "721311058f443aed",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX plans 30 launches a day on Louisiana’s coast. Texans warn about what could be coming.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLW9TTjRaUmM5Y1kwOFdtZFBkRFkwSU5DM1J4eE14dFRGQWNjbUFRYkZVakpMdWxYMTZpcFZwMVBUc2RFdDBBWTQzMmNBN01fV180cE1Ta0hTV3BFMXJaQlFlcDZ6TkhjYXJpc2JXUkwxYlpzdG9Ca0txam9mbFdWSDU4VkF2UlNEaG5NU3g4ZDQxQXd1?oc=5",
-   "source": "Verite News New Orleans",
-   "lang": "en",
-   "published": "2026-12-14T20:39:24Z",
-   "summary": "",
-   "firstSeen": "2026-12-15T02:47:50Z"
-  },
-  {
    "id": "aff0526962c56dc6",
    "kw": [
     "musk"
@@ -6856,32 +6977,6 @@
    "firstSeen": "2026-12-14T22:07:39Z"
   },
   {
-   "id": "4aa950fd94405a0c",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX fires Super Heavy ahead of Starship Flight 16, welcomes different booster to Florida",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPS2kyWno3clBGbUxVLXZOWEJueE5fUmxsSjYxcExieW1mR2FsS3NqLU9iaEE1UDE4SUd3amdQcjRtYlphQmxTVmtxSjM3MVJWR28tNC1ta3ZoNEI5ZUNNdjk3ay1yOEZVOUZsemJkTTZpc0hnMlFaRGFMWE1EZVFGeWxacVJwOGlqUHJGbllmclI5cWsyemdpR1ZpeWFPVk42MUFNZmloMkVFcnFsZFI1ZHRiVnlJdHg1YjVwUzduWmZQbkVDdm1MbnRvWC02UVlWUEdTX2p6T0F1X2d6aEE5d29Nc3Z1Rmw4Z1libnAxTU5XNGNQV0FycTIyMXJDTXlDRGtwNw?oc=5",
-   "source": "Space",
-   "lang": "en",
-   "published": "2026-12-14T20:36:19Z",
-   "summary": "",
-   "firstSeen": "2026-12-14T22:07:39Z"
-  },
-  {
-   "id": "fff9f60d558677dc",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPS2kyWno3clBGbUxVLXZOWEJueE5fUmxsSjYxcExieW1mR2FsS3NqLU9iaEE1UDE4SUd3amdQcjRtYlphQmxTVmtxSjM3MVJWR28tNC1ta3ZoNEI5ZUNNdjk3ay1yOEZVOUZsemJkTTZpc0hnMlFaRGFMWE1EZVFGeWxacVJwOGlqUHJGbllmclI5cWsyemdpR1ZpeWFPVk42MUFNZmloMkVFcnFsZFI1ZHRiVnlJdHg1YjVwUzduWmZQbkVDdm1MbnRvWC02UVlWUEdTX2p6T0F1X2d6aEE5d29Nc3Z1Rmw4Z1libnAxTU5XNGNQV0FycTIyMXJDTXlDRGtwNw?oc=5",
-   "source": "Space",
-   "lang": "en",
-   "published": "2026-12-14T20:36:19Z",
-   "summary": "",
-   "firstSeen": "2026-12-15T02:47:50Z"
-  },
-  {
    "id": "ca2f8398548d014c",
    "kw": [
     "musk"
@@ -6893,19 +6988,6 @@
    "published": "2026-12-14T20:30:46Z",
    "summary": "",
    "firstSeen": "2026-12-15T00:13:00Z"
-  },
-  {
-   "id": "07e7d6e465d433ac",
-   "kw": [
-    "spacex"
-   ],
-   "title": "QuickBytes December 7–13, 2026 | Arizona Asks How SpaceX Will Power a 6-Gigawatt Data Center",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Fb2wzMUJtd0FaWlFaYUUyYnFWTWZ6Ulhlb0VLNGFMM2FHRUlLRjFUZFJBOHZyWUYtQXUzVmtIVTlxR0VfS19Hc3Y1NnN5R1dQb242SExxUVdjckQxdmNIWmVHaGFnOG8?oc=5",
-   "source": "Innovation & Tech Today",
-   "lang": "en",
-   "published": "2026-12-14T20:23:43Z",
-   "summary": "",
-   "firstSeen": "2026-12-14T20:25:26Z"
   },
   {
    "id": "21a6457b86c66c50",
@@ -6977,19 +7059,6 @@
    "firstSeen": "2026-12-14T20:25:26Z"
   },
   {
-   "id": "3f93abf063f75a96",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Targets December 20 for Starship Flight 16 Double-Catch Attempt",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUC1XYjVuVElUdm5HX0l0Z19UaEhuSUpPSHQ4R1o0STVyYm9PQmF5SjkwcWdtQ2FLMEowV3laeGc5LWFZaUNsQnRzNTQwX2F5eUtsWlh2d1BDZmlhQlR3Z09EaVFkb2VpNzFUSWNFVm83V0pMWmVBVUpZdHNyV1pBY0FLczBFMWdPX1pJQjZzU3pYRjZYYzZ2TVA5RUhCLUF3cy1zUmNhWWU?oc=5",
-   "source": "BASENOR",
-   "lang": "en",
-   "published": "2026-12-14T20:03:53Z",
-   "summary": "",
-   "firstSeen": "2026-12-15T00:13:00Z"
-  },
-  {
    "id": "62777ce45cc5eb81",
    "kw": [
     "tesla",
@@ -7044,47 +7113,6 @@
    "published": "2026-12-14T19:49:29Z",
    "summary": "",
    "firstSeen": "2026-12-14T20:25:26Z"
-  },
-  {
-   "id": "34c35af8fc378d1d",
-   "kw": [
-    "tesla",
-    "musk"
-   ],
-   "title": "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUVVOUkhfQ2ZoTVVxaF9GN2dPVHB3VTNOb2xlRElZZmxJRmpCbFpDVURtdm9hTjZaNnFmN3Y1MzRGc09IM29tZTYzbzAzSThFdmF2NnEwdG9nYjE4TURhOWo5TTR5U1I3bkpuR296ZDRDVVc5R25DNmRveE1kQkw0V2JKYWpFWno4R0h6Rzg0OXhGeGJ1dFFB?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "published": "2026-12-14T19:46:57Z",
-   "summary": "",
-   "firstSeen": "2026-12-14T20:25:26Z"
-  },
-  {
-   "id": "672d541f76b88164",
-   "kw": [
-    "musk"
-   ],
-   "title": "G20ハイライト・マー・ア・ラゴ晩餐会にテック大手集結、ジェンスン・フアン氏とエヌビディアが意外にも予備名簿から外れる",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vb2czdlFQaVBHangwYjlOOWJrd0ljbGFESDFNUmdvMzZtZ29FUDFlY2NyODg1V2MxTzRhTk9mLV9YN1dZQmZ0WlVPdllkYlFuSkRfV1pITjIxd09EZ3VucHQ3QVJnMzBPc3l1OFlYQTEwUTQw?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "published": "2026-12-14T19:25:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-14T20:25:26Z"
-  },
-  {
-   "id": "7eff4e2ae327a62c",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "スペースX経営陣、トランプ氏関連口座へ頻繁に寄付、なぜ慈善団体ではないのか",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTBnNDAySTVTSkRfbDBPZFFDWlJNYzdxS25pd3VCaWR3OERDWW9TUnNBUHgyR3dXaEZUcVZRX3M2U0dlcXNqQm1zNFdKQzQ0M3ZOb0N3LVpvdHVsSXpRcnp0RWJUcVNzVjRXYWpzRmpPRkItcUxQUDRiWEtNNUc5UlpHc09lVFVlVmVuZWZLb1BURVRpaTBSZC00dFA4cG52OXpVUHI2bC1yTGJuZ2g0?oc=5",
-   "source": "TradingKey",
-   "lang": "ja",
-   "published": "2026-12-14T19:23:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-15T12:33:59Z"
   }
  ]
 }
