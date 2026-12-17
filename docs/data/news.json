@@ -1,9 +1,233 @@
 {
- "updated": "2026-12-17T08:53:16Z",
- "errors": [
-  "sorae: mismatched tag: line 93, column 2"
- ],
+ "updated": "2026-12-17T09:49:49Z",
+ "errors": [],
  "articles": [
+  {
+   "id": "fe5141c682b06174",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla seeks driverless vehicle testing permit in California: Reports",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQd0k2MHZiRnMzek9OZi12d1NtNW9HcGVOY2tQSl84dHNQdEdIaTJaazI3TEFzM3JqVUlRdXFjR2tSclhBeVFzYXoweUItQlVXZTVoSktuTWNEN3h3cC12QlBQbDc1VUdtT3VycGhkLW9DRlpmRkNnbVg4RUFqMXlqaGJrQXBidzk4VW52NzVTWlRaWmxuWGxKMUtXVldvVGpDZVNNQTQ4elRrcllnYV9vbzhCSlVnajFNeDdRUGdmNWdCbHN1QVJBZ0FVSHVaSmlJRVBtSG5uVmZUM0I0RlJ4R21QN01GSnVMX0tOYUQwVzc1YkhiWnBHc2hkVElaWTNkNkd0VXV3Rk9yeWFrTE10eExlZHVKb2x4SGE2NVF6Yw?oc=5",
+   "source": "ET Auto",
+   "lang": "en",
+   "published": "2026-12-17T09:48:08Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "30ba36ce531a279f",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Giga Berlin Hits Full 7,500-a-Week Capacity, Plant Manager Says",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnBQT2ZUN3BFSDh0eElVLWxpaTdhMlBqU3JObUNuZEFxT2ZSMXhsU2V1VjlFUGdFSVZ3Yl95RkRaUkZ5TTExbV9Sdjk3ZGdqakZpdXFFQTNrVExGaTVhdlNSRDlieWxTZFk1S2FtZzdwdy05RS04MnFTWEZKaEJpVnh6WV9SUmRyN1BHaTQzSGZpR0w0Q2YwaGh2YTltMXI4TlZfVGFB?oc=5",
+   "source": "eletric-vehicles.com",
+   "lang": "en",
+   "published": "2026-12-17T09:46:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "78f64887d00f1806",
+   "kw": [
+    "spacex"
+   ],
+   "title": "US House Democrats push to freeze SpaceX funding over Starlink disruptions in Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGNMRnFXUWZmVjF4cnkyaWltSkh1T2NyUUgyYkt2dTI2enRqVUk4VGRPbFpsSkVma1pCRFdSdEQ0MFh1TGlKUTRCdmVFVFZ6Q2JTUzdPV3paSmh4RE5kTzRyVW9jMXprYWlLcE4tdkVLeUtGU1VQeVJIb245eEg5ODEtWWVpbUs0a0ZpTHlFdWp2ZU9rWHc?oc=5",
+   "source": "UkrMedia News",
+   "lang": "en",
+   "published": "2026-12-17T09:44:12Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "968a9b04a3852486",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Watch A Tesla Cybercab Drive Down A Busy Miami Beach Walkway Until A Cyclist Steps In",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pVjc2QXBCeW05M21MSmk2OGZST05XQmowSzFrOEZ2djRnMXNoY2pkVkg1aVVIN3hvMHVqX2IzdXpyMUlYamhrN1pkXzhwdTFIOUJzSFJGVDVuVDBtQ0N6bTZnQzVqY3hsN0Ew?oc=5",
+   "source": "HotCars",
+   "lang": "en",
+   "published": "2026-12-17T09:41:18Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "986a4b4859180280",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "Musk cleared to gift SpaceX shares to children’s Trump Accounts early",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdlJYMF9PQ2RZbDV1NlNXSlpzZHk2Nzc2WWpaSjVlaHQyM2dzYThiclpjcnlFNnlZVmd4SXlyTm5LZzY1Tl82LVE4cWJORm5ENmpvOERMUGRYMVZWN09lMl9pRVhLY1FjVGpXS25vYWxpRnd3NGNDODI1aWMxNExVdA?oc=5",
+   "source": "The Next Web",
+   "lang": "en",
+   "published": "2026-12-17T09:37:05Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "de970e0984138f50",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Takes Over Half of U.S. EV Market as Rivian Keeps Growing, Cox Says",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFRweVByTURFUFNibHZEcFVXZWZuekloN0xmczdPbld0OXVIYWFfWHZhaUtvMWNUNXhSVGtlQXBZaEhiXzNJYjNFcmdiMmtNaFp3bmdLV2U5dms3QkFvcFY2cWlVZ2hudms4NDRlV0RuVy1vencyVU9JUnNULUFrTTY1Ykk0dmdFTHAtS0dFX3NFOHdZVmJSbTROVFJyWENZYkNCN2FiZGs1SVk?oc=5",
+   "source": "Electric Vehicles",
+   "lang": "en",
+   "published": "2026-12-17T09:30:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "207fa24a00da6b99",
+   "kw": [
+    "tesla"
+   ],
+   "title": "GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNlZhNXczUEhJMFdveGMtT2pxeHpmZVJEcmpFV2QzNFFPNS0tbVk0VHdHRHM4WldVeUdDUnVyOEVLTmVxbnlFRG43QjVBaU1mOUxfSmVYbGFmV09tNUtQeUppa25vZ2R1TWxmYmwyUlVBUFQtRmRGODNyOEpnaXJCT0pvWFlNcUdoMWRqYTJRYXl4MmhFdmc5ZzROT1lleFgwWl81bXNwMHlOemR2?oc=5",
+   "source": "WSJ",
+   "lang": "en",
+   "published": "2026-12-17T09:26:16Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "3ef846799ceae676",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla unveils temporary Supercharger site for holiday rush, the first in Australia to be backed by Megapack battery",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN2hFVmlSWmlfLWE5VTlSMnlYZlpnOEhqVWtWdWtBd0xhZDJReDJXc24tdUltSUxGN0hvQlk3OXRuMEY1YmpSeWhGc0UzSmpRclBMbUNGWVVTSVRCbTdSbmItSDFzVVBtTUhuX3c4Nk9pYm53NGpTUDhzMFVUb1FUR0szQjlYcmVXZlhRS2htX3lTN2RTSDM3T01pNFRla09VMU02ak1iYVJjZWdaTkRqLTJyQ1Z0VVgwWlJMcXh1bDF0YVhtOG5xeVlmR09qVUpTSnFfb3lWT3lmX2JCNEszeA?oc=5",
+   "source": "The Driven",
+   "lang": "en",
+   "published": "2026-12-17T09:24:42Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "206a7ebbdf770f4e",
+   "kw": [
+    "tesla",
+    "musk"
+   ],
+   "title": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1pHdW5HYkRZekxHRDVmbTlMTHN6d2h3bl9JcklwdUZzM05weEprQnFOZm9JcEloNFk5NFpfSEJZWllZZVJrT18xeU5GUU1XQktVNXE2bkw5X1c5bldpbFluYnN1bUdHTlRMWk9nRkNNeGdLZ1RHQlVSUTJPWHRSR1JvOUVYRkJvR2p5X1ZJZnN4QWRsNFViWTJ1a09UNl9o?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "published": "2026-12-17T09:22:25Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "337e44203a5ba6e4",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "Elon Musk’s SpaceX Launches Could Cause Chaos At Airports Worldwide, Airlines Warn, With Debris Risk Closing Airspace Up To 1,500 Miles From Launch Sites",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPazdpd0YyZTEtY3k3RUhqWEdOdUdCNGpqWW9KZml5M0tsd1lNWFpxbU9aQlB4blhsWFgxSFhZVjdod3ZqQ0ZQdjhZZG9keGJUY0dqejM4UFZJaWJaNklFTzhUbXQtbkQxY2hsbWsxS0I1d1FZWXhudjcycnNZaVowaXFwd3lwWWxDMFd5czhEbUVlZDR5Z0VVNWZqb0dpN3pIYmdKTGZnTXZhQ3dKWGpNMlJma2FhaGV4UDQzZmQ0SlRCamhQblBPRnNMUG41S2U2RThxcEtBR1VkUUtGUDhacUZ4TE9FZklEZ0NQaE5sX2NmVVVjejBWR296YXdId3BkOWVadkFkbFMyeTh2VE9DWjlkN3BENHZiazloUkx3?oc=5",
+   "source": "24/7 Wall St.",
+   "lang": "en",
+   "published": "2026-12-17T09:19:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "e25c834f10601b6b",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla’s Tom Zhu Sells $12 Million of Shares After Exercising Options",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0pYZVJpbjd6OWJsOG5mRFRUV0NJMTZGTkQ0RjFZQ3hBU1p2bEkwOTFveVVSZElRcnhmMWJRRjY1elN0aHd0aDNnd09PaGVkMTJjc1haTENTZFhTbzlKSFVmT0tFa1p6SmlNNW9NX1dITHdaek94OXppZFFheEdBUWpwbUVDMzRWVHpYUnpOczhISFp0T2tQNDBZcFBPdkJNMERZNQ?oc=5",
+   "source": "eletric-vehicles.com",
+   "lang": "en",
+   "published": "2026-12-17T09:13:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "23a3b41931ccd70c",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Broadcom, SpaceX's ally in breaking free from Nvidia?",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWVVNjhXLU9HZXFCYld2MlFXT29PeTVMT3U4ZE9HQmp1Qnd6MWVKM0swb2cxbEYwa3l4c1lCdllyaHNLeEZDc1RzV1hJdlB4ckxuSGtDWmRXSjFROXRmY2hVWFB6YzBqWng0SUxHV1BSU2pkWWY1bi1CNXJDeV8wWE1KZUFoU0xhRUZ4N2VISjhkeWJ3cDB0MGxGTXRQSDFCRjVXakx1VQ?oc=5",
+   "source": "marketscreener.com",
+   "lang": "en",
+   "published": "2026-12-17T09:08:36Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "1c784e2292c67700",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Austin Robotaxi Charging: 120 Stalls, 3 Fleet Counts",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWw2Z2lGdFBqRXFKa1l4eDh6em5UWnNpWUlCLS1vWVBMcmVudHA0VXFWUHdmS2lrMkE5dFh5bEhneUlvcG9hQ0VJM0lLN0JVb29tV0ZZWURJcHpscEFESkZOT0xPQjlTa1VVWUFNT0lRSUVLdTFqNmEyNG0waVgxWmpUc04tbklLc2x4ZnpoSl9HR00?oc=5",
+   "source": "shattered.io",
+   "lang": "en",
+   "published": "2026-12-17T09:07:01Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "b22394573a2d0254",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "‘Funding This Guy Named Elon Musk’: Kevin McCarthy Reveals How Washington Helped Build SpaceX When US Rel",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPWDg5VC1QLVQzMm8zMnlrTGRvU2VadHRWYXN2X2w4blNVSzNTUHVJNGRfSDNieWQyY3JDdlJzN09rTTlzMXdtYkh3ZmMxTnpCNy1aZlJZYVpmbUFod3ZaazFPSXNqMlhxakVQZlNrRlFFQXB0NUlkNTl6VG55VTNtTktiMUZqVnFlMkZZWjJFdC1QVUJFaF9GWTFIb2MzekpwR1ZWOE1vbWpzVngweDRYTmtMTHFucVhWQ1doNDBCUDgyZ281SGluZ3ZZdjllMzd3QXdiTGxpcDE3UEVQNC11RlMyb3M3c1A0UFY3TWNMRFcxRkJ3eHU3NFYtWHc3Y01nZkxIMmpxNUlwQQ?oc=5",
+   "source": "Benzinga",
+   "lang": "en",
+   "published": "2026-12-17T09:04:41Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "df1d537129991287",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Insider Sold Shares Worth $12,023,046, According to a Recent SEC Filing",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjBTbUNXWDE2SVgtVGNMWG85WHIxWUJFU0J3MXBWN29MZmlBYzI5UDJ3MVZYSVQxWHJsclp4dnJWN0RMb2NSV3gwdVY3QTUxaDdlb0Zyb0hsNEhwb1hRb0RQaEMwQXY3MTVOUHRfLVEwclAzNFRjb2pxU0hQZzBJTWRkcXNqQlhlMGlxYnN1WngxaFNJY1hmVTloLUNxTlpOWXFoYXNXeHNxbzdReFY0UUx4eHphaWU0OFEzRFBfLUNreV9wSjhV?oc=5",
+   "source": "www.marketscreener.com",
+   "lang": "en",
+   "published": "2026-12-17T09:02:45Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "54e9eaab63df7cde",
+   "kw": [
+    "musk"
+   ],
+   "title": "【「起業の履歴書」がイーロン・マスクを語る】『TORYUMON TOKYO 2026 REBOOT』第2部のトークテーマを発表！ - 写真・画像(1/1)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jaFRBREs0MlNFdld0WUJsOHdqWkxxZFc0aDRCay1fVURHZ3pOTmdoV2d0NVg2WGtUb0JaMFhGWHl0aC1qTXRtZVBtaFFUcURoZl95Y0NfWQ?oc=5",
+   "source": "西日本新聞me",
+   "lang": "ja",
+   "published": "2026-12-17T09:00:55Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
+  {
+   "id": "791737f8fcbd12f7",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "Elon Musk Gets SpaceX Stock Lockup Waiver To Donate Shares To Children’s Trump Accounts",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMEszZzhxTmhQWFNtWlk3UUM1NUJ3dGotaWJiLTA3eWoybTNCdVFTQmI1UTVaU0s5UFZXZTJZWHVfbDNpWnRMM2FRZTN1UmxUWTVmdndHa2ZnT2tsRFJZRmpFZjdBODE1OEExQl9JT0pTVHIzZlhoWnV4SmxhWjVIcHo3VE5XeXNqYzl6RjVCekowNTE2b2N5U1RjUS1KYnRoSC14SFlxZlNneXJ1SHRMeUxueFBvSW8xUUxMWllWYjRtSVNvTUtHUGRybk90cHowOFFDbFB4akZTbG9tQnhB?oc=5",
+   "source": "Forbes",
+   "lang": "en",
+   "published": "2026-12-17T08:57:31Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
+  },
   {
    "id": "5d4442f187c79100",
    "kw": [
@@ -107,6 +331,19 @@
    "published": "2026-12-17T08:19:51Z",
    "summary": "",
    "firstSeen": "2026-12-17T08:53:16Z"
+  },
+  {
+   "id": "e6987f968642ddee",
+   "kw": [
+    "musk"
+   ],
+   "title": "Musk denies SpaceX-Broadcom chip report, but dual-track AI strategy questions remain",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcHFvcU1IWFNzaUlqeERRSjdaRkF6d3hSejdoZzl3M1R5bEtKSjhhc0NzWVVNY2VsMEVFQzd0akNVRkk3M2tRUzlpa2FOa1VfMnFlZDdVa0VJNTJ2bmFmZmZLWWttSEFJWElSR21wcFpoVVlrb0pjMnBxekdpb2lUT2V0bzE3U3FiemN3VUhjN2dMWUZqc1lsWFNVRHpSSkE?oc=5",
+   "source": "digitimes",
+   "lang": "en",
+   "published": "2026-12-17T08:19:19Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
   },
   {
    "id": "47a14f566476711d",
@@ -320,6 +557,19 @@
    "published": "2026-12-17T07:52:30Z",
    "summary": "",
    "firstSeen": "2026-12-17T07:59:32Z"
+  },
+  {
+   "id": "1d8cb091a46c791c",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Finally Breaks Its 13-Month Sales Losing Streak in Europe",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
+   "source": "InsideEVs",
+   "lang": "en",
+   "published": "2026-12-17T07:50:11Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
   },
   {
    "id": "1715d0f247708eb5",
@@ -564,7 +814,8 @@
   {
    "id": "7feee2e7ed71a42a",
    "kw": [
-    "musk"
+    "musk",
+    "spacex"
    ],
    "title": "SpaceX clears major hurdle for Elon Musk's share gift to American kids",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVNieFhMZ0x5TzgxY0Nsc0tDTWNoX1B2Y1kzYVRFOWR2czNoMjhpSUd0QURaaDVsaENuODNNTE8xQjN2MW1mMXhoSDVPUjBVdExZZEEzamdVWFQ1dVlBeDhQaDhNamJqY3FvdHhXQWd1ZFh3V2VocC13UTVBc0JpOWhrdW1NMnowOUtMMS00M0RuNzdYNGJLTUJPRVpLOTg5WVh3ZjdlTUY5UHAzNUdaNdIBrAFBVV95cUxQNkVQZkhlNmdMTDAxaUF2WThQSDdSVHdnMVhYWmRoVDBhTkh3V1JaM2FVbFE2VFV6S0F3UkpmVzcxSmU1dlhEdTVLaTNsMUpjZXNYY2dQa2tKMGlsNXlnRGFaTVBPTE9sUkoyRDM1MEtXbzBoT2tEeDZUQ1dmaW83WUFrMVM3Mm9IUVVvckNyZXpoRFc1aUdjWWNYWjJfUldGdkpOanA5QlM1cktv?oc=5",
@@ -773,6 +1024,19 @@
    "published": "2026-12-17T05:23:38Z",
    "summary": "",
    "firstSeen": "2026-12-17T05:45:05Z"
+  },
+  {
+   "id": "7319d7650f43948f",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Hyundai taps Tesla network to widen DC charging in Europe",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE1kd1FfTmc5MjZUSTEwRE12OGJPOW1CbTJIZlVva3pEQm9LTmQtT3htYjlTV09SbTdvR3ItY0ZvSUhhMVhtN2ZydUhxWEtQWl9YQTdNejFaV2xmU1JnQjhSWVlEdENqREZ0VkZYWXFUU3hjVGE0aU5NMll5SndDT1VuSThnVW93X3VDSmRpRFpnSlphckZpcEVwVQ?oc=5",
+   "source": "Automotive World",
+   "lang": "en",
+   "published": "2026-12-17T05:20:19Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
   },
   {
    "id": "a4063e0a210259f6",
@@ -1147,7 +1411,8 @@
   {
    "id": "a7915ee99bb09fcc",
    "kw": [
-    "spacex"
+    "spacex",
+    "musk"
    ],
    "title": "EXCLUSIVE-スペースＸ、ブロードコムと自社向けＡＩ半導体開発＝関係筋",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYzRlQ2RMZFFRSnBfekRPdExDMmZRR0YzUWM5RXVDTlpVaGJxa1VZQWNzRldaOHF5T3BwUFZzWnRjZ2RqR1Vna2hidUFJLU1lNTY3MGkxZWZUWDlDYV8zbmRLdkdlWFNHR3NXOUxn?oc=5",
@@ -1607,6 +1872,19 @@
    "published": "2026-12-17T01:57:00Z",
    "summary": "",
    "firstSeen": "2026-12-17T02:48:29Z"
+  },
+  {
+   "id": "1309dfca5e550b8b",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceXのテキサス州AIデータセンター、賃金が判明―時給25～38ドル、年収9万～15万ドル",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FRjNZNXAtNlQ5aG9XTEZaVk9taFh0UmxfeGdsbDlSTEpNUHVmT0FzdGZpck8yX1ZIQ2tyZVlSLW15eFFxNWU1NU92RlJ6NERXUG8tOTFzTTJpNGRodzNrSmNxXzJObl9zbVNxblRPRFJNdXpm?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "published": "2026-12-17T01:56:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-17T09:49:49Z"
   },
   {
    "id": "383ea15ced289b27",
@@ -5620,32 +5898,6 @@
    "firstSeen": "2026-12-16T14:52:32Z"
   },
   {
-   "id": "338a5d878b9f21b7",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX (SPCX.US) aims for a historic dual catch in the 16th Starship test flight! Morgan Stanley: Success will unlock the total addressable market (TAM) of the space economy; target price maintained at $300.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3RTQ2NHSERERjZudGJxVThrbml4SzBuWTlCUDBRc3J3UEhENHl5MXY0WWlmUDJOZy1JUWVYWUhybVpPSzVNSTdxcXFqMkRoc1AzOExoLVozaU11SDBPWi1RV3htcUhvN2txVktBTE9jaGl2LWtmRWYtTmp3UGxyUHJIMHBBQWJ0bkZFVzNidUxJZUlZSlNNUmZSMA?oc=5",
-   "source": "Moomoo",
-   "lang": "en",
-   "published": "2026-12-16T14:26:04Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T21:41:06Z"
-  },
-  {
-   "id": "2b94e1f74bbc2153",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX（SPCX.US）のスターシップ第16回試験飛行、歴史的な「双捕捉」へ突入！モルガン・スタンレー：成功すれば宇宙経済のTAM（獲得可能市場規模）が拡大すると指摘、目標株価300ドルを維持",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHVhb0xrdWoyTS1WcXptQ2gtaXFhX0pPZUR1bDh1d1RZZ1d3MU16MlN2c3VNWGhBbF85ZWsyWGN4eFZjV29ueDJKbnI3Mk9kUXhKRUpWbUtTZXFrU0lITjZuY05MT250cTRFNm1DN1NPaURsUkRGZm11bVlWczRmUlgyNGpGbEZ1UjNjQVRGRFlqYktmTGhZcWhlZkJ6b1E?oc=5",
-   "source": "Moomoo",
-   "lang": "ja",
-   "published": "2026-12-16T14:22:19Z",
-   "summary": "",
-   "firstSeen": "2026-12-17T01:54:19Z"
-  },
-  {
    "id": "d65b990b5c8d3594",
    "kw": [
     "tesla"
@@ -5698,19 +5950,6 @@
    "firstSeen": "2026-12-16T17:37:30Z"
   },
   {
-   "id": "ca3bb0dfc4cb7f74",
-   "kw": [
-    "spacex"
-   ],
-   "title": "Gwynne Shotwell and Husband Donate SpaceX Shares to 2 Million Trump Accounts: how 13 outlets framed it",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWlBJZnJIVFVaS3doVzFRcVZwQzFmZU9NMkxHbnFHNUY0VXJmNUl4bmtJdjZ4TXp1bnVFQWRPOURlc1dvYV9weFl5cFJXTUdpdjJXQ1ZjUFNlY0JhdkhOcy04MHFuS0Z3cDl3M2dLUHB1UU9wZjYtRHNadVhUUmVVTGpxNXQ1YzVnUDVUdjFVQm45U2txZTRaMDZUcVQ1ZlgwVEJQbzFCbHFHZUZvVWhYMk5POUxTcFBuUGhiM0ZiUkxtSDNjeUVXZ09jam1rZWV0WGdWc0Y1eFhsWUtpQmlleTZjOVY?oc=5",
-   "source": "NewsCord",
-   "lang": "en",
-   "published": "2026-12-16T14:20:38Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T14:52:32Z"
-  },
-  {
    "id": "7db28b33a1dbb5db",
    "kw": [
     "tesla"
@@ -5750,32 +5989,6 @@
    "firstSeen": "2026-12-16T14:52:32Z"
   },
   {
-   "id": "276ea618e62534de",
-   "kw": [
-    "spacex"
-   ],
-   "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOEt2QVVodUo1ckJKMzVZUFY5MVBzNkRMbkNlRWZyQ3l2YVU0SDh0aFg2MU5XRGc3dU9JRmYxYXRIVl80SGpxdDdQRDBHd3pTU0JqYWQyY3ppNjZ6WVRyaS02cXo4aFZGMkdKc3RmSk12cUxjRTg1VkhqTFpYQWJKZkZ1Q1d0cTUybHA2Sk14VVRRQWZJZzRVajFIOGQtTjZ4WDVWQ01idk5RdmlSRnNEVjBvdkgzQ2QyR2RtMmlCU0lMV0d0SnJ5eg?oc=5",
-   "source": "marketscreener.com",
-   "lang": "en",
-   "published": "2026-12-16T14:15:38Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T14:52:32Z"
-  },
-  {
-   "id": "9744563646f3e8da",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX launch today could light up California's dark sky",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XWTltMmphem5qOWFGczVnWTdfQjVJdUItYkxLcFFUdFlaTEw0Um01ZE83bjhtVjhrSkRJSG5aeHRUemh3VDdyZ1c1RktCQWx3UnBvVTJmUEdibF8xVHVISE90QWs0cnFuLUdfWlRSZFY?oc=5",
-   "source": "Fresno Bee",
-   "lang": "en",
-   "published": "2026-12-16T14:13:08Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T14:52:32Z"
-  },
-  {
    "id": "67fea03856d39059",
    "kw": [
     "tesla"
@@ -5787,32 +6000,6 @@
    "published": "2026-12-16T14:12:43Z",
    "summary": "",
    "firstSeen": "2026-12-16T14:52:32Z"
-  },
-  {
-   "id": "b23d15110da0c25f",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX veteran launches deep-space startup with $10M in funding",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOThaNTF1S2RsckFmVzQyZm9Lc1RBbGZ1S0pMQUZSWVhYejROSURNcy1qQWJBNlFELVkybHdpSm9NQVNRdk1RTGRHZ0twQUJoYnVUMDh3U2xOeEZKLU9iYWhSVU5ZMDAzTS1waUh5TzIyMTlZVG04dklqY2lOcG5rMFF2cTJKdmRoY1pjZkNWTWZtakJlZ2NwSUpUYk5nNDFVakdHT3pZVjhGbFBsekU0a25NcXRDTEZ3OUNvbG1OcnJodVE?oc=5",
-   "source": "TradingView",
-   "lang": "en",
-   "published": "2026-12-16T14:09:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T14:52:32Z"
-  },
-  {
-   "id": "618bfbb37c0ddcdc",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX veteran launches deep-space startup with $10M in funding (SPCX)",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcDF2Y3NpRWRNa3AzRFJtRU0zQ0RPSVVHTGt2MndheWNfNTlQdTFsV19uaHFmWVF6ODNvUmMzTVZRX3lrY21KVU9wZHhrdk44MU5mak1UOGVNQmhTRG9IQnpSTGxWcXZYRFlSNWNTSzZzaVkyMEZQZzBxZ0MxeXdYSXdaZ0hMZjdxT3VkQTdjc2VleV9vLUhjRXVrN3lRNFdwNGtwMmhNcGVCMmJkZkNWV0V5b29UbDM1b1prMndUeEhYRERORnFwcFJ2UjRRb0lmSy1KT2xzOWY2SHpZMkFoelYwbEloNXRWM3R2Qnd0MkI3ZVJ1TzdKSQ?oc=5",
-   "source": "Seeking Alpha",
-   "lang": "en",
-   "published": "2026-12-16T14:09:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T16:43:10Z"
   },
   {
    "id": "a340d0c57bbf2220",
@@ -6105,46 +6292,6 @@
    "firstSeen": "2026-12-16T12:54:19Z"
   },
   {
-   "id": "c90af0a296d734b3",
-   "kw": [
-    "tesla",
-    "spacex"
-   ],
-   "title": "SpaceX Shares Edge Higher as Wireless Push and Tesla Merger Talk Draw Scrutiny",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmWkstSTlzWVdIWmM4RDFOdml6OU1wazI2MnZKOUFsWnpmQWVXNU9EcHRIeEJKQ0dwTUxOZW9KcXhKUV81MXZSSmZSTUFJQzNrN1ZCNzJaRlpleTNXLUlDaUFGX2JmaEpHNXgwVzljWUhXalNrUUE?oc=5",
-   "source": "BigGo Finance",
-   "lang": "en",
-   "published": "2026-12-16T12:35:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T12:54:19Z"
-  },
-  {
-   "id": "637c7d1bdba83ea2",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Can Tesla's EU-Wide FSD Approval Fuel Its Growth Ambitions?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDBnZ2p0Q0ZjeHRjYnVibHRWdHIzbWcwRktfSTJnbUM3MlhlLVUxWWFFNFlHMm5qU296SEVSVUNoTE96VkJRbnlhTzBYUnBhd25HbjFNdDNWcjFCZGpGWGRhTU5DbDhQa2QtUmlrd1JFY2M0UFFwX1ZYenFtVjF4VU9qd2EwdVdNeXFoakNoNGM3enN2a2RxUlloX0gtakU?oc=5",
-   "source": "Zacks Investment Research",
-   "lang": "en",
-   "published": "2026-12-16T12:30:35Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T12:54:19Z"
-  },
-  {
-   "id": "4e6de3b7356a803a",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Stock Forecast Into January: Can TSLA Clear $378.45 on EU Vote?",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLWdZVGhDdFo3cldoZWNOUzJja3NtRFJfVjN3SGJyQzg0eVRtenVpR1BTM1FTMmpHMFo5dmh3RmlOZ3dENFduZE5UakJYYmdKRmVacS1kZklzeWExNjZnVzgyWFRBbHJpajBPc2RQTHMxd3FJbzZNNktPdTNhbGdMcnFudktUbnFiZHI1enAzaUdodHlEVHJPUDk4anhRekxZcHB5VnZQUWF6UnpJcS12OVJSX1BHREtYdF9XZHBSUE92U0p2RGc?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "lang": "en",
-   "published": "2026-12-16T12:30:30Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T13:57:44Z"
-  },
-  {
    "id": "ea9c909bc7720f4f",
    "kw": [
     "tesla",
@@ -6170,32 +6317,6 @@
    "source": "Electric Vehicles",
    "lang": "en",
    "published": "2026-12-16T12:16:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T12:54:19Z"
-  },
-  {
-   "id": "2b7de0279a1c6f5e",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla’s Full Self-Driving Finally Gets the Green Light in Europe",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2h0YUJzUWR3VzgydTNHUVFpMFJiR01oVG5BWGdKTDY3T3ZuMU5Cc2Q1N2NnR0x3cFY2ekhIWlNGSjV1eHNZWW5kTEIzYjdha00tZmEwSEptalBWa1pvLXlkM2NwY2UxU1ZrRV9yaFR3aEtKSWdpSnFiNGM3dGYyX0pQWXlNcHJ2MG1Ick1fdnE3T0xBdGFENw?oc=5",
-   "source": "Autoblog",
-   "lang": "en",
-   "published": "2026-12-16T12:15:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T12:54:19Z"
-  },
-  {
-   "id": "9ef74195d0835752",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Hyundai EV Drivers Gain Access to More Than 20,000 Tesla Superchargers Across Europe",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTFdmZUJXQmdoaHVjVS1scVNmdjFBZ2pGb2dBemJ5MmJQcEpIcnA3bGNuVlpOM2FUcGEycUlmSlRFMWNEUUxLT04wTG9nX0xhQTRNb191cWtfbXhKUThGdFJ2Uzh0QnNvOGpDazhCRURVZVVnVmk3aDAydGFrbWxaS2Fiaw?oc=5",
-   "source": "Electric Cars Report",
-   "lang": "en",
-   "published": "2026-12-16T12:14:58Z",
    "summary": "",
    "firstSeen": "2026-12-16T12:54:19Z"
   },
@@ -6238,32 +6359,6 @@
    "published": "2026-12-16T12:07:00Z",
    "summary": "",
    "firstSeen": "2026-12-16T14:52:32Z"
-  },
-  {
-   "id": "8a3ca73b370c9495",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla FSD Wins 1 EU Vote, 0 Final Approvals Yet",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUXFrdXJVdDVpSjgzQm9rVmxSTk90aWkwcWpGYW5kakZUNThsWVdxakVadVRDdUFvYzhSdW1RYldCblc0S2Q4QnFlSmFSVlBicW95dXFIZS1YbV9YSnl6YWxLZlo4Y2VlSHR4T1dDbDJubE1kU05Mb0NCVC1JUXdvZkd2bzg4MlI5WDg2LVNPcEhmRW56R2c4WGladE1SV2pu?oc=5",
-   "source": "shattered.io",
-   "lang": "en",
-   "published": "2026-12-16T12:01:53Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T12:54:19Z"
-  },
-  {
-   "id": "be364fc6f0d1bcba",
-   "kw": [
-    "tesla"
-   ],
-   "title": "ゴールドマン・サックスは、人型ロボットの最適重量が50〜68kg程度だと考えており、これはまさに",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSkVvQVhrNGNQQWMwLXJaRmVNdURlMzdvNWRGSXJteGpzLVJzenpWelVHMmFvZk9PQmE5OEZXZW4tMWJRSUZpMnhXbXdXWWxrQkZFcW9PN2hzb3FBWGRUMDc0Nk9OZ3d3RDJtcHA4dUZfeGZmU2t1dFFxVXYwazVSUmRJallHbUY2NVBnRnBRcnRYVlktOXdRbU5Zd2tEMWVXZEN3SGdzLWxRay1jdkJJYVRlRWtxemM?oc=5",
-   "source": "Moomoo",
-   "lang": "ja",
-   "published": "2026-12-16T12:00:47Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T16:43:10Z"
   },
   {
    "id": "becdf9fa588fcf0c",
@@ -6316,19 +6411,6 @@
    "source": "Politico",
    "lang": "en",
    "published": "2026-12-16T11:55:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T12:54:19Z"
-  },
-  {
-   "id": "0d8d8715757419e0",
-   "kw": [
-    "tesla"
-   ],
-   "title": "CMT.AI: EV Crash Rates Up to 42% Lower at the Same Risk Level",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01MDZoQVRPbTItbUh0MGdZQmRPYTRhRFN6Y2I0LXg5ZEhGVGItMi1XNjVDdENnUWREdFI4YkItTzh3bnFaOXFXYzEzLWtlSGVKWTg1SHNEMDY1U1FoN0UzS2NSQjhlRFAz?oc=5",
-   "source": "The EV Report",
-   "lang": "en",
-   "published": "2026-12-16T11:48:58Z",
    "summary": "",
    "firstSeen": "2026-12-16T12:54:19Z"
   },
@@ -6892,112 +6974,6 @@
    "published": "2026-12-16T05:48:00Z",
    "summary": "",
    "firstSeen": "2026-12-16T16:43:10Z"
-  },
-  {
-   "id": "0400f51bd269d8d0",
-   "kw": [
-    "musk",
-    "tesla"
-   ],
-   "title": "Tesla Ownership Optional: Musk, $13 vs $42 Ride Claim",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhRYVlYRXNMcG5OejJIdHFSUjBFUkQ1ZGZUNjRCVjVBYkp6bnBVS3RCUGYxNXlzSGFUUkJVLV8yN3N1U0VOZTBOT1doT3pGX1I4ZFRqSzF1TEZwQlM2ZWEyMUtGMWE5bEJwWlo2OXdIeXVydnJoeVVnUVpTcWgtVXlZZTQxdGNV?oc=5",
-   "source": "shattered.io",
-   "lang": "en",
-   "published": "2026-12-16T05:41:19Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T05:43:40Z"
-  },
-  {
-   "id": "d72aade15d9b7904",
-   "kw": [
-    "musk"
-   ],
-   "title": "「直す前に、消す」だけでいい。イーロン・マスクに学ぶ、ADHDのずるい考え方｜孔明｜関西人の沖縄移住5年目",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wRUk4WFNVWU1RcklhcXNhMnd4dHZ5bkRtajUzRE55Tk9CaENleUhJaTJzTzJtTldIUjhV?oc=5",
-   "source": "Howl.Link",
-   "lang": "ja",
-   "published": "2026-12-16T05:33:24Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T05:43:40Z"
-  },
-  {
-   "id": "d790e0f8d69cfef0",
-   "kw": [
-    "musk"
-   ],
-   "title": "Andy Burnham walked out of Donald Trump's Mar-a-Lago dinner reception early after the US President unexpectedly invited Russia's foreign minister and Elon Musk. The Prime Minister departed the Palm Beach event at 11.14pm, slipping out while tenor Andrea Bocelli was still performing. President Trump…",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUWlXM0tqZ2xtQm1JdVAxM2FabWVLZUg3VC1wY25Xa2xYcnJTd2ducTBIM1kxckFib0FmSE1sSzZxTEZvS1YwT0dRZUVyLTdRRWo4WmZ2dXJ1b3ZYUTFPamNtdU0wSXQ1ejQ4N0dQZUJid3djd1Q2TVhGUzZyOWJXQkZ4eDRqR3ByM3lKYkVFcVBMLUdPYkl5bjJJQXpSS2ZHdXYzQW1HOS1tQVVDeGg5bWRKOElJbTFGNDBwM2p6b3ZNamNCLWstMmtHb0xXTG4tck5OOW9WVWxMUUp1dVd1cVVlTHliUQ?oc=5",
-   "source": "Facebook",
-   "lang": "en",
-   "published": "2026-12-16T05:19:25Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T05:43:40Z"
-  },
-  {
-   "id": "22dd4260ad695962",
-   "kw": [
-    "musk"
-   ],
-   "title": "Lavrov Meets Trump, Rubio, Vance and Elon Musk at G20 Reception in Florida",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNXpwN3VUUEhvTUQ0M3VPc0FBY0RzMU81MFhLaWZjU2UtV2ZxaTR5ZkFNYzJheFExTWFfRzg1bEpOTUFZZkpSX0NTT0FpUm5lajdSWmNBc0dHcjNaY3ZaT0F1akZOakxTZVZsNk90d2lucHp3RVBITU1VZDZHU1RxLUhXeVBKZXhHYWpPb21zWldjbm9yYmZQQTVBZ0tRTkFqZW5IU19NVVZGejBVNGZ5amdNdkJBUQ?oc=5",
-   "source": "اسلام تايمز",
-   "lang": "en",
-   "published": "2026-12-16T05:04:08Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T05:43:40Z"
-  },
-  {
-   "id": "d6eb62bf810f400e",
-   "kw": [
-    "musk"
-   ],
-   "title": "ロシア、ラブロフ外相と米政権幹部らの歓談写真を得意げに公開 「孤立化が進行中」と皮肉",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mUVBzTTNKaWJtT0Ytdm9GcWF1bGNHZ2dlZGJxT3pCTDcwczVCaUs3Y05Md2gwbjR4QUZfeFAxMEJQTFlqMnAxZjdrbk9KQjhCc3BrVUxmaFFIcFl4anJEWDducHZoRGM0Z2Q0cDQ3MTBPY0XSAXhBVV95cUxQUEp6Z2VaWXFjam9XUG5QZG5BbUFCMFBJYVdISDhIa2MxUk1HMU1uSW1ydnA4Y3lWTFUtTUdxekxlZnBUaWlYZFdUQWhFbEdieC1CYl9mTDl0U0NoSlFXVHJoclpDakVFZ3hOQnp2RWRkcnRPS3NHQkc?oc=5",
-   "source": "ｄメニューニュース",
-   "lang": "ja",
-   "published": "2026-12-16T05:02:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T05:43:40Z"
-  },
-  {
-   "id": "67dd3068ab642ec3",
-   "kw": [
-    "musk"
-   ],
-   "title": "イーロン・マスク氏「香港人は消える」と発言、過去には「日本はいずれ消滅」とも―香港メディア",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zNG5jbm83T2NWZ3BCUmx4VGgtMkRRRldER2NSNjVnUkdGUVNFZHpUaGN3emR1enZfX1M5U1M4ZzYtVDVxZGFyTHJBS1JaUmdiZDkzT3kta2xTdE1F?oc=5",
-   "source": "Record China",
-   "lang": "ja",
-   "published": "2026-12-16T04:52:30Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T07:58:45Z"
-  },
-  {
-   "id": "c604530d9a2b4537",
-   "kw": [
-    "musk",
-    "spacex"
-   ],
-   "title": "Elon Musk confirms distributing SpaceX shares to American kids this week",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3djVkpHdENpc3BuTHE0TGFmVi1IcEo3WFdlckxMdTJvcTlocmVNSVN1UGhza3lEalpSd1VlVGs2eEVReWtVcUxyeXg3bThlTldQblJqVTlJN3l0cmhOTldSNmJLQm9mTV9lbEFBYnpqU05zNURXNzRzSkZZR0FtOEMyZWZhN2trTWpLdHprV0hTd0I1T0J2U0NnbklJbGNtLU53cG5qRUlVNzktMUJwd3BZNTRBRU8x0gG-AUFVX3lxTE03MzdJdkRkNzlvTUJVM0xIVE9zaVlTSVFZYWliN0hTcTJZM0diV0EwbEx2VlQ1THBLU0MtdzlUTy1KRnZfUjJsWGZMNm9NWEg0WjVKQmU3UW1vRGFWYlhwb2JEdGIybmpsam91S2FEVGxHYVFRT0x2cC1HT1pqMG56T0p6X0o2SElnUF9nVE01Y2M0MUc5VUVDV1lWOTZ2UzhVV0ZIQU85WXNnSkNVUTJ2TmRnZGV5ZjdEWHh4d1E?oc=5",
-   "source": "Firstpost",
-   "lang": "en",
-   "published": "2026-12-16T04:17:51Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T04:46:31Z"
-  },
-  {
-   "id": "1cb8b47229853d2f",
-   "kw": [
-    "musk"
-   ],
-   "title": "TSMC、米テキサス州に226億ドル投資へ 世界で約20工場を同時整備、 マスク氏との協議も進む",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDb1dfSlE3ZjBGdk9sam15Zk9sX3pVZHdDTHVBczJBbk1VWnB6Z1dVT1Y2cGxLSFNTLXNkc2dpWklzTGFSY1JpNlQ5bE9qaWNq?oc=5",
-   "source": "風傳媒",
-   "lang": "ja",
-   "published": "2026-12-16T04:00:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-16T10:52:15Z"
   }
  ]
 }
