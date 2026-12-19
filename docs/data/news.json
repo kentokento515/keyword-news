@@ -1,7 +1,113 @@
 {
- "updated": "2026-12-19T09:39:07Z",
- "errors": [],
+ "updated": "2026-12-19T10:35:49Z",
+ "errors": [
+  "sorae: HTTP Error 403: Forbidden"
+ ],
  "articles": [
+  {
+   "id": "5207fcbb2f003949",
+   "kw": [
+    "tesla"
+   ],
+   "title": "2026 Tesla Holiday Update Features: Santa Mode Driving Visuals, Rearview Camera in FSD, Blind Spot Camera for legacy Model S/X, more",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV09kSV9wUzd3X0tZZHhyczFvMEFERUJKZHBvYWlvSHp1WWhQLTJJQnVWd2F6aXl2SEg4bmxPdTQtN0hMWEwzUHNzVVJzYTlVdzBfZ3Z6cWd1WjVDSHBaM1dSV1ZOQno0cmNKc3NIanFXMWRHODN0ZDQycEwzLWcyWElaWlFyQ1c4UWktX1JuOUdtamozSVdiZVVwN3BHYkpONWRVQ2ppclBPZkk5UjNPQXFwZFJrYkV4YklxRzRZUGlsLWlKX3JmNFdtYzIwWklaRXJDaUdBMmhHUDYzRzhNaGtEVDFDN2VpMm5iSVVYaURmUVhKQ1JrRFBBVHY?oc=5",
+   "source": "Tesla Oracle",
+   "lang": "en",
+   "published": "2026-12-19T10:33:24Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
+   "id": "53b0c123a242136d",
+   "kw": [
+    "tesla"
+   ],
+   "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ycHl4NUpwNDVsekhNc1pMXzFNeW52bURLU1Q1OGlibFFTREtQODhYaFNEVjQ0eUpTdktjY2dDLU1UU19RUUdZRWQwRDBscGoybS1QMUVxRTBCZkNLMWZEWG1pUHUzMUstUWJ2YVhSMlhiclAyaUtKZTNabw?oc=5",
+   "source": "WSJ",
+   "lang": "en",
+   "published": "2026-12-19T10:30:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
+   "id": "0ef15857ec49d5f2",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Gains 6.4 Percent as Citi Sees Starship Progress",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2Y3lleGNXQzdOTnIzSERkYm5LbDB6S01hLTA0Tmx4MzZsU2xjbTE1T1ZDRmhUdHFZczlsck5vaXhqZW1sYU90eC1kM3Y2bGxKeWczbE9udEtIeHVPVnJ3TUhRcms?oc=5",
+   "source": "cwibc.co.id",
+   "lang": "en",
+   "published": "2026-12-19T10:05:10Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
+   "id": "3b62496354595f3b",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Simply wow! First look at Starship Super Heavy booster at KSC Launch Complex 39A",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV1luaFNvSXNGWU9EQTR4T1lLTTlKaWZrVFdxQVVMTERoV2VrUU5NV250X1daVWZmRFRaSGM5UHVPbkNEQ0dJWUF0TWNmcHlWTjZ2S1JiajlKMTFkcUJxSXYxM3plczJmQ09IYUJ1R3M1eG8tWlNlRTJKZVpxVXpYQVVwbHYyTk9Md3JOMllOcHNlUjdkYlIxdDNqNTgxS0NLaFkyQVh0bVl2N1VQeWExb0RiZmdmVTBnUFlyVndQQVhRQjRDVW5JdkVaTmhtLXV4VnFJRDN2SEdGckRBem5QNDdZMEZyM3Mw?oc=5",
+   "source": "Florida Today",
+   "lang": "en",
+   "published": "2026-12-19T10:05:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
+   "id": "7d050691b7c43006",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla FSD v15.1.3 Rollout: 0 Models Confirmed",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZzBmdEpncElITkFvaXdoME1UNndOd0xxbWdHVU9WNnlaZ2hsVTM4NFl4aVlaQmF5NW9SSjZ4ZXBkY0d0aVZtU1IwVUdLNU9zRVBpNTJBdks5cFphczJDR2t0eC1rU3FFMDM4dTBjVkwxSkZZRjRsZ3Y4QWhJQkRMVjlhbkhhLWNPb2dFUk8yMGlvOEk?oc=5",
+   "source": "shattered.io",
+   "lang": "en",
+   "published": "2026-12-19T09:58:13Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
+   "id": "8e6e6dbf04a4534a",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla dealership wanted $13,000 to replace Model S battery but independent mechanic fixed it for $200",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85bWRxSjVxQS1COTloQWpZOG1rWXV5clJQSlcwRW1Pcm5xbmNnYnZhMXI0Zy1ieEd3d1ZobXltRC1WVEY2a0daODc1N0pMZGFxcGMwb1dQdmVDeEc5dlFjeUljOTRjTUpiRm5fWTNabGxZZTMxaVBGRTBn?oc=5",
+   "source": "supercarblondie.com",
+   "lang": "en",
+   "published": "2026-12-19T09:55:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
+   "id": "b40e9a09fdb6c369",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Why SpaceX Flies 24 Rival Satellites for Amazon",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ1didGVOR3NDSFhLeGhkT0tjSzBjVFBhT2ZwX21xQ3QyS3VSTl9wdVpqQVd6N3JHZ1k0N3FleHdZbWdyVUhVSjlXTDFtU3dsLW1fLWwzOHR6c3FxMG9YZ05PRHYtZWJXUU9hT3dLZFMwaXlXQjQyZ2M3SWVYR1k4Qy1kdU03QWZHbDZWWnpva1pUU19DRjlHUkFFZVNYMTcz?oc=5",
+   "source": "shattered.io",
+   "lang": "en",
+   "published": "2026-12-19T09:48:13Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
+   "id": "e804b03c2e7c881e",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX plans Starship Flight 16 days before Christmas: What time is liftoff?",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWWcxNDFySkhTUzh2QnNTaXlGa0w1REhKQjYxSHF2cWl1dGJBYUN2OFpPTElmQXZhMGQwUHFseFRHNWcyYUx2MmVKeW15MHJpQjBieWhaY1l0S2V2dEhjbFlIOGRzTUczcDdKck9WcC1wTng0aXRnUHE3Ylc4YWpUVlozaW9GaGJOd3pZdGxMMDZsMWlLQ0hKbnRPNV9nQXo4Q3U2TkFSYlJQMkdfamV3LVY1b0RHNE8wZjhpbFIyNEJ2bUZ1RUU3cE9B?oc=5",
+   "source": "Tallahassee Democrat",
+   "lang": "en",
+   "published": "2026-12-19T09:46:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
   {
    "id": "c1f540275bd2fe17",
    "kw": [
@@ -317,6 +423,19 @@
    "firstSeen": "2026-12-19T06:50:51Z"
   },
   {
+   "id": "6e425c21cfd887d7",
+   "kw": [
+    "tesla"
+   ],
+   "title": "テスラ「モデル3」オーナー、初のユーザー車検に挑戦 “鬼門”といわれた検査の行方は（画像）（5/12枚目）",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oai1EdzRQN2VBR3g5cHNXRGdYUmpzSTlLTFhxb0RxRGE2N2ZGSlE1YnpIV2Y2ODA0bldTOXhxM1MwTnFXVk1NejJYTDZMUVhxaXBsZ3B5TTgtbDJEdmJqTXdLSDdFRlpTdFB4Y1ltZllUVG9reVBGVndMRlRzZw?oc=5",
+   "source": "ITmedia",
+   "lang": "ja",
+   "published": "2026-12-19T06:41:46Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
    "id": "f071ba22f6739cb6",
    "kw": [
     "tesla"
@@ -393,6 +512,19 @@
    "published": "2026-12-19T06:00:00Z",
    "summary": "",
    "firstSeen": "2026-12-19T06:50:51Z"
+  },
+  {
+   "id": "87bc11edc2948877",
+   "kw": [
+    "spacex"
+   ],
+   "title": "83.7%の余地！シティグループがSpaceXの堅調な業績を「予告」、千億ドル規模の演算能力投資の選択肢を指摘",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsZEF3b3cxTHpsem93ZDNuUndackt2NDRXNnRTM0FfRGhGNl9ZTXo3djNDa2JRQV9rNzB3SG9BQ1FPVzZGX2VlUDNJSUtyaVVyZnZqWkhxbG9vQQ?oc=5",
+   "source": "Moomoo",
+   "lang": "ja",
+   "published": "2026-12-19T05:35:48Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
   },
   {
    "id": "572b9ab99e45b28d",
@@ -1513,6 +1645,20 @@
    "firstSeen": "2026-12-19T00:57:15Z"
   },
   {
+   "id": "75aa44ef59dc5278",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "SpaceX shares head to kids' Trump Accounts",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQnVQSHlQTmNjTDhKOGphNjc2NWNJbU5rMlpIWUppVDhtUTFGNTBvdHRscTVyMXJUaU0weXR3bERrdmhwNVdmcmhibmI2M0t5Sm5CMXJNUmdjWEpDRUs5QVotU2VaRjdDT3ktUEJKWTl2VlFEbEpBTVJGX290Z09QN2dnUzBJeDNVemc?oc=5",
+   "source": "MoneyWise.com",
+   "lang": "en",
+   "published": "2026-12-18T22:05:04Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
    "id": "469039654f8698ed",
    "kw": [
     "spacex",
@@ -2115,6 +2261,19 @@
    "published": "2026-12-18T20:09:49Z",
    "summary": "",
    "firstSeen": "2026-12-18T20:38:18Z"
+  },
+  {
+   "id": "d0bc961b2902bd4a",
+   "kw": [
+    "tesla"
+   ],
+   "title": "テスラ車のソフトウェア アップデート",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSDd5c1JhU3l4cGRJME1BOVM3X253aUR3NWJLOUtKTHhfRHh0ZG1IWjV6ZGNZMGF5M0dDVENWY0pjR0ZoZkVBdE9NRVBnMjRZa1F0RS1QdXlLQU03MFQ4dlFPLVhMYXlaREd4RGROYW95UDN4Y29GU1N2SmU2dTVYMnRSNUhvZ0l0WEx3Wkt0SEk1am9UNTZfd2Nyblpjd0ZReFhhQTV6akhoYXM2OHJ1WHRNUE9TQk9LY1RXSEJ4RmVDUjh4THliWkE2S2lqbVgtUFd5WmxEYVV0LTE2RFl4cnF1VzU?oc=5",
+   "source": "Not a Tesla App",
+   "lang": "ja",
+   "published": "2026-12-18T20:09:44Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
   },
   {
    "id": "142b9b5a9703d670",
@@ -3783,6 +3942,19 @@
    "firstSeen": "2026-12-18T15:40:24Z"
   },
   {
+   "id": "030c18f230d165e5",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch photo of the day for Dec. 18, 2026",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNN0FvQmtpWEM5Vjd1STV2VWwxUFZ2NzByTnJFd3NiSUhyU0RZaEUtSG1RSlN6c1RtajJaa3hYNThNdE5FSW5YU0RGUHBhdUtSX1U1aXJTNWNHamRpbVhfY3hPNTFlSVRxdGxjYWRPNzRheHJWVlF5d1VSYW90NnZWd1BsTnRiVko4b2RBMkhxdGhFQVo4SG5DLXdfWmtNN3RVNExxWTZTdHR1TThJaXZuUVpiXzBVTjR2TWdFQXRUdUJ5Skpqb2pfM0otZExxTEhqNzUxM3ZDNFRhRldSYjdSanNyZWI4SEhvZld4TEJPYXNPbEswRFVPeQ?oc=5",
+   "source": "Space",
+   "lang": "en",
+   "published": "2026-12-18T15:00:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-19T10:35:49Z"
+  },
+  {
    "id": "f65b2e3261f9268c",
    "kw": [
     "tesla"
@@ -5034,19 +5206,6 @@
    "firstSeen": "2026-12-18T11:41:53Z"
   },
   {
-   "id": "33f78acb2d96c26a",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Video shows aftermath of collision involving Tesla Cybercab in Round Rock",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN1dzeF9Fck5MOHpyUXZqejhjTjkwN1N3S3U2bG9VTEJwOTlvVjZ3LU1XcUpRQlpRQ1QxVGVWdTJoRVVOVEVWV1Y3WExRVHl6VXQtOFFpSmdjdFdlNUQyWmNROGY5djNSajhNeGxfdUpERG5ldnlxNFE3ZTdBTUhoN2gzcFgyU0tiQ3R3SmF3bmxMZE9jRjBSN1pPVHZySXhSYUV0ZnJsVzJOTWNSb0R2TDF5UUU1MU10Wm9vanVZbXFWeVdSRHl6eHpacGtGTDJTZUQ2Vm1ZalJIUQ?oc=5",
-   "source": "KVUE",
-   "lang": "en",
-   "published": "2026-12-18T11:28:55Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T11:41:53Z"
-  },
-  {
    "id": "441bfb08689295d0",
    "kw": [
     "spacex"
@@ -5124,32 +5283,6 @@
    "published": "2026-12-18T11:11:06Z",
    "summary": "",
    "firstSeen": "2026-12-18T11:41:53Z"
-  },
-  {
-   "id": "9ca2c477a0f40601",
-   "kw": [
-    "tesla"
-   ],
-   "title": "3万円台×100m防水確保【国産“機械式”スポーツウオッチ4種】シチズン・ミヨタ製ムーヴメント搭載、ZEEDA（ジーダ）最新モデルに注目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDNk43cGZXMGxCczBJRTdteEE3OWRwMkszUHRsazVWX0plb0RKVFBZeXgxZTF1RTY0NGF5NHllS05MQTJPandhYkNkblNIVlU1ZzhIeHl1c2NvRXc?oc=5",
-   "source": "Watch LIFE NEWS",
-   "lang": "ja",
-   "published": "2026-12-18T11:10:21Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T15:40:24Z"
-  },
-  {
-   "id": "323e252faf6a08c3",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Is The Battery Trashed? A Tesla Model Y Hits 111,000 Miles With Zero Home Charging",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWU12Ym03Zzh5QjQwbmthSjVQMDBfcW9HdzhyR1ljajlsQno3SUlCUWJadVNGaVdYRHN5bVZOVk5MSFJTVXQ3VDVhaTVFcXFrT2tCeUpOd0dsNmpzNXJzWUl6eEVmd0gxZnVyT18xbFZTM240MWlUN2NkZlpTcnpfZ2VZVzhLYUZxc3c?oc=5",
-   "source": "InsideEVs",
-   "lang": "en",
-   "published": "2026-12-18T11:09:23Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T16:40:02Z"
   },
   {
    "id": "52979de280f3f2f4",
@@ -5269,32 +5402,6 @@
    "firstSeen": "2026-12-18T11:41:53Z"
   },
   {
-   "id": "91aab4222bb68f3d",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZThSSHYzb3pjOHp5MVhuUk1SNkk1S1F2Zk1lLXN3SU9WYWtXZUF2Vjd3bTc5LXd1bnVyNVQ5dFJWZGEzSEJGdjBkczhPa2dqTnc1Tk1YWm9TTlNsa3BDRjNXSmJ2eEF3WkVMVW1aOGt5SlhIbWlJMkNxVHMxUQ?oc=5",
-   "source": "Supercar Blondie",
-   "lang": "en",
-   "published": "2026-12-18T10:58:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T11:41:53Z"
-  },
-  {
-   "id": "e3fb13627e81abf7",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Man Buys A Dead 2021 Tesla Model 3 For $5,000 As A Parts Car, Gets It Driving, Then Learns Its Main Battery Could Cost About $4,000 To Repair",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPbUIzZlpxYzNIcjBEV1RGR3Z5LXVhNG9PUVo1ZUxvLWNRWU5ZaFY0aEQtOXVqaHc1R1FIZzlnLUxudTlpQmd4ZVJRWGlFWlhXTGJmYW9DWDRHVjlKV1IxOEZycVlwNHRNdnFkZE1GOTJCR3BER19QSElzcEZsakF4X2lLbGxPUHQtTFY1a2hSWW5UUmRPdThSV0l1V29IOGQ2VEF3eFNsSm5XeDVGQXpnYUpPbVJpYzNjTlI5Ymo0OFViR3pTSGpzaXNWU3FNZTZKMDFqU2syTVVPeGpPOGdRelk3Tmh1T3NSVHVfTkpxWFlnN2VuVVZaeUt1X3BBZ3h6ZmN4Y0NLZm45OGZySHFIU3BuR3ROSFpqMEpEWlpnUlprbTRFZ1UySkl3?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "lang": "en",
-   "published": "2026-12-18T10:50:07Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T11:41:53Z"
-  },
-  {
    "id": "6c05df17211ecf33",
    "kw": [
     "spacex"
@@ -5332,19 +5439,6 @@
    "published": "2026-12-18T10:49:00Z",
    "summary": "",
    "firstSeen": "2026-12-19T00:57:15Z"
-  },
-  {
-   "id": "7e61df9eb4847311",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Full Self-Driving will now overtake manual driving to avoid disaster",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTldaa3FCOEFSanNrT3dBaEdkdF9jby1pcU1XSzlkd1Q0S2dlcC1NZzVqS0FaUXhrVFMwbGJKSlk3NkdwTnJuX0hnOWZJNHo1UEZVOWJEakxxVVQ1SVp0LWEyTDF5RFpMbkVmU0lhSnBFVFhnb3NIUFBuT0tSRVB0TURzOGZjaXhtRVJRZGhBTWhsVE0?oc=5",
-   "source": "Teslarati",
-   "lang": "en",
-   "published": "2026-12-18T10:47:34Z",
-   "summary": "",
-   "firstSeen": "2026-12-19T07:49:00Z"
   },
   {
    "id": "a791536d775075d6",
@@ -6301,32 +6395,6 @@
    "firstSeen": "2026-12-18T03:47:48Z"
   },
   {
-   "id": "7c1638fe56fe9c90",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX株を5カ月保有後に高値圏で売却か 米下院軍事監督小委員会委員長、11月に全株処分",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wWkh5YmNkQmlIRkt1NGRlLW15UDB2Uk9pMjRnMmxYMHgtM3R5ZW5Jel9nVlByM1BOOHhtSnFXT1F0RUV4MTVObVRIS28xUHZQRmFWUDhMZF9DT3VsWXdCdmZCSmh3Z3h3SHZfb0E5ekdBbTJQ?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "published": "2026-12-18T03:36:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T04:50:05Z"
-  },
-  {
-   "id": "f6ae27a0d93ab86c",
-   "kw": [
-    "spacex"
-   ],
-   "title": "Bought at the Peak? SpaceX Stake Held for 5 Months, Then Sold Off in November by U.S. House Armed Services Oversight Subcommittee Chair",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbzJtUGVVemhIYjhleEN2NUZoQ21BS21RNF9YZ1NrOUVkZWxXMUNsS19Jalo1Y044NHgybW5FVmN5MTVhTlU4SnpYYkUtX1NkaWhhS05xd2xUTjNJRWxqaHgtRnNqMWw2YksxcnpLbnl3STdqUGc?oc=5",
-   "source": "BigGo Finance",
-   "lang": "en",
-   "published": "2026-12-18T03:36:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T04:50:05Z"
-  },
-  {
    "id": "7cdf9d8a09430988",
    "kw": [
     "musk"
@@ -6351,19 +6419,6 @@
    "published": "2026-12-18T03:19:00Z",
    "summary": "",
    "firstSeen": "2026-12-18T03:47:48Z"
-  },
-  {
-   "id": "5a386cd32e441e70",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX's Grok Helped Man Gamble, Kill Himself, Family Says",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3NmV6RzdsaEZaRmRfa3Z6R0VpdTBRbkk0OTUwaE1kWE4xQWZoZ0RUUERvRGYxejNrZ19JMENIQ2diaDgzYzE1ajZkUW1JNEZtd3paM3V30gFWQVVfeXFMUDc2ZXpHN2xoRlpGZF9rdnpHRWl1MFFuSTQ5NTBoTWRYTjFBZmhnRFRQRG9EZjF6M2tnX0kwQ0hDZ2JoODNjMTVqNmRRbUk0Rm13elozdXc?oc=5",
-   "source": "Law360",
-   "lang": "en",
-   "published": "2026-12-18T03:11:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T04:50:05Z"
   },
   {
    "id": "0b49fd1cee0d281e",
@@ -6444,32 +6499,6 @@
    "published": "2026-12-18T02:40:00Z",
    "summary": "",
    "firstSeen": "2026-12-18T02:48:21Z"
-  },
-  {
-   "id": "3b024681f0a67f5d",
-   "kw": [
-    "spacex"
-   ],
-   "title": "「グロック」が賭博を推奨し自殺方法を教唆したとしてスペースXが提訴される",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fWDJsOExySnN5UllKM1lQVjBkcFNUekhKS0g5ZUpXLUs0Ql96TlFzckV1RHZUQkhIWnFXeGRtYzlzTlhZSDBvRFBLWEpkYmtoM0NfZ3F2cGxjdTZadzRrV2lwQQ?oc=5",
-   "source": "재경일보",
-   "lang": "ja",
-   "published": "2026-12-18T02:35:07Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T03:47:48Z"
-  },
-  {
-   "id": "e05972e15c2b915e",
-   "kw": [
-    "spacex"
-   ],
-   "title": "マスク氏とスペースX、毎月株寄付へ",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUDlRS2dweVZFdlVWVGNNRG95T2ZyMUozcXJ5aWxPT0VudzlTeENpYldEQ1A2MERDZk14NTNaTXBrTUlxcDdpaDVYVUM2ajQ3dktYdUxTVVV0YmJ3Z1h2QUV6eEhnOVhHc2laOUxUQk5ydmprSGpEag?oc=5",
-   "source": "TradingView",
-   "lang": "ja",
-   "published": "2026-12-18T02:35:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T10:45:20Z"
   },
   {
    "id": "99b503911a466a58",
@@ -7048,19 +7077,6 @@
    "published": "2026-12-17T19:50:36Z",
    "summary": "",
    "firstSeen": "2026-12-17T22:37:51Z"
-  },
-  {
-   "id": "1ede302df1b0a218",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk’s company involved in TWO wars",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qc3hzY3U4VTFuNXFJTXhRbU1wMjQwWmhpVXdjbTZrdmxqV1JzY1FwdEVxYUlKb3VIODlRVjFjR0NUVmV1QnNyOE9udlV3WXNITFFzMXkxTWxaSDFDSTZ30gFcQVVfeXFMTXlUSFpHcHhLSjNnWUozeWNiODhkWDdoUVhsMTV3OUNPYWVkUUtGdExqWnFrZzdlSkFXZERFeHlSdEk0SlJtY1RER3NIcnp3NEFxVTdPRm5aMjJ5WUM?oc=5",
-   "source": "Modern Ghana",
-   "lang": "en",
-   "published": "2026-12-17T19:35:54Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T06:57:51Z"
   }
  ]
 }
