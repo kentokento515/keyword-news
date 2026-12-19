@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-19T18:40:25Z",
- "errors": [],
+ "updated": "2026-12-19T19:37:23Z",
+ "errors": [
+  "Googleニュース[ja] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] イーロン・マスク: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] イーロン・マスク: HTTP Error 503: Service Unavailable"
+ ],
  "articles": [
   {
    "id": "bd79d0a019607460",
@@ -223,6 +230,20 @@
    "published": "2026-12-19T17:07:00Z",
    "summary": "",
    "firstSeen": "2026-12-19T17:31:51Z"
+  },
+  {
+   "id": "3463e255a473de2f",
+   "kw": [
+    "tesla",
+    "spacex"
+   ],
+   "title": "Tesla improved texting in your car with Grok, but SpaceX just made it even better",
+   "link": "https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/",
+   "source": "Teslarati",
+   "lang": "en",
+   "published": "2026-12-19T17:06:15Z",
+   "summary": "Text messaging in your Tesla with Grok just got a huge upgrade thanks to the team, who made some improvements based on our recommendations last night. Tesla rolled out a new texting with Grok feature with the Holiday Up…",
+   "firstSeen": "2026-12-19T19:37:23Z"
   },
   {
    "id": "30895ef615a1fead",
@@ -5009,19 +5030,6 @@
    "firstSeen": "2026-12-18T23:31:55Z"
   },
   {
-   "id": "7185be5d48dc65c9",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Robotaxi will be a 24/7 service: here’s when",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82cUZpa05VbkFFbnFNb1dRYnVCNER2QUs0S0JyRmVOcE1CLUdNSWJKMmdCTUUxbVltSG85SjYycVdyaXRVcl80TFdfMUp0TlAwWUJqWG1Sa25RR2UzeFRyWThuN3o?oc=5",
-   "source": "Teslarati",
-   "lang": "en",
-   "published": "2026-12-18T17:37:13Z",
-   "summary": "",
-   "firstSeen": "2026-12-19T01:54:48Z"
-  },
-  {
    "id": "5464e55d30ab250e",
    "kw": [
     "spacex"
@@ -6131,19 +6139,6 @@
    "source": "Barron's",
    "lang": "en",
    "published": "2026-12-18T13:02:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-18T13:54:45Z"
-  },
-  {
-   "id": "39c928efd001d469",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Rolls Super Heavy Booster to Historic Pad 39A in Florida",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sVnQ1Y2NRVWpHeWFjbDlwaVpqQVBWSlJkSUVYVmQ5a0RqMndaSE9UeHE1RFFENWh6MmtwU1BGaWdrX2Z4TElYbFUydUFRVWFiYWpHZXpQcjNoYkdNTnNzcWNXVktLLS1CWllr?oc=5",
-   "source": "International Business Times",
-   "lang": "en",
-   "published": "2026-12-18T13:01:36Z",
    "summary": "",
    "firstSeen": "2026-12-18T13:54:45Z"
   },
