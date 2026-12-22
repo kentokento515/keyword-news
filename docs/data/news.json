@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T17:45:32Z",
- "errors": [],
+ "updated": "2026-12-22T18:52:22Z",
+ "errors": [
+  "Googleニュース[ja] テスラ: HTTP Error 429: Too Many Requests",
+  "Googleニュース[en] テスラ: HTTP Error 429: Too Many Requests",
+  "Googleニュース[ja] SpaceX: HTTP Error 429: Too Many Requests",
+  "Googleニュース[en] SpaceX: HTTP Error 429: Too Many Requests",
+  "Googleニュース[ja] イーロン・マスク: HTTP Error 429: Too Many Requests",
+  "Googleニュース[en] イーロン・マスク: HTTP Error 429: Too Many Requests"
+ ],
  "articles": [
   {
    "id": "9608f4ca7df79aea",
@@ -331,7 +338,7 @@
    "source": "Teslarati",
    "lang": "en",
    "published": "2026-12-22T16:21:44Z",
-   "summary": "",
+   "summary": "Tesla Assisted Driving (TAD), the company’s driver assistance platform known as Full Self-Driving (FSD) in North America, received its first major approval today following its EU-wide green light last week. Germany is t…",
    "firstSeen": "2026-12-22T16:51:31Z"
   },
   {
@@ -3356,7 +3363,7 @@
    "source": "Teslarati",
    "lang": "en",
    "published": "2026-12-22T07:48:39Z",
-   "summary": "",
+   "summary": "Tesla plans a 48 stall private Robotaxi charging hub in Tampa, according to permit filings. The post Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public appeared first on TESLARATI .",
    "firstSeen": "2026-12-22T08:09:48Z"
   },
   {
@@ -5816,7 +5823,7 @@
    "source": "Electrek",
    "lang": "en",
    "published": "2026-12-21T23:02:00Z",
-   "summary": "",
+   "summary": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a rural highway and hit…",
    "firstSeen": "2026-12-21T23:38:22Z"
   },
   {
@@ -6453,7 +6460,7 @@
    "source": "Teslarati",
    "lang": "en",
    "published": "2026-12-21T19:49:04Z",
-   "summary": "",
+   "summary": "Tesla announced on Monday that it was expanding its Assisted Driving platform, known as TAD, to Switzerland, announcing the start of deployment as soon as today as the Holiday Update begins to roll out. Tesla stated tha…",
    "firstSeen": "2026-12-22T16:51:31Z"
   },
   {
