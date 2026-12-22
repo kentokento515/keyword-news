@@ -1,7 +1,491 @@
 {
- "updated": "2026-12-22T19:51:47Z",
- "errors": [],
+ "updated": "2026-12-22T20:45:55Z",
+ "errors": [
+  "sorae: HTTP Error 403: Forbidden"
+ ],
  "articles": [
+  {
+   "id": "b8161641e7de1fd8",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX scores its first double catch of Starship",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUlyTGZSamdJRlAzaHM2UXJwMVFDaUx2dHJoWi03MkhOVnJaTXlsM3dlRzJxcWptS1c5ZURGS2lyZHRJS3ZMTmRZYTF6RW5WbGxXVjRfb05nNDYycnFRTUdtanJ2TldTZDl1U1JQX2l1Z2g3Qzlmc1ZZNENWQW5LTjlWcUFob2U1VUs1RmNkbnBoMFRvNWpBN3ZEOEJlWUk?oc=5",
+   "source": "NBC News",
+   "lang": "en",
+   "published": "2026-12-22T20:39:16Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "df0aae8e1aba7837",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX launches Starship as it aims for full rocket recovery",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeHpxTUNpc1NFR0t5X251UndINEdQMnU5SkhlVkl4U0Q1dW9fNWw5dmpLOEM1VFZnSGRNelNDQlRpZ1hWSGozZlZNdTQ1SEpFcDVBclhLaU9RelhuU1Y3bGt6S1NCV0RMUHVUY3JxYnQyUGFuM3lweWJ2UW9KM25XTWhTTlpGNnhrVzQ1bg?oc=5",
+   "source": "The Journal Record",
+   "lang": "en",
+   "published": "2026-12-22T20:37:59Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "a75e81935610f18b",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla's Level 2+ driver assistance approved in Switzerland",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80NWxDV2Z6a2gzeU85QUp5a29MVEF3ZXJOb2kxcUxieXJGN1BmaGNFOHBrRk9MbEh4SkFLbmpkVU5qM3dGVGtfUFY2S2pOQjhwc1Jtb2VPOWd1d3FWMUhoVENoSGlUakg4TlZSMEEwQ0s0SW1LdHQ2Zg?oc=5",
+   "source": "Digital Watch Observatory",
+   "lang": "en",
+   "published": "2026-12-22T20:34:16Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "81cc69cdfc77ca60",
+   "kw": [
+    "spacex"
+   ],
+   "title": "スペースX、世界初ロケット完全回収に成功 再使用でコスト低減に道",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxaE1id1VuRVI5b0ZTWWFPM1ZYVVcxZW9LQUsyVEdhd0NORnA1R2dSV0QzTU12T1F3VDZDYXVfbzFEM2RKOUFUcWp4aG8xckJoQmtmNWNrMEFXbWIxQVJJR01YSjhaREdMY0lRNQ?oc=5",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "published": "2026-12-22T20:33:12Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "a89577cf49976f1b",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX's Starship lands in Texas, completing first full recovery of orbital rocket",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5",
+   "source": "Reuters",
+   "lang": "en",
+   "published": "2026-12-22T20:32:10Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "b4af6e237f49b739",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX completes world's first full recovery of orbital rocket",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVzdhNFhiX01TdUZyM0ZuYVUzU2dqb0dtb0hnbjlEODEzYWNfUTRaZjZBbW5tSTZ4QVM4NXVCbW9WUzR1U0tnSUxrS2NRVHpNNC1scHY5YjZxYmxiTUVxQ2szZ0VxN0s2aEQySm5JQ09ybDNsd2I1SDQydlZobXJsMFFUcHNnYzNkbkZPZEQxVW9iYWY3a0Y1Wkxia3ZvX1VV?oc=5",
+   "source": "Anadolu Ajansı",
+   "lang": "en",
+   "published": "2026-12-22T20:31:30Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "5c0f115e5b78ef61",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcU5FUWxvbFdycTNqSV9GNUNhUzRBYmVVaVlJMnR3dkhtOGJCNWk4dFFZUzFPd2p4c0dZT0EteFU4Mk5PS3RYUnI5TnM2OEp1bmxLcEVqTzZycGc0QkFELV9vU1REeV8xOFlVcVFicGM0QVpjczk4MGVNVGRqZUxuaG5qdFZzVkZnSHlEQkRsR3dveUNUNlRrZ1ZhUWJ1eHE2c3B4RE1nT3BLRzQ3YWtkSGZfVllYdmwzel9SUnBMWlFBXzRrRGNEekxXR19xVHJfLUVJSXpwSjN2UGc?oc=5",
+   "source": "South China Morning Post",
+   "lang": "en",
+   "published": "2026-12-22T20:31:23Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "c39c32fd8c0ccacf",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX recovered Starship and its booster together for the first time",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObTVITW9zdVBGbXk1bHFyZTRRV3c4MU05cUdqUGZnV044RXRvei12dk5GRGtDaTBPdkZJSWdnMGRCd2NwWGtia3VrX2RnVFNuLTNRZUpDMUp1a2RFYzZwRmI0VzlhaVo4c2VnSHYyXzh3SG93SjByLVNPcUdHOHVldnFuU25CQWYyaEgwLVduWVBIejRYaGNuS2czZlh6ODdlbnRfZmJaNA?oc=5",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-22T20:30:12Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "4f90594e2becb3f2",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Watch SpaceX pull off a historic double catch of Starship and its booster",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2pSNTdfbVNZaWFPMGU4TFZhQUFmY3dtVlhoaUpYMVVhSTFfMld0M1JSb3VhaFhEY3FuRmZsem9tcjlKSnRXNW9DVmtXQzZOZzVpU1dDbEVaay1CQ3J0SUhOdmtuZ1l2bGNsOUEwQXU2MmR4Umw4MnZCX2EySE4zd09iMVpEWC01bEl2RHRYUXloVFFGZHR3WmhrajJ4OHFESmg0UXloR1BsZw?oc=5",
+   "source": "Business Insider",
+   "lang": "en",
+   "published": "2026-12-22T20:29:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "bb4d9e896b55f61c",
+   "kw": [
+    "spacex"
+   ],
+   "title": "City of Brownsville, TX - Municipal Government. . History continues to be made in South Texas. On Starship Flight 16, SpaceX returned and caught both Starship and the Super Heavy Booster at Starbase, TX. This marks the first full recovery of an orbital launch system. The mission also deployed 24 St…",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2VGLXRLcG1QMGRCa0VuNzM5cENMS2NBRGJQX3BWMmlTaDVpVjNxM3VVYlhpQzFPeXY0UnFEdnlhZHdRMWRwbjlETE9PSEZfQmI3bmZaWWY3eEs0alVHa29RdUh0WTl5MUZSN21rakZiT3I2azl6RDAxbGNRNkZEc0l5Wm9SX3Nab2xvMlZKbm9SWFlZcTdySXplUjh6T0lM?oc=5",
+   "source": "Facebook",
+   "lang": "en",
+   "published": "2026-12-22T20:27:52Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "20cc3b8c1799612b",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Starship lands at launch site for first time",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEJuMjhiQUhjTk94c3BFVVpWZHpqNlNGZFc2ZVhqZFR2bmF3TWo4YWpEb2o2THpJSGdnb0NpVE5rbFhhQ2lmX2Ytb2NkZjhNem96eHVYYjVoZWsyekdka05rWVJ5bUNLTVY3YUtFb3hfQmFUenlPZ1dLRjJ5TjVUZXJVYTRVMUVGdkp2OWtB0gGTAUFVX3lxTFBkTDFabm44NzJraWJ4RXg3M2dqYVQtampSSlh3Z29wZW51YTg3ZVZDRzdnS3dBc053VGRDVXQ4Xzc0dS1RbzBjRldXRXhkVlhmYnljNlNTUTVVTEVkY2h0WEVqX2NNRXJvc1NZWENGQ0FpMDJhSXIxMU5nNHZrOG9ZcFd2TnZlbGd5TnozU0xFR096dw?oc=5",
+   "source": "upi",
+   "lang": "en",
+   "published": "2026-12-22T20:26:48Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "304789e76495ae88",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Launches Robotaxi Referrals: Here’s What You Get",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUGpUYzNVTXNvRXBiTC1JSS1pajZLSkxZRVNHMGtCX09YN2x5SFIyTTJLbGhjZTRmb0lPLVRDLThXM2FiVmtqS2NJN2RyOWpKUDBwc2NGVFYyVk02cFlpQnYyWV9iMGxoYndSbUVHNDdJdEdvaTlOSElLV2hNSUt1Mm5oYTlnaW1oUnY1OGFCZUphcXRIb3c?oc=5",
+   "source": "Not a Tesla App",
+   "lang": "en",
+   "published": "2026-12-22T20:26:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "ba6d4d73297e995d",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Catches Both Stages of Starship on Flight 16",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWkczTEQ1SEtmdHJhc0c3YWNzODBWZTBvT05ERDZkVEIzakZyVHJYdHNIMTdhZVNFR1d1YS1Gbzlic21iSnlBN1oxRWxEV2dWbEJrcHpxNWVpbUsyUEtXVGV3NkowXzUycmFyX0pKUnVZVEhiVTUzVW5iRmVueHcxT1VVMmVwTUxsczNLODlxcWI0RVdCZkUwbQ?oc=5",
+   "source": "The Defiant",
+   "lang": "en",
+   "published": "2026-12-22T20:19:34Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "9f33af69a5995e78",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3RobVRnYmFsR1FadU9XZHJjeF8wM2xKN2R6QXplLXJnZ2FGTU9waTRLdXpKNUF1RFdCQUd1ajQ5aDhpZGNCQ0xTVTRuWC1KRmVkMVAzTlpfS3RsYUZPa0dvS1NNSUVYMDlhTWFKZUo0UmJkSEZmRFlMMzJ2ZTZiUWlaVjhySHdjVmJNRWFaQUtCeGI5QUFLaGtvcjZVM05GYVZ1TVNHNDVGdDlidjJpSlZn0gG6AUFVX3lxTE5Db0VNUE5mVXdFMjlwWFJOM0ZlM0hITm41U3N5RGgySnc1VmZGbzZsb1F5YTlad3ZYY0N3UTdFcjMxNXNNRHQ1UnI5b1FnUlJzN2FGN0dJU0ZkdjQ2cGg2eHdPMkY2Rkt1RGg1N2ZwbEpzVkxPM3ppWmNuWWw1OHlpdjJBUE4ycHkyQTI0U0hNeEJCdXZyMEV0ajVTNEVUcFpTSTJkMlhNTWxYY3pMWFpmV2F1SVU0ek0wZw?oc=5",
+   "source": "NBC 5 Chicago",
+   "lang": "en",
+   "published": "2026-12-22T20:16:08Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "9d968932f72c9a6c",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla’s $8 Billion Chip Gamble: What Do Shareholders Get?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONGlVY281YWpWVWlEZHBaY1MxbDZnUWl3Y3Jiel9iM3lGVlZCbDZCOUNROThlNHBhZ2R5c1pmU0VGUEg3d3o3azBfWDZJQmdGTUlVeUxtVENKanFWZm5GbWpmM2JwbG5YZkRzYUdOQk5lb3E0cjRQeVlBSE55aFgxNklRdlJsQ1F1VEI1SUxWUzNsWmloWUxIb2F0VHY5NHFFcFE?oc=5",
+   "source": "24/7 Wall St.",
+   "lang": "en",
+   "published": "2026-12-22T20:16:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "db992af53a467268",
+   "kw": [
+    "musk"
+   ],
+   "title": "Is Elon Musk's $20B SpaceX Pledge All Hype? Parents Say Trump Accounts Are Still Empty",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY2hnV3NYN2lXVjRIVmhhMlFaX1BNRUR1MW0zRkhoUG9iSHFjaW5aWWRYV0QxVkRoMkc4bkNwX09uRGgzMWVGeTIxd0JRTGc1LVltQi1Oc0FwYldLSzJmTDhaTkE0SDRQNzNmb1l4VXQxWTNaMHNFTmo5NHczT3FsLXFFcDNHRlB4YkFzZGxyRm1IMEJQOTU1OEFtYW9lcmwydTd0U3h3ekFGODdHc3Iwekt3SlFtd2kzZVlnSEp1UGlvd3dUUndrY2xVRGx1Z09qQUJtRmNkMTlYMnlVbFhldlZaS0M0RXdGaXFhaEE5cTI1UzJkbURF0gH8AUFVX3lxTE80U29fQXZlLVRGY1NhWnBsTmVDQWt2UTJQMTFwa3pFczdZTDhaVHZrYlJPdTZjWlk5b2gxWVRxZnd1cnI4ZXRQeHNQY0l4RktZWWR5clN3cTdsRzRUa2k5Zjk4cGFfNDV0SEFSMU5ZajVYcllQZng4c05YU3BaWUpLWGNhMjdrYnJSbGFGVkdSODh1YlVtNVQxcGJlY1ZFWFBoOE50NWlxOVN5bVI4QVpIUzctUHViSkhRRzdEbEtKb1lWS1U1ZlZWXzFETmFlRHIwb1EtLXE4WVJYSE0yWGRrNVBMdm1KOFlZQ2syajEwc3FlX1pxTU95d3RsMw?oc=5",
+   "source": "The Times of India",
+   "lang": "en",
+   "published": "2026-12-22T20:15:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "679323b23b39385a",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Achieves First Full Recovery Of Orbital Rocket",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1F3czBKTm9pWl9vNTMyMG9rNW9pakJndHltanAxcUFLaGNsRUhaN0lUWDF2VXN3OVFFa1dWdDhuODU1aS1zRk9tY3Z3azVVd3R1aEdpbkZnckhjNmxSeE9BWmpmY0Q4clVHVFlGcG1YSHhLampGRGFYUjZTQ041VkgtaGNscnJ4dGMyeDg1T1NQOFpHZEdOektCSGNxdw?oc=5",
+   "source": "KFBK News Radio",
+   "lang": "en",
+   "published": "2026-12-22T20:13:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "9ac3b730fca00b53",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Watch: SpaceX scores its first double catch of Starship",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1dyb0NFME5tTmFDTFhDWmY1SXIzNFdmRHVsYjVMTnh2XzBPc1hmR1FoQ2lSU1pBMFFiX2p0aHktNk9tRTA3dFFHbjRjOTJJOVhXT0JSZXhLZUdBV0VJRVJKbTdvVGtVbnNhdXY4N3I4dHRjRHc2SGJtSjlhVFNpUEhpVXBsWWpiU05EeldXMmhnRGpYZFB0S0pOdmNSUQ?oc=5",
+   "source": "NBC News",
+   "lang": "en",
+   "published": "2026-12-22T20:12:38Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "5ba55c4e6f411f65",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX completes historic 'double catch'",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "lang": "en",
+   "published": "2026-12-22T20:11:52Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "7e8b4979d8544f53",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Model Y leads Dacia Sandero by 2,326 cars going into December",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzdJLWlxSlBEemtqaVQ3eXJGdHVacjZ5X3NleVNmc3RXS2FLLUpnb0F2b0pJYXJkclU5cTQ4X3I0QnQ5SE9OcHZLVHFaY3pLTzRVNE05bnRFZ0tWNUQxaV93Q3JpanhTeUVTdkd4NEtiWW9IUXZNWV93Y0duVWRqMEJYV3VFdw?oc=5",
+   "source": "AutoNext.co",
+   "lang": "en",
+   "published": "2026-12-22T20:05:44Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "5f136f66b906004b",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX catches Version 3 booster after Starship Flight 16",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT3ViUnFkVTc2MXVFRkEtaGlnR3hKV2FzQ1JNU2xzWWxtQjBtR01KdVB5WmJxUUFDNFF6QUY5a0U4MWl0c1hQV2ZWajBweWo0R3haRjFJakc3S1JrNlRjVVh5RDRINkk1UXlFNzRLckoxLXFNYlVOejUyOUR4UFRiQnd4d0hKQQ?oc=5",
+   "source": "Ticker News",
+   "lang": "en",
+   "published": "2026-12-22T20:04:52Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "037345d2067601eb",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX makes history with first-ever double catch of Starship and Super Heavy booster",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3R2aDFzNE1veDNRczRUYXBWTDN1TjJYUnBJd2JsbjZIM2s3aFQ3RGd1Ql8taGFIc0JLYV9rQ2JEMnplam1GU0x1eUY5WWZia3RXbE1CbmFpX01UbXpVdkZ5QXkxN0hRVlQxTzJUdEdQSHpSdkx5YnNMVXotODdDaFN4M3NSaS0tNEV4aDFnNG5tWGFBa1VVMmZxLWJBWW9HZElDeVlTb0s4VnJ2UDZLSmNR0gG3AUFVX3lxTE1JUUYtVENoV3FxcXg0RDgzTExYc2xnMlhqSHd3dGZrQTNTRk91Z3lzRUs5RzBmcHIzV3lMdUMtU0ZUMVBhYzV0TktvNU94aGltZ3NHQ2JqbXllMm9IZDMtVkRjR0k1NHE1ZDBzZklwWXpmT1JkdUR6dVNVVHo0SDd6Z0k2TkVzdjl3OWxPNjZVOHJhcmJoQVVFZTcyUTZrcVRrWndZQmR1WWNxRDJVWXlKdTZhTzY4UQ?oc=5",
+   "source": "FOX Weather",
+   "lang": "en",
+   "published": "2026-12-22T20:04:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "7291538b315eaddd",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla FSD V15.1.4 Begins Rolling Out With Reality View and 25x Intervention Gains",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaWV2WE1nWXhfREtST3BCLXJUWnVBUDg1RGxzOTRndlllbW1maG5sZHdCeld5UlFwT0labEtrQVZ1b1NvVUw1blF2TmxDVURkaG9SbFlpZ19sU3Z3T1E4VEJsZjJqZng3Nl84dGY1VWh2cVlVZVZ1RHBuVG9rQlVvQlE1cFdiTUJJN0J3aFpOMWp5SEs5ZjBWZHNsM3E0Y182NmlFdGVuOS1Nay1zdEZvTnpLM0I1M1k?oc=5",
+   "source": "BASENOR",
+   "lang": "en",
+   "published": "2026-12-22T20:03:53Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "7d952131b81bae1d",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Jeff Bezos-Backed Slate Auto Nears Competition With Tesla and Ford: 'Production Is Rolling'",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVjBNUXpKQVVQYzlod3ZNMll0a0RFMkN6Q3YzdEROX2xfdW1aWU8yWUY3MW5UVjhRdjdEQkpNWXR4UllUSnVmRGl6VERUbXFjdWV1eDFyUTVKOF9XOTdUZGY5YmV2R1VyUU9KTlpoV3hGM3hyTkdKNGdWVjZqLU5QQUN3RWNucmxTLXY1ZG9La0k3dVUwYVpIcV95LURWb21XOFV4bWVzeVc3ZDdhYjV1SHIxcWdKbDZwRHlCYzJ3S2tVOXJORWlfakUwZEcyc1hWRnd1UjlZbWloQXNiMUFoSnk5c2s2d3c?oc=5",
+   "source": "Benzinga",
+   "lang": "en",
+   "published": "2026-12-22T20:02:38Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "68b75d56a9fac521",
+   "kw": [
+    "musk"
+   ],
+   "title": "Lincoln Project (@lincolnproject)",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CdkNNWkJDeVdmWll2cHJFYm5peS1GZDVRQlAxM3h3dTJBQmZ4MEtLeUtvRVFwb0FNOFBaSkNKUWhNYk1xSDBEa2pQbnZ4NTlBb0ZERHJLVkF3UHBPZzBlWklGaw?oc=5",
+   "source": "Substack",
+   "lang": "en",
+   "published": "2026-12-22T20:01:05Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "487d4de388df1a15",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbnRQRUJFMEZuaC0yTjBESHd4QjdMeFd0TkEzQ0hnSFRfZlhmS2JqaWZvb0lxaVQ1YWMtVUdMaVlXOWNoUWJJR0dtMHBDTWh1NzBBUm9hOWowV0gzamt2X3ExVWtPd3pvMy04aWt3M0NrdDFBNjFfdnhTUExhSjVzaEVNMUxDNXZGaVNsUjhEcjN1MVRyYjBpel81VjRpLWxXb2V6RUkxMVpZMDZJOEJYUVFZQ2tSMnVLVEtvVzR1ZjVuNFpVRVNiekYta1lqNUdCZk94X1VXRFI2MlM5X2VDR18zZm9zRl9PZFE?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "published": "2026-12-22T20:00:41Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "2b6f00acbfc6c1b6",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVprOG81YXQtQ19XSE9LcTd0QzJUSy1EejZqTlBzNFdwNHJiZGUyZ0Q4THA3bjgxdWI0NkpESWUxcGpvMHpaWjNXT29aSFBRQmxYbVdLc1FWUGkzX0I5bUQxWlNDN1pnaWN3T0JndjRYTGxvMjBjTkVpWmJzNm1vSXdzQkYtR3NMcGVFeWNR?oc=5",
+   "source": "Global News",
+   "lang": "en",
+   "published": "2026-12-22T20:00:37Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "99204d9282d74e1e",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX makes historic Starship double-catch",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WUUJPM2w2Zkh0V1Zsd253bWF1dzdFM2NSZ0ZrN25HcWdNdWtrRWI5VUJjQnRaV09qQnlKVll0akJKVll4M0xJUGlWbTFfODlHa3N1dmNCNUdYdVBrbTVYWTdyY21lMXE0azN5MG9teUpfaE8w?oc=5",
+   "source": "Axios",
+   "lang": "en",
+   "published": "2026-12-22T20:00:28Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "1f990158333d05c3",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
+   "source": "Payload Space",
+   "lang": "en",
+   "published": "2026-12-22T20:00:01Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "4c81ec30d707a2c0",
+   "kw": [
+    "tesla",
+    "musk"
+   ],
+   "title": "テスラ、複数のドイツ企業買収に意欲 ヒト型ロボット量産見据え",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQR2tmdjFqVUJXMmtuekxnSUpYQU81OWVESXgtMUdpa2x2M0JfTnJqRFY1RU1td2JnSEo4ZktRbXFnRjBGdmt5T2tsZldNWVpQSFAxell3VmpEdzRHUzIyZXpCOTdLZXU4X2RiXw?oc=5",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "published": "2026-12-22T20:00:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "1a83ca2910915b04",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX shares to reach 9.2 million American children",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYlRBUlhHM1JyNm96MHV6UThtblBGbXA5djNPQ3FTcVFrT3h6em44V2FFZmlQU3h3UmRsTFc5QUllNEtkOXpBYWsxNGZFQW1Sa2xrb3VBaEVhV3ZNRnRWQzBtN2N4Wl9Jbzg2STRRTmhpQlpzaWFBdTkzYm5sRnZBOTZGOC1qOHNCMjRVMENqVkdIQ1QxVUVEN19oeHdRN1U?oc=5",
+   "source": "The American Bazaar",
+   "lang": "en",
+   "published": "2026-12-22T19:58:24Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "b11abc75710a48e3",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX achieves ‘Holy Grail’ landing as massive Starship spectacularly caught after returning to Earth",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUdGZUVNWFk3SlJMRnUySTVBWGRVSWIzM3B6S2JTcHJhLUFBV1pxWHItdGlncEMwMUs4TVIzNzdBV3JNcDlqZWcyQ0hjNVVKZXBFdjI2MDZrYzFja3VUX25ISmlqRkl4SXRxLXM2enBidmxaXy03T21vV2M1R1ZOdTYxM0liTGczYmF3Z241NFNCM1hVenpMaFBHWQ?oc=5",
+   "source": "New York Post",
+   "lang": "en",
+   "published": "2026-12-22T19:58:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "8b71fc6f7cf95db4",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTNJaWJ5cTAzbkU3VDdMZkxDRUdBUWpzX3VDQm1hQldINndCc3V0RUFZNDN5QkJ6Vlg4UmNPZ0hBTW9HZ21FQ0ZaYXYwWHVtVmp6V2piNExOOV93aVptOGZsMUNGWm1qQ0ZaQ1QzOUZzcDMzZGpUTUE4ZlA2S1hGZ0tR?oc=5",
+   "source": "The New York Times",
+   "lang": "en",
+   "published": "2026-12-22T19:56:19Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "838c50707c8e23a6",
+   "kw": [
+    "musk"
+   ],
+   "title": "Elon Musk's SpaceX successfully recovers Starship booster and spacecraft in landmark landing",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ1dsUkNka1BiUTQ1clNrQlMwdDlmOVZ2U0Q5V2NxaEp3SEpDMWUxN3BhbFRPMzZybVlDS1YxMHZwNXJEZ3BlYzR3QVE3R01JWFotNjR5TzYxWV9wUE5MTDN4UWVrZ3U1NnZib0lXdFQ4a3p0ZXY3VGl1WlBkTU9jRDNmaFRVc1RCQmx6RmpEVzRkMDdSeTVmRUx0TEJZRUtyN0JFS0RJNS1hajloRnZpVTNKWVZDM21SYVhRSVZXUWVtUdIBxwFBVV95cUxPQmtMaGs3Ti0tVVJlZldhMGZFU0EzNnk3dUx5MFhXUVRaWi11dF9JYkpqeWhTSFR1NDM0bThqTnFEWHdJVlFPRjlvZEIxVWFESEZBaUtwdWxIZEhDNlc3Nm9raU01aGJYRXhwMXYxbGdQeUlBWVB3NFh3VjlYUE1BdzlMY3dhNk9UR19EZjlEdnpLUlU5eXdmREw0N2M2SVcxaVk3MjFWQzhBa3JtcXI5YVpINEc4WGtiUlRHamVSVF9ydkNqRXQ0?oc=5",
+   "source": "Firstpost",
+   "lang": "en",
+   "published": "2026-12-22T19:56:06Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "0445a5a77374d0f8",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX wraps Starship test flight with unprecedented recovery of booster and rocket",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMXpObFQ3ankzNEtubnVVX0I2dXgwT3BGYkhmVlFzaGxmVUh1MWJhcDJsTXp0eVFRSUQwWWdBdDA1X0w5NGZhR0czamhad1BIR1c3TzFjRHZ5bGp4eXAxdTk5NjZlY2w3LVZUdmNJaVQ1SW5SY3dlcnpYV0dIcVBSMnhISUhPNjVVc2Mwd1pjOWtKNy1ZUUpOMHV4dFE1N2pKQ2lfaFdGd1BQSEdmWEI3QXhUYVBhZVRCUndkampZNUZSWU1T?oc=5",
+   "source": "CNBC",
+   "lang": "en",
+   "published": "2026-12-22T19:55:33Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "554ed586427a5312",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Starship achieves ‘holy grail of rocketry’ with a ‘double catch’",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1VEcVY0NWtTbmJkUXplczdVWkI4RkY3Zl8ybTVjQnlvUTROZmV4NEVFV3NJSk9rWXRqS19ZMGhQNzQtT3Zxa1ZmejRQMWRldjhzVGR5Z2pzOWRITFAwUm1QRUtsZlhnWURoWnBzOVpwZEs3THpqME9wTVpXRWRVOHlNRENINWR0Q2NzN2dKSTBtZXpYdDJXcTFLRmhqRnJwZnBqbVF6d2YxTXhuSzBSSWhPSzk0aTI3QjFIbUdR?oc=5",
+   "source": "USA Today",
+   "lang": "en",
+   "published": "2026-12-22T19:52:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "f51028218815ed30",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX launches Starship to orbit and back in latest test of world's most powerful rocket",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaXpPVy12bnIxMlFGb1l2T2huQzBKM1g3aGFjNWk4LXZxUGpBOGF4YWhoT0ltZ3B1bXJocUVYUzQyRElhdEFpLTVURS1USS1jR1dDV1VobVFrd24wbDJUcVlPcGhDZzFSSUlaUG9tSUxGbE54U09VQ1haSXFtSjhJeU5oTWU5SG8xYUR1OWRVVy1GcnJTLVkxUUpDc1h6RXBwUnBCNTJwcFYtQmQzTUE?oc=5",
+   "source": "CBS News",
+   "lang": "en",
+   "published": "2026-12-22T19:51:48Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
   {
    "id": "d692cd8d256c5196",
    "kw": [
@@ -17,9 +501,88 @@
    "firstSeen": "2026-12-22T19:51:47Z"
   },
   {
-   "id": "45010c5a1baae93f",
+   "id": "f52c42d7375365c9",
    "kw": [
     "spacex"
+   ],
+   "title": "SpaceXがスターシップ軌道船をテキサス発射台でキャッチ、歴史的飛行を達成",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xdU5JRmZYc1VvMHp0bktEcE4tVjFZT2hYVmZHNTFxcXpyTW8xUnZ1VlcxZ1JXczNsbDdsRi0wb1E2YzF1VlVITk04YS1veXZlNmlWYXpHak9PWXlGTEcwOEtGX1BiT0NWMmtTMklhS2Y?oc=5",
+   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "lang": "ja",
+   "published": "2026-12-22T19:51:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "c7e19ee15f0c16a7",
+   "kw": [
+    "musk"
+   ],
+   "title": "Elon Musk and SpaceX Give Stock to 9.2 Million Children Through Trump Accounts. Who Still Qualifies?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3ZCSnlVSkE5eUtnOFFPcnlvVVdYZG93eFlNTVNYTndWZkdwZ0ctNFRhMEI5Vl8tTG5nenRWSl93dUVZOUx5azBiOTFJcjAtbEtKODBYRm0yNkpzTndTNTNCeEJKbS1oWVkyV1BEV09RN01mazFVMy0wdkc3cDRaOEtSMExrNHdralBSUERiZ29xVUE5U2I2ckpJeGdZcUk?oc=5",
+   "source": "Law Commentary",
+   "lang": "en",
+   "published": "2026-12-22T19:51:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "ce7a92cb53504b5b",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Starship’s return brings sonic boom",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PNENVenZVSHNNRWRJXzhLaERKOWRTTXJXb1dkUXNfMUlna3A1TWd6am40UEJqM2hVVlZwX3pRSVZDa2JLd3o1Ykk5a0xGcXJmUzNSN0RlaVJjNUZNdkl1bklzMUVwWlpSVHk4MUNIWjRJVEVzbmZoTnMtQ0UxQQ?oc=5",
+   "source": "KGNS",
+   "lang": "en",
+   "published": "2026-12-22T19:50:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "b26b6af3b5a15e4d",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmEzM24tcGJMUXd6VXc1cFlnRV85LWxqWTREZTdyZmNrM3ZWZGxXOTZ1SWtNYnZwRS05TU9adzUxdzBzX2pfSUhVdWN1SEc3MGY0Z0JYMmtNd3lhTW15WXgyMlRDX3ZKSTFkQk16eXFiTUpnc3R1d1ozNW1DU3EtREVQREpzV3N6MnptZEwyS3Aybkc1OEQ2aDlHNUFjOHNQVExWWE14d0ROZ9IBrwFBVV95cUxOSlJSU3lPekJTbk9vazg2YmMxbExrNHdNcmg3RlNEbVR2UmlIbUdfNjlqTTF2d3oxQkthWHFETWVLMWRHOG9GQW5zWWFPOWRpSmFfS2F2THBVWjhsa2RNUmc1QzkxYnJpME9mc3BPaml2NUEtRXNKUEJfTkRTdW1hM2Q5VFozOFFoNVdORFI2eEhiMFZjRFduNEdTMEl5ZFpCbDVWWnZseEJrb3Fua2Fn?oc=5",
+   "source": "CNBC",
+   "lang": "en",
+   "published": "2026-12-22T19:49:54Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "9b97ca41b4638bdf",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Casar Demands Answers on Texas 'Rubber Stamp' for SpaceX Data Center Gas Projects",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15UGVDUV9qUDZOV1Q0SnllaUpaUjFYTEtudkNHTjVGQXg3MGpOdmk1YkRQSkRsRFFtWkFySjlDVEVTMnpteERuS29iMU1BSHg3dEJieENwQkZ2T3dnc1dyLVZydVBzSzcyNVdld1AtTmU?oc=5",
+   "source": "Common Dreams",
+   "lang": "en",
+   "published": "2026-12-22T19:49:54Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "230601404bc0fb13",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Recovers Entire Starship Rocket After Test for First Time",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWkZKR1AzM2p3R0xEbWwxQ0VQVF80dTZxQ20wMUtVdi1JMVVpNmFLaDRlQWxWdTd4SDNGTUQzWXp6SkU0MGNVbjA3VlQyMFFGNFhFY3NnUVNGOEtUR2stRXVRckUyTEt1SDZKWFhlSmNpeTlzLXVaYlNublJ0dmV6ZmJXMjlGMWFmT0I2SnVNaTctRDFhRnBmU1cyT0VnTkl4MDFzdHVvSXJJaWt2SS1PcFRTRXlpUQ?oc=5",
+   "source": "Bloomberg.com",
+   "lang": "en",
+   "published": "2026-12-22T19:49:40Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "45010c5a1baae93f",
+   "kw": [
+    "spacex",
+    "musk"
    ],
    "title": "SpaceX completes first-ever double catch of Starship and Booster",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW5Cb2hNOWJyVG1JVUtQcU8xZUQxd0lSdU42eHFlUDRqQ255bTMzeXJPMUpjcHpsSEtDbGFkSWlSQTlkVHEzM19DTkdPNEdIU0JxWmYyQjE0b2xxeWFVMm5VTUFLX2ZGaHZaN1FJTkhINTJHa29vY2Ytd2ZtcXpfdlV5N2c1NEZMSGdVSU5laFM?oc=5",
@@ -43,6 +606,19 @@
    "firstSeen": "2026-12-22T19:51:47Z"
   },
   {
+   "id": "3a14254778ea4681",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX lands Starship rocket to complete historic 'double capture'",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2pEU05EQ0J3WFhuNFVsOEN4dThPbzJuRjFlV2ZMUHBGZVdPc0RhcnhxZVpKWlI1aGdFRWVHR0RIOU1zcDItSWpwNVQ3N1BjVlJ2U3J1NHBoRVhqandUenFadjl3OTZqNWcwV2V6b3BERVZhWkswem5Sc0ZKdDNGR0xjZGd2RUx1VGFPbTJIRXVueER1VzkwNWhEQlMxT1hVVGc?oc=5",
+   "source": "Sky News",
+   "lang": "en",
+   "published": "2026-12-22T19:48:32Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
    "id": "322b22401f0cb952",
    "kw": [
     "spacex"
@@ -56,6 +632,19 @@
    "firstSeen": "2026-12-22T19:51:47Z"
   },
   {
+   "id": "9573a56cca58f523",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHpON0cwcDdfQ0tTdlU3aDVlOWIxeEU1NnpxVG9GTFNMdnA5Qi1kTlVrdjZuMTZXZ1czV0MycEdsUXlaYjZ5ZVptUWNoUDVCWGc1NDEyTUxweUdWcjZMN3c4ZTNrdUgwaVJCYmo1YnB1X01LYkZreHZZYjRqY1ZWNlZBVlh0MkV3YkdCajFKbEhVYjZuY2sxWlFyVC1HTE84Tk9wX3pic3F3cUlFWHlwcTBTRE9icUpMRGVaamo3SjJaUUc5?oc=5",
+   "source": "Scientific American",
+   "lang": "en",
+   "published": "2026-12-22T19:46:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
    "id": "3e6e729476d1499a",
    "kw": [
     "spacex"
@@ -67,6 +656,32 @@
    "published": "2026-12-22T19:45:21Z",
    "summary": "",
    "firstSeen": "2026-12-22T19:51:47Z"
+  },
+  {
+   "id": "b5a534095baf49db",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX successfully recovers Starship rocket's two stages for first time",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWE2WXo0aEFJLV85U2FSQzM3OUJpVjFWUXBvZXpqQ09kZXZzaUR6ejJnMl9CQ0YxNy11bGhKWWU1NFRUTjcyLTZfaS01bnAtYzhtQW1jNFcyLUV0VEdfYll1bUpNRFJ3RGhfUERHeExscDBUZ0dGS0ZXUENid2RuckRubHhzNElIdUtNNXFxaDlZYV8xYktHWGtISDhndWtRVlhnTA?oc=5",
+   "source": "CBS News",
+   "lang": "en",
+   "published": "2026-12-22T19:42:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
+   "id": "8a38b9212bf54ec7",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Just Grabbed the Holy Grail of Rocketry. Starship Aced This 1 Final Test",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZGw1d1hKY1ZDTUM0RmlGd2NpbTh2RnlmX0NXM2l5SDloenBpa0t1UzdWTDJjanhSanFvc2RrOGlZMFJXd3ZIa2NPdzFBbWFDZ3dMZ0w0YUZoaTZjVGVodG9GMjNJYU1VUERUZ2RCek5qekIyS2F4a1R3cmxuUmRhWHBpWTRXRGEzcGVpRDE1R05pbUVuYnp6MzJ5bEVYWFdtM3U4OVN2ZGlXVmpYNXpLc0tRTFZYVWlXeEpFRDZjOA?oc=5",
+   "source": "Inc.com",
+   "lang": "en",
+   "published": "2026-12-22T19:35:40Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
   },
   {
    "id": "09226c0691698efd",
@@ -106,6 +721,19 @@
    "published": "2026-12-22T19:27:16Z",
    "summary": "",
    "firstSeen": "2026-12-22T19:51:47Z"
+  },
+  {
+   "id": "668c729f5a10f2f7",
+   "kw": [
+    "spacex"
+   ],
+   "title": "WATCH LIVE: SpaceX aims for first full recovery of orbital rocket on Starship Flight 16",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0X1FBVVhpalVDMGtuSV9FQ2VjdXE3TW9ZYUluQkVzMlFTMFNQdjgxRU9ySmZzUnpJX1pSazBOcDFwT1J3dzZVVUhjd2hNYW8ybGtfU2JR?oc=5",
+   "source": "Fox News",
+   "lang": "en",
+   "published": "2026-12-22T19:27:13Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
   },
   {
    "id": "5c2b750da470f2a1",
@@ -148,6 +776,19 @@
    "firstSeen": "2026-12-22T19:51:47Z"
   },
   {
+   "id": "fdd4c3927bc20532",
+   "kw": [
+    "spacex"
+   ],
+   "title": "NY Children Get SpaceX Stock In Trump Accounts: What To Know",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVWFGZmhocHVJc2FMREZXejV3Q1hGdzN0UzJKRjYtUzhLTEJUUExtVnBDcUExanpLX3FQUnNUN0JmczRJczZlUWhRUDRCUEZUOTFBV2YxUHdlbVQtSy12SG5mWS15UmRzOWJMTjhnYVhGdXhYbzZDQVg4bDd4NnQySDg1eklwT0RSNFQzWjVyMFJ2d1hrVHM00gGwAUFVX3lxTFBQUHYwalFPRUhJdjBqUFJFX0FmWlpYOXk5NnRBWGFualVtR2o0dE41QTFTS3E1T0ppMTByY3Bwdm0ycGNZVm9WVHN0VWxtTDlWa1RuQW95YWtUdUh6cUpLS0pydW9qMDdHZXBaenBIa2M4eDR1d1RpR2lrSDh3OEZ3Z1BKSkplX0FTZE1uWHhYV1dWTlRJbGRwaWczS0poVlp3SmJabzNFa0IzWS1mMVRl?oc=5",
+   "source": "Patch",
+   "lang": "en",
+   "published": "2026-12-22T19:20:33Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
    "id": "a6dbb8fc02bca9d8",
    "kw": [
     "tesla"
@@ -159,6 +800,19 @@
    "published": "2026-12-22T19:18:25Z",
    "summary": "",
    "firstSeen": "2026-12-22T19:51:47Z"
+  },
+  {
+   "id": "0857e8ae02486a9e",
+   "kw": [
+    "musk"
+   ],
+   "title": "Trump Accounts reach $13 billion after Elon Musk’s donation",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPel9OLVRiNTJsRUItVG9BbXRSQmtKeThZdFlMUmxBX0ZUSnQxTDFlOEtBTnB5RENKQ2FZOUx1MFMzVWFRbnRNU08tRmtaMzE2Y2JTX1Q0VXhzQ0cxd2xCUFBLZWRnWklfcTJubldHTzFWb1pKdFl0RzRPcDJTaUVDNUZ2NXlTWkc3WkdPaGtZa2hQXzZzVFVGMA?oc=5",
+   "source": "The Hill",
+   "lang": "en",
+   "published": "2026-12-22T19:16:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
   },
   {
    "id": "e6e68dcfc5d2b00f",
@@ -202,7 +856,8 @@
   {
    "id": "6da7af30952645aa",
    "kw": [
-    "musk"
+    "musk",
+    "tesla"
    ],
    "title": "Tesla exclusion from Manitoba EV rebate driven by anger toward Elon Musk, company lawyer tells court",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjFxZzFpMTZrVy1kaU9yTWpMMkRBY2ZMdGs2SUxPMGdKUHlBamxEUk1adkZ0RFVPZDUwaDF3OEF0b29yWHJSZ0R0aDFkbERlRWIwVHRFemRnR2l4VlI3R1VQN3N2SWhZNk5KdUFyYVJXOU1FZmI4Wi1iSGdSYXBvXw?oc=5",
@@ -211,6 +866,19 @@
    "published": "2026-12-22T19:10:06Z",
    "summary": "",
    "firstSeen": "2026-12-22T19:51:47Z"
+  },
+  {
+   "id": "f61aaf4bfa1293cc",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Scott Bessent delivers loud message to SpaceX stock investors",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXlXc1dxMWFjNzV5LWJVZWVoTDBWN2xaLUVPMHNNU004ZzVJUzFyeGFGSGNoWWFGUWJTV0RsRWdyTW5nLU1VNlJ3dzViWmdwUmZfZnZXNFJZZncycXhoVkg3Uk5FZk1qeGVndzU4NzFsbEFBLW1EcU81QUVLN0h3bks4ZWJfazM2ZGtiY1hoQ0JpRHJVOGpXYzVtWmVKZW5iVXdPaVBZUjFOZHVSZ2k0?oc=5",
+   "source": "TheStreet",
+   "lang": "en",
+   "published": "2026-12-22T19:03:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
   },
   {
    "id": "e0911174ee7c07d4",
@@ -410,6 +1078,19 @@
    "firstSeen": "2026-12-22T19:51:47Z"
   },
   {
+   "id": "d58b4c8ccae79ef2",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Spent Roughly the Same on Starship as California’s High-Speed Rail, Which Still Has Zero Miles Operating",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmhsUWFUX2REdWFJOHZaYlpPX2JfTXVuWnpiY2JfX0dOeU1QV1ZVQ3FzLXEyeS02dk14M2FGeDFYWTV3X2JKRnNoTElpTDVUaHZEcnFXbmRXS0s3cjFOZ29xSzRFcjZaek1QZFkyYU9QWlUwQTZQVGJ5Vk9iMExqMFpPc1puQ09mbXpXOE9vR09lbnN4N05tT0lqUQ?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "published": "2026-12-22T18:10:06Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
    "id": "f89b206286ffd9cb",
    "kw": [
     "spacex"
@@ -421,6 +1102,19 @@
    "published": "2026-12-22T18:10:00Z",
    "summary": "",
    "firstSeen": "2026-12-22T19:51:47Z"
+  },
+  {
+   "id": "2ee1cbf03befe305",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla strengthens its global presence and Musk confirms the Model Y's sales leadership",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSk5wWGNheklxWW1rWnQ2anRJWk9nQkFYNXJoWHhlZFpIcWRRalVhN1Y5M1Atc1ktTzJHRTZzMFVaZGNTbmVZdkF6NjBKdWpnZUJwT05Bdk0tVDl3OXp5ODVpOHlVVElfSllLNkkxMmgwa3Q4WW54bzV1aXk4SkRuZkpwa3JTTm5vSHpBMERoSWdhZFdLekVjaHEyRDllUmNUSHlZcWctS3RCc2x5ZklMdnRNcWpNSUhLVjhnZTNwXzFMYllYd21kWDgzOERwMEQwdDZLRXlDdzFUZw?oc=5",
+   "source": "المتداول العربي",
+   "lang": "en",
+   "published": "2026-12-22T18:08:50Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
   },
   {
    "id": "2d13410afe98a72a",
@@ -487,6 +1181,19 @@
    "published": "2026-12-22T17:54:39Z",
    "summary": "",
    "firstSeen": "2026-12-22T19:51:47Z"
+  },
+  {
+   "id": "7c1412a2cf9becb9",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Space Exploration Technologies Corp. Class a Common Stock (SPCX) Stock Price and Data",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uOWlUWlhwRmI4bXNROU9mZXRUN3hfenFKVk81NldtbFNCTF9qbGx0Mlg2SjZ5WUM5MFA0MzF5Y09SVG9yMVZGLTVkN0lKM2lWblVVcC13RXlFRkRuQ0dzRldlSm9kYmlj?oc=5",
+   "source": "Business Insider",
+   "lang": "en",
+   "published": "2026-12-22T17:54:01Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
   },
   {
    "id": "35c149349372d240",
@@ -607,6 +1314,19 @@
    "published": "2026-12-22T17:12:42Z",
    "summary": "",
    "firstSeen": "2026-12-22T19:51:47Z"
+  },
+  {
+   "id": "43f93876b03ce1e2",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX is go to bring Starship back to pad, complete historic double catch",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnpaWkN3QlRVbjQxUXVBNmRITmhycVFOQnBhU0kwZkJYZTQ5VGVRVFVXM1BiRzdWOTFabHBjVUhuNk0wY3pRTTZqZGdvbUQ0NHdrOVFseFFqRjRFV0U5UTY2ZEJhOURXamdBUW9ocVk5N1NlSHo0ajZvZVV3WjFzOHpKZEkyRUoxVkl4WFVVeGpTQ29IMmplRnRTVTQ0Q3VKQjZuMUVDWWh6VVZj?oc=5",
+   "source": "Orlando Sentinel",
+   "lang": "en",
+   "published": "2026-12-22T17:12:42Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
   },
   {
    "id": "063c4a0b29aa99fa",
@@ -768,6 +1488,19 @@
    "published": "2026-12-22T16:50:00Z",
    "summary": "",
    "firstSeen": "2026-12-22T17:45:32Z"
+  },
+  {
+   "id": "7e99060e63cfaa8a",
+   "kw": [
+    "tesla"
+   ],
+   "title": "1 dead after San Joaquin County Crash involving Tesla, 2 big rigs",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHNnVzItWms0cHQ0S2V2LW1XWkNIODlPYi1xVXpiV0g4a2RkZ1lrdGJVUVJ3UDJYN1ZieE9ZNEZkc2pza0xhRWpvbHRxNWpOaG9xaDhOU1c3OTBrX2NHbVZ5YVVhcFlLcGtYN3ZBOFdkR1piY0IyV2N1ZWxYU0NJYU9rbw?oc=5",
+   "source": "KCRA",
+   "lang": "en",
+   "published": "2026-12-22T16:48:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
   },
   {
    "id": "90003e19efb02797",
@@ -955,7 +1688,8 @@
   {
    "id": "be402a22042e8e88",
    "kw": [
-    "musk"
+    "musk",
+    "spacex"
    ],
    "title": "‘You Can’t Feed Kids With Stock’: Musk Donation of SpaceX Shares Seen as a Pittance Amid Affordability Crisis",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYld4MHVuODZQd1RwYXkxMzRlRWxORUpOM1cwcnAzN2trMk9HZkhDajNja2l5MDhJQ3oyeWczZmNDNF9iRWp5ME5mankwOEo2Q3E0VXNlZXM3X0w1MkxDTzVQX2FpWWhyZHotcUhmUVlNc2VUVVJhbHd6OWdmcDJHVy1R?oc=5",
@@ -4031,6 +4765,19 @@
    "firstSeen": "2026-12-22T10:49:23Z"
   },
   {
+   "id": "bb3dc9c725fad364",
+   "kw": [
+    "spacex"
+   ],
+   "title": "$スペースX (SPCX.US)$ 330で105枚の契約、狂気的に感じるけど、実現すると思う",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMC1JZDFwUGpjWGVYREp3R3dYeWo3eVJNS25mZ0h1WnFIUGdTVm92Q253ZVpSRUZBUEpOVF91c19HRGdLVlpNRk8yaEhWZTEwRGgyYW8wUkxrSEtCWC1nOWZUTjJKcTdUR1ZtbGVqeUdPMXNMYW1tdFBRQ3ZnMGNGVXEzbnlJUHBCQng1b09FX0Q4LW44bWpJT1RCdXYxRjJyV2h4SXlfc0VwVlE?oc=5",
+   "source": "Moomoo",
+   "lang": "ja",
+   "published": "2026-12-22T08:00:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
+  },
+  {
    "id": "4c31cbd90854b2f4",
    "kw": [
     "tesla"
@@ -4134,6 +4881,20 @@
    "published": "2026-12-22T07:19:46Z",
    "summary": "",
    "firstSeen": "2026-12-22T09:52:00Z"
+  },
+  {
+   "id": "f15dfa60ec51ec99",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zQXNST2lzenF6bXJOd09JR3BacDZVYVI1ZU9RWE5Ra3RQbXdta3NwN2t5ZzE4cjVtdG1ubm1DWDRSOXFoX0VZVmItRllhbFd1YUp4WTBCcDdSYXRZN3JNcE1YNjNFVm5hQkliRVd0RmVDcHQxUUE?oc=5",
+   "source": "NPR",
+   "lang": "en",
+   "published": "2026-12-22T07:19:02Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T20:45:55Z"
   },
   {
    "id": "b774989fa0f7e735",
@@ -4504,19 +5265,6 @@
    "firstSeen": "2026-12-22T07:02:08Z"
   },
   {
-   "id": "0e9b23e2e019aadf",
-   "kw": [
-    "spacex"
-   ],
-   "title": "スペースX、第1段ブースター回収成功…人類初の「ダブルキャッチ」目前",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUW1ZWDIzc3BPWVY0d3Uxbk42UEFNZU53MHJVSlpfRU1NRUNSNUVLR3YwLUpYWTZUdkFsbmhoeHV5MHBrNmpqLWpaZ1lwVGQ3RnlQRk5Cc0RJSExZNmV1UXRockRheW1MTm9pTVp5dU9OSTZSZFJwelpwckhqZV95aw?oc=5",
-   "source": "조선일보",
-   "lang": "ja",
-   "published": "2026-12-22T05:23:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T07:02:08Z"
-  },
-  {
    "id": "09779919f4e70089",
    "kw": [
     "tesla"
@@ -4544,19 +5292,6 @@
    "firstSeen": "2026-12-22T05:51:51Z"
   },
   {
-   "id": "94fb96943f77410b",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Falcon 9 Jellyfish Seen From Georgia at 6:18 a.m.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXBQZUJocVRGcE5wUl9ZRTdRTk1hMEM5d0FsN1BQWmtnQi1vbjgyTFl1OWoyeTl0cW5kVlVGMEZzS1VQQzhFckdoeEJpR1NfMmt0SUVtSlQ0RHlKSmlGbWV4bkMyU0gtcWttSXRvRTVSWGJIclVUNlM4ZEd6TjN4VlFaMUNheTZIc2tPcmN6WWozQQ?oc=5",
-   "source": "shattered.io",
-   "lang": "en",
-   "published": "2026-12-22T05:13:25Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T05:51:51Z"
-  },
-  {
    "id": "bb5e502f6c2ba12c",
    "kw": [
     "musk"
@@ -4566,19 +5301,6 @@
    "source": "Gujarat Samachar",
    "lang": "en",
    "published": "2026-12-22T05:07:28Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T05:51:51Z"
-  },
-  {
-   "id": "c27dcfa207b73b76",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX catches Starship booster in 16th flight test, targets full recovery",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVWlwYWh1NmtPMnlUSWN3T2lYWWlrQW91dVo3WlM0dDVtUEVkRnZ6OVpEQ2R2MXBodGh6aUJ4TWZGV2l4Z2kyaWVEYmk5UE85S2N1a3p2T2tnQmlqZUNjSVRkeWlZRG9lVUk1UDFIVkZNdkNZT25QQUhCeGc5dGZueWNUOUFqY2tiUFI0bmgtM2ZVRmhZcm1WU3ptckVkQjZUSU5NbWRuWWNZcDI1?oc=5",
-   "source": "CGTN",
-   "lang": "en",
-   "published": "2026-12-22T04:55:38Z",
    "summary": "",
    "firstSeen": "2026-12-22T05:51:51Z"
   },
@@ -4731,19 +5453,6 @@
    "firstSeen": "2026-12-22T07:02:08Z"
   },
   {
-   "id": "1314d4a313dda9cb",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX launches Starship Flight 16, catches V3 Super Heavy Booster for the first time at Starbase",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXJ4c3hLUTZ1WnNTTUFNVUpjUWtOeTVMZ3NaUHFhbmZqWnJRdjk4ZWpmV0VVTm81QTlVU2o5eXYwd0JHbEFDUnhycDNKWThzdTRhSGg3c0wwTDNyZnhrZzNxel9PU3RpbXgzcWFhVzJPRjIxai0zZGlEM2R6OS1naVQ5Wmc2QjRJdVBja1JBRnBvZTVvYjhxV2M5ZjBsRGVf?oc=5",
-   "source": "Starlust.org",
-   "lang": "en",
-   "published": "2026-12-22T04:31:30Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T05:51:51Z"
-  },
-  {
    "id": "104423044a8e754b",
    "kw": [
     "musk"
@@ -4755,19 +5464,6 @@
    "published": "2026-12-22T04:30:00Z",
    "summary": "",
    "firstSeen": "2026-12-22T05:51:51Z"
-  },
-  {
-   "id": "79b4c1a0f42d4746",
-   "kw": [
-    "spacex"
-   ],
-   "title": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDB4eVh2UzhZRW1fUGRrWmNNeFRvanZkWGJFVjdNcFdmYlFFNDhJemNsMlhMazhCUVNCakNzYy0tbkJabi13UGh0STVOcTJuREVha0EwdDl4RVVER3A2SjBOeDdIbnJndFlsQlo0RURlLW5NNV9OVmF4UXlBWVJWOVFBUDZZRGVvVmVKQlBqaVE3a1Via2dQb2dtellPUGxMcG1oa1hob2lNOXVZNWVn?oc=5",
-   "source": "The Motley Fool",
-   "lang": "en",
-   "published": "2026-12-22T04:24:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T04:52:49Z"
   },
   {
    "id": "0297fc73f640c7cb",
@@ -4878,45 +5574,6 @@
    "firstSeen": "2026-12-22T19:51:47Z"
   },
   {
-   "id": "51ef84c6dacf1ebf",
-   "kw": [
-    "spacex"
-   ],
-   "title": "スペースX、スターシップのブースター回収成功－初の両段回収に挑む フォトギャラリー | TBS CROSS DIG with Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjh3WEpSaHpFTzd3QlpNTWUwMHlSdXlXcXcyRk5PdFI5N0MxUGRXcFl0MVhwSS1KckdyaUJ2MDdianRLZ0IzOFM1WFJqc0VYR2ppRGFZdmttNkQ4WXlBR3J3Z0RxSmcwS1VEVzNudkM0RFpGVXptaU13ZS1meWNCZHMxdTVMVXM?oc=5",
-   "source": "TBS NEWS DIG",
-   "lang": "ja",
-   "published": "2026-12-22T03:53:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T05:51:51Z"
-  },
-  {
-   "id": "c1ab0892f7c21cd9",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceXは、スターシップロケットのスーパーヘビーブースターステージの回収に成功した。",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHltVEx5WWNTeko2Zm1jRHd4akVDSVpFN19XcHJVOE9nLXJadjhiREx1ZWJ4M3lxTVNTNXM2QVpQVlAwS2xRc2lCRGw3a2hxLUJ5NHRLb1M1MFhoOVBENmhkWDhqLTR1eFZ2NXRZaERXSjB2VEFyay1TYUJkN2Y4ZHdITDlsTVlfSXRXclhVRUJjZGhMYnhiQQ?oc=5",
-   "source": "Vietnam.vn",
-   "lang": "ja",
-   "published": "2026-12-22T03:52:10Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T05:51:51Z"
-  },
-  {
-   "id": "ef40e6c41ac760b4",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Starship hasn't launched yet. But Brevard homeowners on alert",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSC01dV9jNXBWTzg5RkFfOWNaVXBmQXJZb3plSDFXbmRRR25mREtNV1BaR25nX21rekozQjZIU1hKNWhXODFnNDByamZwSkV3OTYxWGFZUEtaVmp0WGRwajZxQTFGVFhZTjh2TFBBdkk5V01sS2VWSk9oTThvelFFS01HSWJlRzR3d0VYZjhSeWpoRmxia1lIX2x1MEZhY1BSMVl2aUF1eGV3cHRiZE9oSDNJaHVzZy1LU09lMHlKeFJOa3hVTUJ2LV90WWFQekg2dzJR?oc=5",
-   "source": "Florida Today",
-   "lang": "en",
-   "published": "2026-12-22T03:51:58Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T04:52:49Z"
-  },
-  {
    "id": "9d9337cf2137af96",
    "kw": [
     "spacex",
@@ -4929,19 +5586,6 @@
    "published": "2026-12-22T03:51:53Z",
    "summary": "",
    "firstSeen": "2026-12-22T15:50:22Z"
-  },
-  {
-   "id": "e2694efb2f49f497",
-   "kw": [
-    "spacex"
-   ],
-   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFB2MmdtYWotbHpEUHU1V3hwYk1ZQzRnd0F5MXgzYU5nbGZRX2FCVnQ3RVNpTEdHcEoxd210X3FPQlctckpnSlVFMS1HRkx3LWpzQ2ZDMGp4eHRCT2l6VzBaTHNoaGdVdnU4TUpsNmJxb3Rpc1h1ZnlHX2ZYMEhhODhUN1g0VUNyWjFHMFRWb2hUQndYaDY4TWYxUjhJczNDWDhV?oc=5",
-   "source": "Ars Technica",
-   "lang": "en",
-   "published": "2026-12-22T03:49:39Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T07:02:08Z"
   },
   {
    "id": "23a7f873fc5665b2",
@@ -5036,19 +5680,6 @@
    "published": "2026-12-22T03:40:00Z",
    "summary": "",
    "firstSeen": "2026-12-22T10:49:23Z"
-  },
-  {
-   "id": "4bb987d1a5eca7b2",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX、Starship 16回目の飛行試験でV3ブースターが初の帰還、船体も発射場でのキャッチへ 成功なら軌道ロケット初の完全回収",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTmZxTjU3dUFkNEZuMm8tQW8tT0EwVUQ5S2RON2FtTktkT1NTZWRzVjN2YWdqbTk2bFl0WXF3Nlc0azZINjU1Z3U0MXo3RHR3a0xxTDRJOWV3OEgyTmIwTWw0OW5GU1ZpQUo3VkJNdVAtZ3doTHRyTXpuaDlWampyTg?oc=5",
-   "source": "UQライフ",
-   "lang": "ja",
-   "published": "2026-12-22T03:37:02Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T03:51:54Z"
   },
   {
    "id": "e7301ac0f03dbc61",
@@ -5146,58 +5777,6 @@
    "firstSeen": "2026-12-22T12:56:54Z"
   },
   {
-   "id": "af686f07a0da78a9",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceXのStarship、16回目の飛行試験でV3ブースターが初の帰還 船体も発射場でのキャッチへ、成功なら軌道ロケット初の完全回収",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0welB5QnQwY2I0SGFWT18ycVAyNzlfd0htSVUybE5aa0U2NUR2S2tTeWJtdGJrZ0RlVE11YUJuVVpNUmV1eDUxcHhRWlAzX3BfVGlIMDB4b0RELWxuY0JvUHJSMGp4dGs?oc=5",
-   "source": "テクノエッジ TechnoEdge",
-   "lang": "ja",
-   "published": "2026-12-22T03:17:52Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T03:51:54Z"
-  },
-  {
-   "id": "738b647d6bc47e93",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceXのStarship、16回目の飛行試験でV3ブースターが初の帰還 船体も発射場でのキャッチへ、成功なら軌道ロケット初の完全回収 2枚目の写真・画像",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wN0U3ZVRJRGtOYTBuUVg4bDVteGRPXzE1UjdNTGZZMlNOT2tWdGVfOGlQYWw0dHhOQm4yQ1NPQm5lM0lpQlFCeFhZMWJSTWJTazBXOGZ5LU5WalZjcmlkQmVxSXExTS1NWFlmblJrSGZ5Um0w?oc=5",
-   "source": "テクノエッジ TechnoEdge",
-   "lang": "ja",
-   "published": "2026-12-22T03:17:52Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T04:52:49Z"
-  },
-  {
-   "id": "df2e29aff92eab53",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceXのStarship、16回目の飛行試験でV3ブースターが初の帰還 船体も発射場でのキャッチへ、成功なら軌道ロケット初の完全回収 1枚目の写真・画像",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3VWhXdFoyMUJYbk9DTDZWT2lzRWh1U2VOcXUxbzNRZDNnMVdXSEVxaXFTbC1taHYtYzV5TXcwN0JWcC1EQ3lYa1R3QnFsVURIckk2QWhRODdCRVh0N0lCcnBIZHNrU3hZN0JOdEI0Tjh0STl3?oc=5",
-   "source": "テクノエッジ TechnoEdge",
-   "lang": "ja",
-   "published": "2026-12-22T03:17:52Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T07:02:08Z"
-  },
-  {
-   "id": "04cc4fb7cd892c94",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX has moved closer to a historic achievement – will it be able to return the entire Starship system to Earth?",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUXdEWFN2eURidFN3bjVOYjc2MU1WVk5OLU1oblI3UG1FNFcwUW9jeVZOaHNudzhJdWdfMW1KdUZvZlNRV2tBdVNTM2tBSWlkRnl6bDJwdWVXSU95N2EzSzFGR0ZWaUNVT2RSTm9uV3VtUHZwOE96eWJVMTZwbDRIRWhIUkVXeUhxQVRENlNpYy1iLU5wbzlhdjduSE5PRDVJb2NELVZpdFJGejkwX2FGY2lzT0xyQjdLZG9PVTdzWF9pZm93X0UtdU5uWnYzZG_SAc4BQVVfeXFMTVF1MU5nZ0l3dWNrVlZxY3dYNXk2WFpSSTc5c1MwX1dMcmFJUmpUQkltVHJ5RVdmbzZBUjhRMWZRaG5PVmozNnlJYWtMMlJlWkpSeFZCSFFJZEtUV0QxcnE0d19LRHVNUVcwcjUzMkVlMENlRGtIdnkzbFB4RXgwOTVnR1FTdnRUYjFtU3ZiU2p5Q2dlNDA0MzdVV0gzMmlEZVVOdnFWNzdTSGJyQmJJRnM4eDE1M2FFOTNSWnN2ZnFFRWRYbWlqNkk4a2hpQ0E?oc=5",
-   "source": "Українські Національні Новини (УНН)",
-   "lang": "en",
-   "published": "2026-12-22T03:16:44Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T03:51:54Z"
-  },
-  {
    "id": "6eeaf125f712c734",
    "kw": [
     "spacex",
@@ -5210,19 +5789,6 @@
    "published": "2026-12-22T03:11:58Z",
    "summary": "",
    "firstSeen": "2026-12-22T03:51:54Z"
-  },
-  {
-   "id": "143cba07a374da10",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX launches 16th Starship flight test, catches upgraded booster for 1st time",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiajVzX0VyRHVHZExwcjk0eGZUV1FJZFlRbzZHTUM4c2dTWC1ZX2xfd0JfWjA4eGpMRWQ4MG1iUk9OTTFMbk1KRGhOamFOWlZtZXpNY0hCNzk?oc=5",
-   "source": "chinadailyhk",
-   "lang": "en",
-   "published": "2026-12-22T03:11:35Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T07:02:08Z"
   },
   {
    "id": "56789a2411f5f443",
@@ -5249,32 +5815,6 @@
    "published": "2026-12-22T03:03:25Z",
    "summary": "",
    "firstSeen": "2026-12-22T03:51:54Z"
-  },
-  {
-   "id": "5942ece8f3ef8bfd",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX deposits shares into Trump accounts for millions of children",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUVGbzJHSWVqOXFyWW5VVkZQMkl1djQ1M2ItUnhIMGxhVHNMQ0hFTmVfbk01NENUVFdkZ09sTXlHVHo1dEQtbTJZYldQREsyZVo4YUt6TnlaTlNnZkk0NEdZVVdUd0ZNc3FuVmhVeXVtUzlQNDNmWHVJWlBYTUh1Mzd1RnRWc0c3bnV1QUY5aG5MRkJ4SmZ0Smo1eExZcTluNXg5Vk5tOFQ?oc=5",
-   "source": "Atlanta News First",
-   "lang": "en",
-   "published": "2026-12-22T03:03:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T03:51:54Z"
-  },
-  {
-   "id": "c1ff6f5d24f7b23f",
-   "kw": [
-    "spacex"
-   ],
-   "title": "$スペースX (SPCX.US)$ が夜間取引で1％高、スターシップ16号のブースター回収成功。",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uTURZd2JiLVZfenNGbVhINjhfZG9NSXlrOVc5VGNUd2JBUy1KbzVWWnQ5UjVXRkFyeTA5UDdveGh0ZWFUNFhjanhZcXljanNrRVRQTkt2QUN1QQ?oc=5",
-   "source": "Moomoo",
-   "lang": "ja",
-   "published": "2026-12-22T03:02:12Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T05:51:51Z"
   },
   {
    "id": "6eac294f5d8a7e01",
@@ -5384,32 +5924,6 @@
    "firstSeen": "2026-12-22T02:54:11Z"
   },
   {
-   "id": "6492b0f3395ad134",
-   "kw": [
-    "spacex"
-   ],
-   "title": "米宇宙開発企業スペースXのロゴ（ロイター＝共同）",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUlvbTJUNjdYaXlrZUtIc0ZLVFNuSHVCbG80OUJzNThlUDhGVExnaU1KSTdVNVl1V2tJSFhtMERWRjdDZ0RvVzB4U0c3YlRjcmxta3oxeVl4ZU5HVm91R3pjalNrRnluTGlUMzN3OWVmd0tiY205ZFU2OXdMSFlKNS1VcUstZTBxMjZ6a2VqYlJWcmwwaGhzSHNtU1I5Qi1h?oc=5",
-   "source": "イザ！",
-   "lang": "ja",
-   "published": "2026-12-22T02:37:53Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T03:51:54Z"
-  },
-  {
-   "id": "c9a1216d4aeb963a",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX catches Starship booster, part one of double catch",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1ZSOWF4eUpZTkZEQnlOM0xDbWw3WUxjdjJGNElHTjdiRmgxV2E2TjM2MGw5Zk45M2dUWHljODNrdkE0dGxGU05IamhmZmtyalFOZTNCaWVpMnpEM1NXSUVVRWkyemhvcTJocU1MMWZFVHBfY1FHN09ITHVTSzFWeXNpcG4yTkJFQ1VPU3FUMHQ5WW5aQjFDeG1yRnd4R2FoM3FFS2ladnJaMWlQ0gGyAUFVX3lxTE1mbndSd3JlakY5Rk1HdkFyZV9FYjIwRFowS3JSRzlHWWtqZkllaU1KSGRvbWI5QnJwUGFkVVp4SVc1LVJSTDd6Rnd5MFRPOE1fd1FSLUphb3c4NzNFUmJ5LWZiWmRwR20tTHdnMTJ5VEw0Q0toLTJEYXlSMi0ydFk0WHBUMWJuZkNMb0Nqcnpyc3djS21ncWlmSmIwdzhmZnBIYWFCQUtvNm5lZzhacHRrQkE?oc=5",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "published": "2026-12-22T02:37:30Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T02:54:11Z"
-  },
-  {
    "id": "ed1a0ab81e565c76",
    "kw": [
     "musk"
@@ -5421,19 +5935,6 @@
    "published": "2026-12-22T02:33:09Z",
    "summary": "",
    "firstSeen": "2026-12-22T02:54:11Z"
-  },
-  {
-   "id": "230daec6db1b1b4c",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX targets historic Starship recovery after Flight 16 booster catch",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYk9mZ2x0UHMxdG1KcXdJdE5kQnJsWUdaN2FlTlA0UXNiWTZGMnNiU1BWZHl2X0VjbDlxblFSTF9yb09kZHRGT3RWZ21oQWpFdjRKbEpQSlVpSTBNYklxdWNVVFRGRVVFZTcwb1BDWmZYSV9sVFRQUDNGZmhCMmF2SU1lVzhPczkzX0NJV2R2djU0d0F5VnRuWWV1VWlzQVRCT0E4OXpGVHF5Qlp5UEg2bENJeURseUxPejZINW00bkR3ek1BWnEw?oc=5",
-   "source": "Investing.com",
-   "lang": "en",
-   "published": "2026-12-22T02:32:03Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T05:51:51Z"
   },
   {
    "id": "7edb150aac54d52d",
@@ -6165,47 +6666,6 @@
    "firstSeen": "2026-12-22T00:59:13Z"
   },
   {
-   "id": "c22afda54fcf1dd2",
-   "kw": [
-    "musk"
-   ],
-   "title": "【2株の合計価値は304ドル】イーロン･マスク氏が1株､スペースXが1株…アメリカの子ども920万人に株式配布開始",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yVDBMYnJySk9CRThRNlNDX0xxazRqVUhCckVlNUhIcVhzbDdPc1hadllteE5JVHJtdDJ6Q2lRTVNKbS16U1MybGlDQmxBSHgwdGxabUFZbHhKSDRwUkZZ?oc=5",
-   "source": "東洋経済オンライン",
-   "lang": "ja",
-   "published": "2026-12-21T23:35:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T23:38:22Z"
-  },
-  {
-   "id": "f5f363eaaddffb98",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "Musk, SpaceX seed 9.2M kids' accounts in gift that could top $20B",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeWppeHNrRXFuM2JUblNwQ1lydHYwUWxranhRZmdtOHVBN3ZKRE1yZTdzTUprc2xkOFhiTmZHc1g0OWxVcVpYbEpQZVoxUFhXemV2cG03SldXbFZVYnpCQzNWZFVrUTJoSWQzM3lJR2x4QmJ1cHR1QnAtdjdIWXVlYlcxTXl3aWZ6X3d5Z3pFTXo0dXhrRkRZLTA3UzE?oc=5",
-   "source": "Dealroom",
-   "lang": "en",
-   "published": "2026-12-21T23:30:41Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T23:38:22Z"
-  },
-  {
-   "id": "cea683169f2984da",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "Elon Musk's SpaceX stock giveaway is underway. Find out if your child qualifies for shares through Trump Accounts and how to claim them. See link below ⬇️ 📸 Brendan McDermid, Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSlZzUEtvZG5hV0tUWWlaX05yX1ZJalJBb1BzUXBaeTZFUE5wbzJ2ZEJMT0pLeHFoSm9QU3NOYTBXYUZRQUNsOEJNNWlIa0R2Y18temZBWHNtLVVVSExCRzRDdWVKWE9OQ1lhaTdhenh1TkZMRHZtYU0tT01yT0ltbHA3SUNNUTVPNlVSNzJ4a3NEdmpQR2QzUHdyWXpNWWpYRnFseFlsQWo1d0I1cjRpRnVBZzh1SEhsMnZMU0otM3pnZUEtTlZySFFzdWNid0dmeFR3Z0VsTTVyYUwxU21BTw?oc=5",
-   "source": "Facebook",
-   "lang": "en",
-   "published": "2026-12-21T23:30:09Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T23:38:22Z"
-  },
-  {
    "id": "fed38cce42774b37",
    "kw": [
     "tesla"
@@ -6233,32 +6693,6 @@
    "firstSeen": "2026-12-21T23:38:22Z"
   },
   {
-   "id": "389733dc7167eadf",
-   "kw": [
-    "musk"
-   ],
-   "title": "Donations from Musk and SpaceX to “every child in the U.S.” could exceed $20 billion",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlFfYURqT2txT3BHUHY1bGgzUXFmLTBSUWhFWm82Y2FBR01UbU8wNm9CWVRzRlFZcWNuZnptQXhoOEhLZmp1Q3FLbnU3NDhxNEdoZS1ZRE5mTndIRUJKNlFlQ2prWk01NDdhbUNONEpDZEpISExNeFZzd0pkeVFIbnQ1MGlDaGlDMk5ZYjlPN2VDS3JMZDk4aHVGRkk0bjNkOGZ5Sm1GRVFyeFVLRXRyTE53?oc=5",
-   "source": "Oninvest",
-   "lang": "en",
-   "published": "2026-12-21T23:23:51Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T23:38:22Z"
-  },
-  {
-   "id": "183c4be1c3f7ce1f",
-   "kw": [
-    "musk"
-   ],
-   "title": "$20 billion new pledge: Elon Musk and SpaceX give children a stake in the stars",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmt0bmVveFg4Vkl3cjczVS1mTk84RTY5SDg5Tjk4bm1Vejk3VC02ZGpQVDNtSWd5eWpqckpLbGxHa2d6NUJVSWJYb0FNVHNYWlluM051Q1YxSnYyemYtRU1UcmprTlJWVjV4dDd2RXRvdkgxYURuMnNNc2czVmViVzc4V0M1bUhyMFJQcEhkXzlILThzUlRxb1h2NTZoRlVQTlZpcUJvNzE0WWRHNzllZGNQRjdXbmNEZ0ktaVFB?oc=5",
-   "source": "Lifestyles Magazine",
-   "lang": "en",
-   "published": "2026-12-21T23:20:49Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T05:51:51Z"
-  },
-  {
    "id": "ab595979d640804a",
    "kw": [
     "tesla"
@@ -6270,32 +6704,6 @@
    "published": "2026-12-21T23:20:08Z",
    "summary": "",
    "firstSeen": "2026-12-22T02:02:07Z"
-  },
-  {
-   "id": "affe9b0bd762303c",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk gives away $20bn of SpaceX shares to children",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGJwMFpBRjU0RTJTR3pqMjUzTDZZbWVBejRXaWhEQmxJdWVIcVk1dVJTQ1FpVWJEbld0VERrbExEaG9XSDZyNGotcmNmcVllWFg1SU5TNHYycXFSRjVkc1VYN3NhMWJ6VkQyb3FIdUl0UGF1S1dGQlI2d3dudUVhUzQ4a25lQQ?oc=5",
-   "source": "The Telegraph",
-   "lang": "en",
-   "published": "2026-12-21T23:14:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T02:54:11Z"
-  },
-  {
-   "id": "ea530889ac2a80dd",
-   "kw": [
-    "musk"
-   ],
-   "title": "Musk gives away $20bn of SpaceX shares to children",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGJwMFpBRjU0RTJTR3pqMjUzTDZZbWVBejRXaWhEQmxJdWVIcVk1dVJTQ1FpVWJEbld0VERrbExEaG9XSDZyNGotcmNmcVllWFg1SU5TNHYycXFSRjVkc1VYN3NhMWJ6VkQyb3FIdUl0UGF1S1dGQlI2d3dudUVhUzQ4a25lQQ?oc=5",
-   "source": "The Telegraph",
-   "lang": "en",
-   "published": "2026-12-21T23:14:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T09:52:00Z"
   },
   {
    "id": "30f3db825e7a0565",
@@ -6718,164 +7126,6 @@
    "published": "2026-12-21T20:05:48Z",
    "summary": "",
    "firstSeen": "2026-12-21T22:42:16Z"
-  },
-  {
-   "id": "515986f9f2d618a7",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Adds Two Powerwall 3 Lines at Gigafactory Nevada to Meet Demand",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVDhhVnlZY2pqYTl1UjJFb0VRVHFuak1PR3hKMmxOODBkXzU3VDV0TG5YNW5vdkRhY0Vwb3BXRk9QRm9yT3hQaGh1bFJzNkZCRnI1ZDR1NlBCUm1IY3hMd29WYUczd3A5VVkzNWdVWDRyVjBnYW12S25jN3JXbjdzQnVpTXdIQU93cll0elJvTHAwdlB0NGtUTXdOUXlCV0NOdTlyMXc5Zw?oc=5",
-   "source": "BASENOR",
-   "lang": "en",
-   "published": "2026-12-21T20:04:16Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T20:43:31Z"
-  },
-  {
-   "id": "83799eba9f7f1537",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Should I Buy Tesla Stock Now: How a Multi-Billion Dollar Software Opportunity is Emerging for TSLA",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXVIcWZjVVZnM1cwdlhwNDU2enZBaVBfUy1RdXhBNF9kU1ljd1dnSTV4UmdpRzdwTm5PdlBZT3NTSE81ejJ1YkxFS1NId1p6NUxtRDhDQkEzVl9XekZSZFh3WnBhU2JKQlZXaGY4RXFGdE1UYTZLUnVPT2hZQmZLRlg0ZGQyN0J6S0xWWE9uaTEwQXAtenNNd21veHNIb0NZamllUlljUkNPVnlVaW55TUxEOU1qeVFHOVZIUGdPMUFyQ2VQZmp5SlJwLVRMYi1KaTBONjdTNTRlTjNYQ2xJ?oc=5",
-   "source": "Foreign Policy Journal",
-   "lang": "en",
-   "published": "2026-12-21T20:03:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T20:43:31Z"
-  },
-  {
-   "id": "40ffb35094425757",
-   "kw": [
-    "tesla"
-   ],
-   "title": "テスラのFSD､なぜ日本で認可されないか 年内難しく",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hb2tNTkM4MnRzZzRNS1QzZ0NyQlkyNHRLZ29JMEEwM0dmc0hKSmk3UE03ZzRkZnh1S0lTb0M5dXBxQ1UzT2hWdG9Gb1VXYTVIaHNXUHV1OXRLS2VZWFpxM0lJUUliMTMtaWNJdlNMYWdaT285OWRZZ3A1WVlwajA?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "published": "2026-12-21T20:00:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T20:43:31Z"
-  },
-  {
-   "id": "c3e0af71da2edb7b",
-   "kw": [
-    "tesla"
-   ],
-   "title": "テスラのFSD､なぜ日本で認可されないか 年内難しく - 日経モビリティ",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hb2tNTkM4MnRzZzRNS1QzZ0NyQlkyNHRLZ29JMEEwM0dmc0hKSmk3UE03ZzRkZnh1S0lTb0M5dXBxQ1UzT2hWdG9Gb1VXYTVIaHNXUHV1OXRLS2VZWFpxM0lJUUliMTMtaWNJdlNMYWdaT285OWRZZ3A1WVlwajA?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "published": "2026-12-21T20:00:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T09:52:00Z"
-  },
-  {
-   "id": "31393229729fa997",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Assisted Driving gets its newest approval in Europe",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSS0talpKdjU0MW1iNDR6Ukw1TnZyLWM2cEh0a1BLOGo3a0RZSl96SmZMRjhUcm5VQl9PYl92a3dheDdYUE10SEhKRUhHVlZQaHlDczdUSGNGSXlzb1lSYXZoTzZQVzhqM1NrZDhKTXFHWjRnMkdxT1pRRTl5V3lDVndxTUVwQWQxaTc0aw?oc=5",
-   "source": "Teslarati",
-   "lang": "en",
-   "published": "2026-12-21T19:49:04Z",
-   "summary": "Tesla announced on Monday that it was expanding its Assisted Driving platform, known as TAD, to Switzerland, announcing the start of deployment as soon as today as the Holiday Update begins to roll out. Tesla stated tha…",
-   "firstSeen": "2026-12-22T16:51:31Z"
-  },
-  {
-   "id": "a4db272c16926ace",
-   "kw": [
-    "tesla"
-   ],
-   "title": "テスラのサイバートラック、中古価格急騰－生産終了の発表で希少価値 フォトギャラリー | TBS CROSS DIG with Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXpfZ2NuOFhFZ3NPWTNqNUJlZUVtVzU0VWVFZlpsVGRzRDQtZ2RVcE1KcXFEVVBZVXJRZmk3eHJ4UjNhMGFRbTNTTFZvcGo4eUFESW43WHJPUzlLUHNETnVDVWlGM3lzcjVzRTRaU3VYMHlJdlF4U1U5UkpWWXRhc2hHTGp4cFE?oc=5",
-   "source": "TBS NEWS DIG",
-   "lang": "ja",
-   "published": "2026-12-21T19:38:24Z",
-   "summary": "",
-   "firstSeen": "2026-12-22T00:59:13Z"
-  },
-  {
-   "id": "57b1a1254492d23f",
-   "kw": [
-    "spacex",
-    "musk",
-    "tesla"
-   ],
-   "title": "SpaceX and Elon Musk Donate Shares to 9.2 Million U.S. Kids",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb2VheURfWlUtVzNJOGdIUlpRdUY2N3RfUzNzdFpqRlhqNjFXVFVIbGRheHhUazRhd2pvRHVUckw3M1Q5cHVfNUlDcWl4YzhiUElnbV9GeklwbnAyLWthbU14TEV1TU1wc3dyRjc2Rll5blB3ZVJ3Tlo0LWNTWDNDNmcwbUdDcnZMNmVwS1Blb3VzT3B5Y2FBVGgxOA?oc=5",
-   "source": "Not a Tesla App",
-   "lang": "en",
-   "published": "2026-12-21T19:34:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T19:46:33Z"
-  },
-  {
-   "id": "7fedcb1d6822525f",
-   "kw": [
-    "tesla"
-   ],
-   "title": "画像 | 滞空時間6秒､公道不可の｢ロケット｣モデル——テスラの《空飛ぶクルマ》は商機を生むか 10ページ目 | ビジネス",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sOWZScC05VC1QZmltbU1mcmtRdWxsMW05d0VlQ2JIb0N5VEVKQ2h3VmJLUGlEYkRneHFwS1R5dFRjMG1oRlk0UlprQnQzVFUzWjQ3OUQ3bEdVZ25lMW1Z?oc=5",
-   "source": "東洋経済オンライン",
-   "lang": "ja",
-   "published": "2026-12-21T19:30:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T22:42:16Z"
-  },
-  {
-   "id": "1a305564df9a3d29",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Semi Qualifies for Up to $156,000 in British Columbia Rebates",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Nb1JTSkZmZldhT2w4SE5oZEc1dGp5TFlNcXExek51bU5WRDRrck51NHNmdUUyZWFpbDNPdVNOSFBBc01Qd2VvWElSeWR0WjJXNkJjUnBMU01PbHR3UU9kWjZoVkk?oc=5",
-   "source": "Drive Tesla Canada",
-   "lang": "en",
-   "published": "2026-12-21T19:29:53Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T19:46:33Z"
-  },
-  {
-   "id": "81dd1533244d3bc1",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla’s Cybertruck has a powerful new mode: Collectible",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGh3NTZ1NjUxVUlnY0ZDVHI3aE5SUF9hcENQZjg5OERTdHU1VDBTMWVRVmszUkNfazMwelVGMEJndjY2QnA5Sm0zX25QMFhyaTRXc2RiTmYxN3Rkek5COXZXTnFDbkFWLTlhMUs3MHhNQlIta0kxT0FCNkF1RXFJaE0teVZpM0hoRE9PUGptR1Rleko4NjVzaHNpN3VuZkUzeGFKOWJjdTZlV2JCRnpsQTJfWnYtSkZtLUNuOE0tUXNwTkZ3dmpYT3FFdTJJdTJvNzJYTFdaWEpMbVpFOUtFakxMQzM?oc=5",
-   "source": "The Derrick",
-   "lang": "en",
-   "published": "2026-12-21T19:18:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T20:43:31Z"
-  },
-  {
-   "id": "3ae9ba3601e6cfa4",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Is Up 13% in a Week as FSD Wins in Europe and Draws a New Review in South Korea. What Will It Take to Get TSLA Stock Back to $450?",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOVFFEUV9DbkZ1TXhDbkY5UTdwVlFPVkw4UkI2SGpsNkdCNTJyZGwtRGIwbkpxWlQydC1XYU53Z1dRazQySF9jdjZzdkhJUmp2Z1NJWFRFQWhQOUZZXzQ2UmJaYVNYTUFuX3NvcF9SWDc2alNDVjd5UTBYbW5BVzBBTHg2ZG42NWphSHZRTDZzcGRheDZKckFVQVVIdGUtTXJCbXVSbGNxMS1ZU1cyc195MF9SdGhfbHk3cVg3T3N0d3pwSGJDdzhWTDdkNkdSRlc5bDQ5U3YyVmctX19maEpRN1FDT1NVUVI5WVZwRUlkeC03SjM1VmdxeDl3X3hHN0NSeGRUaXNKTUxqRHNBd21PTEYwWVcxYVJTdUEtUC1tMEJrN1lBMFFWN1BlWGFSUXhLdHRnTE5vYkd0TXZVTWc?oc=5",
-   "source": "The Globe and Mail",
-   "lang": "en",
-   "published": "2026-12-21T19:13:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T19:46:33Z"
-  },
-  {
-   "id": "bc1b385340a74203",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla FSD (Supervised) Now Live in 25 Countries Across 5 Continents",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUprcWxMLUcyRGp0SnZHVFZMMnBobDg1U0t6Q1drNlAwMkVnMmFWZGZxT1RqbGxpT1RHS0VlSXBpU2xsalFnRlg5S2FvczU0bGtITElrUjA4Wi01RWwwYkt4S0IyUmFaMV94TW9WSjA1SzRsc0pUb293eXJQdU84YzFDODVnd1ZRZTRzM3dlSi1NS2dhNXI2d25RQUtjVm1ud1E?oc=5",
-   "source": "BASENOR",
-   "lang": "en",
-   "published": "2026-12-21T19:12:47Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T19:46:33Z"
   }
  ]
 }
