@@ -1,7 +1,156 @@
 {
- "updated": "2026-12-22T03:51:54Z",
- "errors": [],
+ "updated": "2026-12-22T04:52:49Z",
+ "errors": [
+  "sorae: mismatched tag: line 93, column 2"
+ ],
  "articles": [
+  {
+   "id": "e9ef2981ac2576f0",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "マスク氏とスペースX 米国内の子ども920万人に自社株配布（TBS NEWS DIG Powered by JNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYktMMzQ0Q0Z3Y2RwNDhSRy1RUk5zTGJZYUgza0RjenRpMmZkZGM5ajhoOWV0MndUOU9HbVFlS1MwNlVyMDdoQVVuSEpVQUNDeGMtQ0dSOWdPTWRhejNnZUt4aHNlUEE3alo2aHJySGtiUWxTU19Bd0p6YkV2SkE?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "published": "2026-12-22T04:47:31Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "70d0d4526365e6aa",
+   "kw": [
+    "musk"
+   ],
+   "title": "イーロン・マスクが「Xは投稿の質だけが重要であるべき」と主張してPV数やいいね数など全指標の非表示化を示唆",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CRlNFSFE0WnhuLUU3Q0s1U1VNZ1VuV3NXdENwbFRsMkQyeGhWMllQQkhtVHpPV3d6RTF0Mjl5UUpKOXNxV0dkeGc4Rld6cm5RekNCR0pfSXJRUU44N3BSMmtFM1RGQklNdUh0Z2N3?oc=5",
+   "source": "au Webポータル",
+   "lang": "ja",
+   "published": "2026-12-22T04:46:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "6b6e7227c1b58cab",
+   "kw": [
+    "musk"
+   ],
+   "title": "Elon Musk, SpaceX Shares Worth Billions Arrive In Trump Accounts For Children",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVzgyWF9YUllkLVhwWXhyWVFwM2t5WFByVi12SjNzRV9nOG5oNktRQk5DQnBuMlgwNERBVmhBc1hXTkp0bnVra2NlS1lRa0tVOXU0Tm5iRjdCckJLSGxCWXpyUHVFVWlfU0J2c2QwbHdRaDduWTdKa0gtamtpQXg4aktWN1Jwdm11T3NWQ0taaXhxNkFOTy1GS1FfNklfd1dXcHNfVXhaeGJjU2ZELXpsQUlrOW11ak900gHAAUFVX3lxTE9vYU0zM2hfaUpkc2wyU01VQ1VLSTEzTDZLT0VLRkxxYjVJQThfMTdjSmtjN2FWWW8xXzNjemZtNzdlVEFPVUtLU2wzNXdxQVQwV2NsQV90aUFqZWNqbmhVOVpuU0NRNU9SVGlsTzZmNXVSRnF4OG1FMnlQSmtfdnNPTk5OdUZBYnM1aEgwMndBVWZUdVVyZjZOczhQRlVVbFhQLTR0Y3haX1phZnJYSkI2Y3BraHpBNjA1V015ek1GOA?oc=5",
+   "source": "NDTV",
+   "lang": "en",
+   "published": "2026-12-22T04:44:07Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "e85e98283afbccb2",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "Bill Ackman Says Trump Accounts Are ‘Changing the World’ As SpaceX Share Donations Get Deposited — Elon M",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMWNLVGJvLU15Vk5BWXM3WEozVno5MFNPUG9tNlQwaEloZHh5QzRMczRreVhyZV9Jc2JVU1dzY3JpbGRXVFh6ekRYc0s3QW9CRnEtR3Z2b0pLZndCTjR4RktHc3NYSU5CNFJHOGk1cFZ3ekhqbmI5Mkc4a3NvQnNDV0o1ek03MGdoXzJCcTNtRk1KZXQ4MURKT0RMdTRiTXZaSlhOdG9ZNU5kSm1WZFFUTHQwWG53ZzRHNzBTVFBBa3U2cVpvQ1UyXzkxSGYxTFR5V1J6VFpvdGFqMm4tT19EVHhUd09QN2pCYUVqQjN3SlRIZ0J3bG1NNmNfS3NZaUNRZjN3T2RHdEVUMGNWZkpDQjhhbkVLUQ?oc=5",
+   "source": "Benzinga",
+   "lang": "en",
+   "published": "2026-12-22T04:33:19Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "79b4c1a0f42d4746",
+   "kw": [
+    "spacex"
+   ],
+   "title": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDB4eVh2UzhZRW1fUGRrWmNNeFRvanZkWGJFVjdNcFdmYlFFNDhJemNsMlhMazhCUVNCakNzYy0tbkJabi13UGh0STVOcTJuREVha0EwdDl4RVVER3A2SjBOeDdIbnJndFlsQlo0RURlLW5NNV9OVmF4UXlBWVJWOVFBUDZZRGVvVmVKQlBqaVE3a1Via2dQb2dtellPUGxMcG1oa1hob2lNOXVZNWVn?oc=5",
+   "source": "The Motley Fool",
+   "lang": "en",
+   "published": "2026-12-22T04:24:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "0297fc73f640c7cb",
+   "kw": [
+    "musk"
+   ],
+   "title": "イーロン・マスク氏率いるスペースX 米国の子ども920万人に株式を無償配布",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01MGE3aGRZejFwUlhpaUV5bDdBMnVuSkhvM1JrZDJOdnVsbElULS1aRWk5c2NBTWlfZ0dKTXRmbjZoX0hMTk8zUS1RMlpNNGdmWVNObUJudVJmRDZXUk85LVNPQVRaN2JqS2dncXZ3?oc=5",
+   "source": "Excite エキサイト",
+   "lang": "ja",
+   "published": "2026-12-22T04:19:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "160f253daa488fe0",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "イーロン・マスク氏率いるスペースX 米国の子ども920万人に株式を無償配布（2026年12月21日掲載）｜日テレNEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTg0dEZOcVlkSGVnR2F0MmUwa2M5NEpoQzMwc09wajNuaGlYQnBtZzFDZEEyaENhZFdMZVZTckE4dnlKVG9Kd1pUb0tDQXFCQkJUeVRWeEZydUxQdnNDaHdRSXk5dTlJQS1Tbkl4bWdmWkxCaVkzMTBHNW5qTjRuaThneFA?oc=5",
+   "source": "日テレNEWS NNN",
+   "lang": "ja",
+   "published": "2026-12-22T04:17:01Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "46324503755d30c7",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Grok Bots in Your Tesla: FSD v15 Is Still Level 2",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVZyeWR6ODBTQmRHZkdwQ0lZWi1RQVBYZUw3X3dLOFRpa3Btb2l3bm9rdmQyNkhzek5YcUQwRmplNUx4SXl4ejZxRWluTHpuLUlZcDBCZ2dFVEdpd3lULVR1endlMF9iLVJXNmJHMU5OY05HMVJ1RmtaNk9GZV9xRkxKeVdZUQ?oc=5",
+   "source": "shattered.io",
+   "lang": "en",
+   "published": "2026-12-22T04:15:44Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "c78c738183daf726",
+   "kw": [
+    "musk"
+   ],
+   "title": "トランプ口座にスペースX（SPCX）株2株が入金 900万口座超 株価への影響は",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KX09ScXA0cVhjWTRpYmtuSWRTS05BdDNUQU51RVA0cXpQOVdxMEFKdXVQa19fVU5melVGa3pIVm1VUldYNEdkVVVWZ3UwSWJxS1ZoQTd1T2gxaTFzU2phblRSbkh5UjNDYUhKNWlUcTd6aXVWS0tERUVB?oc=5",
+   "source": "Mashup Reporter",
+   "lang": "ja",
+   "published": "2026-12-22T04:13:26Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "7beceb6c3849af2b",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "イーロン・マスク氏とスペースX社は、アメリカの子供たちに株式オプションを無償で提供し始めた。その総額は200億ドルを超える可能性がある。",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQkZCZGMwaHJHQWMtV3RRLTZtNHgtWHMtbmROU3RWa05LdFVkYTBNOXJUQW9VRHpzZ2FvMGpyblBtdm9QMGRkUF9JUVRsLUpLM3gzWG02LUYzQl9qdG9neXA0UzZ1Y2txc1ZhRWl4NFJmbXRCQzBQSXFPQ0J5VU1EM3NPX2xXS3ItRlBITW5HLWtneWV1eTFEOU9QQWtZNlJxWFJDbDg0bjhwZ3Bvc2dDZlg3aW14WlU?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "published": "2026-12-22T04:10:35Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
+   "id": "ef40e6c41ac760b4",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Starship hasn't launched yet. But Brevard homeowners on alert",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSC01dV9jNXBWTzg5RkFfOWNaVXBmQXJZb3plSDFXbmRRR25mREtNV1BaR25nX21rekozQjZIU1hKNWhXODFnNDByamZwSkV3OTYxWGFZUEtaVmp0WGRwajZxQTFGVFhZTjh2TFBBdkk5V01sS2VWSk9oTThvelFFS01HSWJlRzR3d0VYZjhSeWpoRmxia1lIX2x1MEZhY1BSMVl2aUF1eGV3cHRiZE9oSDNJaHVzZy1LU09lMHlKeFJOa3hVTUJ2LV90WWFQekg2dzJR?oc=5",
+   "source": "Florida Today",
+   "lang": "en",
+   "published": "2026-12-22T03:51:58Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
   {
    "id": "3b40dafa0cf5fcb7",
    "kw": [
@@ -28,6 +177,20 @@
    "published": "2026-12-22T03:40:24Z",
    "summary": "",
    "firstSeen": "2026-12-22T03:51:54Z"
+  },
+  {
+   "id": "4a766a80f9d861c6",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "スペースＸとマスク氏、米国の子供９２０万人に４５００億円相当の株を無償提供…「トランプ口座」活用",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fRklsWWxZRFhlWnpHemRCQ2hKcEpuUEp6Slkza2x1WnFlZWNpbHRlc2hpVkNOVTBmemtjX2NqQXN5N0s0c3RoSUVxVzlQb2ZkR0xZdG5zVDQzRm1DRHJlbElYSjg?oc=5",
+   "source": "読売新聞",
+   "lang": "ja",
+   "published": "2026-12-22T03:40:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
   },
   {
    "id": "4bb987d1a5eca7b2",
@@ -97,6 +260,20 @@
    "firstSeen": "2026-12-22T03:51:54Z"
   },
   {
+   "id": "1862048f51ba535a",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "マスク氏とスペースX 全米920万人の子どもに株を無償配布 (2026年12月22日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNm5GaXJLeENtTkc4TXdMaDZCSzk3ZTJXN25oUDdLWGs1RTh0OFF2TGEtWTRLb1cyT0wzdzRKZTdWbTVHQ3VmUkNxdXZmTll3SkJmT29DMUR1NzVkVGc?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "published": "2026-12-22T03:22:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
    "id": "af686f07a0da78a9",
    "kw": [
     "spacex"
@@ -108,6 +285,19 @@
    "published": "2026-12-22T03:17:52Z",
    "summary": "",
    "firstSeen": "2026-12-22T03:51:54Z"
+  },
+  {
+   "id": "738b647d6bc47e93",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceXのStarship、16回目の飛行試験でV3ブースターが初の帰還 船体も発射場でのキャッチへ、成功なら軌道ロケット初の完全回収 2枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wN0U3ZVRJRGtOYTBuUVg4bDVteGRPXzE1UjdNTGZZMlNOT2tWdGVfOGlQYWw0dHhOQm4yQ1NPQm5lM0lpQlFCeFhZMWJSTWJTazBXOGZ5LU5WalZjcmlkQmVxSXExTS1NWFlmblJrSGZ5Um0w?oc=5",
+   "source": "テクノエッジ TechnoEdge",
+   "lang": "ja",
+   "published": "2026-12-22T03:17:52Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
   },
   {
    "id": "04cc4fb7cd892c94",
@@ -178,7 +368,8 @@
   {
    "id": "6eac294f5d8a7e01",
    "kw": [
-    "musk"
+    "musk",
+    "spacex"
    ],
    "title": "Elon Musk, SpaceX donate shares to over 9M children's Trump Accounts",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDZuaWFMbmdvRXl1RWNDa3pnaHRQc0Z4ZE8wRTRZRjVSbk5rd2I1OGFmcnZQOEFFazQ5emxxclVWa0lLc2JFbExiMlJqZ1pheWkyMWdWMk00TjVUZ3BMalJEeUE1S0RQNTJ5dlIwM2k2dnNaWEhlQjlNNFBJSmRCY1pMcGFIbVNxdmxUdVJacXR1SE9zYXhiaWVjOThUR2dLX29rdVdxVnJtSjZBeFE?oc=5",
@@ -201,6 +392,19 @@
    "published": "2026-12-22T03:01:28Z",
    "summary": "",
    "firstSeen": "2026-12-22T03:51:54Z"
+  },
+  {
+   "id": "5dde6aa7d2af0d07",
+   "kw": [
+    "tesla"
+   ],
+   "title": "マイアミでテスラとウェイモが同時に走行区域拡大 バチバチのエリア争い",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96N2JWVk1IYl9obDhTTGFOaHZUN09DdUpuMTRjR0NLbnkyV0FDamdqelNDTXZlMUZyQzZsV2RWbGZTZjZqamYxeA?oc=5",
+   "source": "自動運転ラボ",
+   "lang": "ja",
+   "published": "2026-12-22T03:00:09Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
   },
   {
    "id": "17dc054836d58e7b",
@@ -601,6 +805,19 @@
    "firstSeen": "2026-12-22T02:02:07Z"
   },
   {
+   "id": "a746a26f9dcbb240",
+   "kw": [
+    "musk"
+   ],
+   "title": "イーロン・マスク AI ブリーフ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYcFR2cXU2QVF1S05pWGpMUWh0VzlxRUdva1RzRERjOHkwbllGejZJMmJvVlR2TFdla19TTkh6ekYtX3NuU2U2cUNaT2dWWHJaak9UcDg2UWU3Um1ERWp3YVo1Zw?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "published": "2026-12-22T01:26:44Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
    "id": "70957b0f7862a0cf",
    "kw": [
     "spacex"
@@ -798,6 +1015,19 @@
    "firstSeen": "2026-12-22T02:02:07Z"
   },
   {
+   "id": "ca6deaafad655027",
+   "kw": [
+    "musk"
+   ],
+   "title": "Musk Plans to Cover Metrics Display on X",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYWNoRzRsUXFFc0FUMkxtU1o0eGRYemJwdzhVM2QzYlZBUlR3ZEFCRlZoa0duQTlxWWVNTHd2S0lPR0JwYXhoM2taMER1RUIwUHV0clhnV0Z5Wld5ZnF4S2NmSjVGQlFQM0JULVcwMUVQWVAwTEw3ZTFXLS1KRElPN3gtejlVNGlzb1hv?oc=5",
+   "source": "Newser",
+   "lang": "en",
+   "published": "2026-12-22T01:02:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
    "id": "14c373ad9426968b",
    "kw": [
     "spacex",
@@ -837,6 +1067,20 @@
    "published": "2026-12-22T00:55:04Z",
    "summary": "",
    "firstSeen": "2026-12-22T02:02:07Z"
+  },
+  {
+   "id": "7b98b491e3c8dd02",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "【画像】マスク氏、米国の子どもにスペースX株を2株ずつ寄付…トランプ氏「非常に偉大な人物」",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kdDVvN2hOdzh1WmV0OGdFZVVXWTFnbHFBaFVFc1l2OW80al81eHN5SkhXNENlMVdwTkhMS0t2LTFUNnJucTA3a2ktWVVRcEtpTkFqT2ZzZDdVMXdvYlgtbmhuc3NkWXJpUFk3TFZCaG56Wnk0Z0RpY2Q0anU?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "published": "2026-12-22T00:55:04Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
   },
   {
    "id": "927d9aff0d14b072",
@@ -3278,6 +3522,19 @@
    "firstSeen": "2026-12-21T21:42:37Z"
   },
   {
+   "id": "9c6b0db3d4e31bcc",
+   "kw": [
+    "spacex"
+   ],
+   "title": "マスク氏のSpaceX株、トランプ口座を通じて米国の子供たちに配布",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDY1p4YzBkQ3dQcXlZd0RLMEVDb3BMMGVJbWN0OWw3RWx3NTI5dUNTeVJfS1VSZV9kMHpQMHo2ZkVvajNNd04xRXRZdkRWdDlzRWFUbHN2RU9YRFlKR3ozUkZQN0wwSVZGQXNmN3FVRnU?oc=5",
+   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "lang": "ja",
+   "published": "2026-12-21T20:41:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
+  },
+  {
    "id": "aa21aad695392017",
    "kw": [
     "spacex",
@@ -3504,6 +3761,19 @@
    "published": "2026-12-21T20:11:55Z",
    "summary": "",
    "firstSeen": "2026-12-21T22:42:16Z"
+  },
+  {
+   "id": "d33e066f4c62cc6d",
+   "kw": [
+    "tesla"
+   ],
+   "title": "川﨑麻世、テスラ『モデル3』購入を報告「クリスマスプレゼントとして…」 夫婦で新愛車の“機能”に興奮 3年乗った『MAZDA6』から乗り換え",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXOUJkTWRQVDA0Tlg1dWVFTnk0NEtCZ1VoOGFjZDVycGRra0JOdFJoVEJCRzg5ODBnTHlUZTRWeTBWb2dJRzNTVTM3cTRBNFE2SHNZdVdwS1J5RG5Bc0tIbG1qcHF5ZkhpcG9PUEh1dlVudDFp?oc=5",
+   "source": "山陽新聞",
+   "lang": "ja",
+   "published": "2026-12-21T20:11:51Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
   },
   {
    "id": "973c274cd75efb93",
@@ -3996,19 +4266,6 @@
    "firstSeen": "2026-12-21T19:46:33Z"
   },
   {
-   "id": "da4c758b859c663c",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX eyes historic double catch during Starship launch following fuel leak scrub",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0R2T3RPYnowYmh2elhHaGVMbFo3SENGYnNTS3AzaDMxek9mamVvOHA0MGVHd2FGRlRFeXEtNHRIRkRIZmJ0OURCOE1scnZ3OWtNXzVTWE9jZjhWY2Z4Sjh1cTM1RkI2OWV0T0JSb0U1ZU1JRXp3U01DTV9qLXZtWngyaUhybHFCdkFWYVRVX25HaWtTNEVtbkswQnZoQnpaVWo1NExORld3WExJa2c?oc=5",
-   "source": "KRGV",
-   "lang": "en",
-   "published": "2026-12-21T18:54:27Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T19:46:33Z"
-  },
-  {
    "id": "7613cf38c0103a36",
    "kw": [
     "spacex",
@@ -4062,19 +4319,6 @@
    "firstSeen": "2026-12-21T18:50:46Z"
   },
   {
-   "id": "74aa0a508ce2be9d",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX wants BEAD completely cancelled",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGZNMFJtMnNxb3VkYzcwWDFrZU1RbWpxN3pVUXR2Z2hZWFNzN1duUGNNZ1BWVlJLaDM4T01wbE5Tbl9ReHFCdWpKcWRJX3RuRm4tV3d4S1M5NC1YTXppSDlFNWZSX254QXlpd1daLU9tcGxGZHlJdjE4QXh0ZHRiU0xFdXBXUQ?oc=5",
-   "source": "Fierce Network",
-   "lang": "en",
-   "published": "2026-12-21T18:45:01Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T18:50:46Z"
-  },
-  {
    "id": "3d54635bd0e9c1d9",
    "kw": [
     "musk"
@@ -4086,32 +4330,6 @@
    "published": "2026-12-21T18:45:01Z",
    "summary": "",
    "firstSeen": "2026-12-21T18:50:46Z"
-  },
-  {
-   "id": "653d84615bf2071e",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Starship booster arrival, Falcon 9 retirement fears top space news",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVEsxcW5FeC12RklLcmNBTVJwc0J5VzY2WWg5TnlkeFMtUEVBdlZwa1dEUGZsZ3lxT3pSRzZnT3pRcXd6d1dFNTVVdHI0TW4xWmZfRVQtd0R6YUx0dXl3YTJTTkUtUU00NlpUaEtYeGZybl9RM0xYUnBVOWhYYTN0TXZPbGFsenlqUDE5elg4UjlnYzJkb0dyS1ZBNFRKbmR6dkJMTW45eWJmTVU2QlQzSk9Lc0lMQWFZT1lsbGVNNnZlLVJ1c3NCSjlqbmphM25oRDhiQndVaFFtYXVpMVZhRjRMQzIycFd4Y3gybVBTMUptWVVvRXB1SFdZaHFrSWxsbHBJ?oc=5",
-   "source": "Florida Today",
-   "lang": "en",
-   "published": "2026-12-21T18:42:32Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T18:50:46Z"
-  },
-  {
-   "id": "a9e50697b01d9a99",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Starship booster, Falcon 9 retirement top Florida space newsletter",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zYWFVUFNqNl9Oc2lOSGNERnlBcDU5UlBESTNzSnRfcks4RVhVaVlFZFVSd3JNMUtYSkpKNmFpbUtOUTItUUFlZFlQMGRLY1I1UnZuZ1hPaGliUmJZRXp3TU1wUVRnSFpiZ0NnalNzRUdZNjg0?oc=5",
-   "source": "Bradenton Herald",
-   "lang": "en",
-   "published": "2026-12-21T18:39:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T19:46:33Z"
   },
   {
    "id": "88b799c73f59220e",
@@ -4164,19 +4382,6 @@
    "source": "Observer",
    "lang": "en",
    "published": "2026-12-21T18:30:46Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T18:50:46Z"
-  },
-  {
-   "id": "b692fc74f0b4df4a",
-   "kw": [
-    "spacex"
-   ],
-   "title": "Billionaire Investor Quintupled a SpaceX Stake — Then a Merger Scare and a $100 Billion Unlock Left the Stock Flat",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTWczeFhPdl9LSXo0ZzR1UXQ0VFhUUU9BQUlkVHZJXzl0VnFtUktkSC04Y1YyWWlVcEZiTXE4Y3gxMk9QZEhBb1NuLUxTVGJWb0dTM2NsdWJXRlBYTjZ0NWVjbnFiOEd6MnY5OWs1QUpCN2ZqeE1jY3l1ZWxqelpLX2xmbEQ2ZXd6ZWYxYVFqdk1pS1lNVnVLdUl6X1B1RFRoWU9lbTZjR1RIMnIzckVpX0d4SFNCT21zbnlQRmgyN2RqMU1mRk9YVkhPWFdsc2xuVWpLMThVWEFEZmFrSEl1aXl6QTNLYmxaWmUzeWhMR1hxdWdEdUN6R3ZEVmdEZw?oc=5",
-   "source": "Benzinga",
-   "lang": "en",
-   "published": "2026-12-21T18:30:08Z",
    "summary": "",
    "firstSeen": "2026-12-21T18:50:46Z"
   },
@@ -4285,19 +4490,6 @@
    "published": "2026-12-21T18:15:00Z",
    "summary": "",
    "firstSeen": "2026-12-21T18:50:46Z"
-  },
-  {
-   "id": "4c8007308d187071",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX shares reach children's Trump Accounts a day early",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX21WdnNqLVlYQ2RxWVV2SWFrdzVDRjVjamJHamtlMkgxRDVaUnhncVZ5aHh4dmlGLVVhQ0w0bFI0MFdBdkduT0Fibk4zUkVyUTBLSExfVVRNTDdGY2s0bWc0LUJRQWhZNGZ2eXQ0TWRlQzZwWmtiRllIWlRJQm5IYkxGMkFreFhWLTJPbU5XZy05ZzQ?oc=5",
-   "source": "Geo News",
-   "lang": "en",
-   "published": "2026-12-21T18:14:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T19:46:33Z"
   },
   {
    "id": "c4b1701e35cbb25c",
@@ -4661,6 +4853,19 @@
    "published": "2026-12-21T16:53:18Z",
    "summary": "",
    "firstSeen": "2026-12-21T18:50:46Z"
+  },
+  {
+   "id": "2853aed1f3419704",
+   "kw": [
+    "musk"
+   ],
+   "title": "When millionaires and billionaires say we should pay more tax, we’re called hypocrites. Well, so be it | Nick Marple",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYzZLTzJfS1MwWHRVSmZwRmw5V0FjRDVXNVlCQWJrSXFFRFluQ0N3bWNGNjZtZFN0WndYbzlEVWhaclBzR1EwZGZLQ0N6VDlaZXVIZjJLYWNDcVF2VE1tcDc4NHpETXpSWWhkRG4yMVAweDZ6WDJkS3VsTjR0MndrZEd2MUM4TWZHMkNFUHBMMlE3WXcyR0hCNHRUMFV1ZlNQLUFMLUUyMFVWMzg4amw2U3ZyNi10bjhS?oc=5",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-21T16:53:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-22T04:52:49Z"
   },
   {
    "id": "ef3646f4ee4076e6",
@@ -5853,32 +6058,6 @@
    "firstSeen": "2026-12-21T14:02:31Z"
   },
   {
-   "id": "f3765ceeacdc0ddc",
-   "kw": [
-    "musk"
-   ],
-   "title": "No More Like Counts On Your X Feed? Elon Musk Hints At Big Change | World News",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkt6bXJsb05UTXJGU0h1R2RpSmlWcHRWTklUVmRYWjZzZktQLW5xR1JrYVdBaGthdlZ5RnVUX1dtZW9tSkVvYmY3TjRrT3hselZ4aE9pVHU5ZTZBRWR2Y1BIOXZMU0ZEUTB2RmtMNzVyX1FzMkFIUl8zcS1QcE1jaXhDRF9yeHJLXzB2Nk00dkljdWFzSFNmQjJ3eElpWXE2UTJkeHJjc2IzTTZINlpXSHNn?oc=5",
-   "source": "News18",
-   "lang": "en",
-   "published": "2026-12-21T13:16:39Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T14:02:31Z"
-  },
-  {
-   "id": "6ffdb23dfc3dc0f5",
-   "kw": [
-    "musk"
-   ],
-   "title": "2 Years Before Elon Musk Founded Neuralink, This Indian Engineer Was Building a Mind-Controlled Wheelchair; Now He Trains Professionals in Agentic AI",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTXpmNGJuVzhocVhyOC01S0RjaEk4R01uVW9nX2x3aHQ2TlVoNF9YdHpIWXlvb2RNV1pUR0JwNjRKUzR2NVRhN3FObWFncktlNU1xUWEwVjYwSTNQQzJDQ1hnTTVjNzVmc1E5RGNLMDRfcVZrSUVaS0o4dm5zbjVZOGhnUFNwXzhPR28wR1dLS2dacG9WNVZETmdOTktwNk1jSlhmV21vdGVCcUZmckNGdmFTbGJNc3Uyd0lVNFNwZzNSWmdpcjY2ZVJtcms0V3QwWlpVUTN0Q080bGpnaTlHNjI2NlB1eXRGOVNJSU9rTWJVMzA1V0c3dzV5UW8yTnpEdjVITmN3a0FtU0pPYkh1MlJlN3dpUmZySHI40gGfAkFVX3lxTE52Qk1Vd0F6clZlVVZpRTdjLVNfX2JSOUVTZnQ3dU13Um16MUZoTDExYS1zMndxMVIwZm1nVkRoTy1nWWxSR3duNW9xUF9ScENLTzVsY3VERksyNllDTEVqRFpqcXRwc1hvV0hCNEFqcWRnbDBsT0RnNk9tOEdzN3VQelR4LUdBeXdtQVYtclE1MWV6UUphYlpWRTNyYmF2cVRBWTMwdm5nWmxKWnctQTcxZjFSRXE0OVQ2ZUdyR0U2Ull2TFFaOEctS1NJOFNDMHdoR0RkMk9VY21KcjZNeThUTnJLdmVFeVdSVDJzRTVzTWQ1S2hqaHkxSUE4cHQxUDA5Z0poNUlhTDFmcUxmZHgwd1pTYkdZczBOY0RoNGhZ?oc=5",
-   "source": "The Tribune",
-   "lang": "en",
-   "published": "2026-12-21T13:13:15Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T14:54:57Z"
-  },
-  {
    "id": "cb76f582e331a731",
    "kw": [
     "tesla",
@@ -5917,19 +6096,6 @@
    "published": "2026-12-21T13:08:00Z",
    "summary": "",
    "firstSeen": "2026-12-21T14:02:31Z"
-  },
-  {
-   "id": "b12ebe065c06ea3e",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk Accused Apple of Relentlessly Promoting OpenAI, Then an X User Asked Grok About Trump",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbU1RWmN3RG41ZHBTMVBRWkNwNE9WN05pNm1YSGVVMFVKcTNONzVQVDJ3SWtsUUIzU2hfVWlUb18ySUhsemhUYldCbWppNS0wUUtfUnZ3ZXRUaGgxWGtkZ25Ba05HTGpvVDZyYXJzU1dsTmJydW5NdXpDNWVGYkt1bkg4VTk0UUZFdzZMZ2ZzeFByVkxseERpU0ozLU40RUtoNlNXZjgzdVMzSWdvZVM4aDh4Vzl4OE5OMkRONDFvU01wemFsRi14Mkw3OU5YdnR4Z3lwTTRtU3psa2NN?oc=5",
-   "source": "Thought Catalog",
-   "lang": "en",
-   "published": "2026-12-21T13:07:59Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T14:54:57Z"
   },
   {
    "id": "dfbdeaa1ba2ff1fb",
@@ -5984,19 +6150,6 @@
    "firstSeen": "2026-12-21T21:42:37Z"
   },
   {
-   "id": "a384c966ed323f86",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk Plans To Remove Engagement Metrics From X Feed",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0VQbWZ0OU96T0xfS2Y3eGp6TDc4Rmk3RzBaNVY1Mlkyc0Rvc1lsR2N3MzUxVVJHZ1ZmQlhJQlE5S1FvVGZqUjNXUU5JNlFwWlc3Si1VeElZNThzYTB1bVVPbjZVM3podEtka0lsQTlXak14Tjg0Y016RmpnTEd1all0ZGFaN1hnaDNNd29yLV9fOUp2NEVuNTB0a2wwQlpORTl5M2ZB?oc=5",
-   "source": "News Radio 1190 KEX",
-   "lang": "en",
-   "published": "2026-12-21T12:50:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T12:59:06Z"
-  },
-  {
    "id": "38a19e4e04322b2e",
    "kw": [
     "tesla"
@@ -6006,34 +6159,6 @@
    "source": "Opening Bell Daily",
    "lang": "en",
    "published": "2026-12-21T12:48:25Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T12:59:06Z"
-  },
-  {
-   "id": "4e9e859553ce44f9",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "Elon Musk Has Sprawling Ambitions for SpaceX",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObVFqdG1aZGdaT093S2JFczhuV29IZlZTNlJkU19BQU1aY05ZQXM1LVdZbVBMQTJZc25vVW5Ea1FiNmpPVldBYWVMOEY1VXlLbVI0ZHhfN0JfRTJTMTlsTGhwbFRCekpWVWFLUkRQNDBRdENKclhlVWhwTzNONVZObGJlRmttY2xWNzRtdTlfRFQwVXltU3hLYncteExKRVIyeHRvYXR3?oc=5",
-   "source": "Bloomberg.com",
-   "lang": "en",
-   "published": "2026-12-21T12:46:16Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T12:59:06Z"
-  },
-  {
-   "id": "6f192b8a5da2d623",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "Elon Musk's SpaceX Stock Hits Snag in Historic Starship Test",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQTktOQTdGX1h3Z1hsOE12Tmp4UDdfZllGZkhXLW80SmxJT2VvTHU2VWNrdk1oTWs5NjFTaFJuZHZVWmRqaGlmUmUyMHY3OHlpaEE3MnlrdUVPa3dTUE9QeEdXbUszX3FQemszay1saW9idzdYWVFwbURYelZUY29ZTE4yNEhhNmVfN0gzOE9DOGU1ZVlxd3ZQdHN1bzh4bXhRSS1rcGFKSjRvRlBVWDBMalROVENLNXZUSUNPbGt3eEZPWkpqNVNsVUVRTWNlenptV2oxQzEwTGUtNTc4dHZTR3haVUtxeU4xNU8zN0RNaDNYUjJTZTBDR0o3S2oxTE9vODV6NXZrUG1kUHFJN3V1Y0V5dENfMlZ2eGpLTUIzSnAzMjRVdmRWUldsdno?oc=5",
-   "source": "GuruFocus",
-   "lang": "en",
-   "published": "2026-12-21T12:43:44Z",
    "summary": "",
    "firstSeen": "2026-12-21T12:59:06Z"
   },
@@ -6051,19 +6176,6 @@
    "firstSeen": "2026-12-21T14:02:31Z"
   },
   {
-   "id": "566fd015dad892b6",
-   "kw": [
-    "musk"
-   ],
-   "title": "Court cancels the $56 billion pay package promised to Elon Musk from Tesla",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQldBTHhRUFdNamp4M0NOa2tLSHFQMm9mS3NZa0xMc0dOYWQyNGFHa1VMMUtmSTJXVXZJWlVOWWF6ek0xYVhFSW5FVlFpb29WQ0IyaGtNWUFvQm53dnlxMVprUlV6M185NU9fYkdnWXJmTFFHTnZpZE82c3VNTlVKZkZOTjdSTnJMcENSRnVjelM?oc=5",
-   "source": "TechPana",
-   "lang": "en",
-   "published": "2026-12-21T12:36:07Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T21:42:37Z"
-  },
-  {
    "id": "7fd6ad52f6abfebb",
    "kw": [
     "tesla"
@@ -6073,19 +6185,6 @@
    "source": "NewsBreak: Local News & Alerts",
    "lang": "en",
    "published": "2026-12-21T12:36:01Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T14:02:31Z"
-  },
-  {
-   "id": "509389125e94dd9a",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon reveals he has Asperger's as Dogecoin tanks & Aidy skips all SNL sketches",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObUpTaWJPaFBYZzNadmYxZ0FRYVE3d2Nmb3dCMDRYZ3cwcFFZNnpyRFU5c245VTcyU0t0S2ZJa29MSk02MHdiZ1FSWF9CUUIyRjBWQ3B5ZlpqRHh2LVl6czAxc0VVdzllOWkxVWJHaVJPa3pfV3JJZlh4bDZjR0txNFVCb0sxaUZod3g0bGJRVVFwbVo2UkRkZkZJNA?oc=5",
-   "source": "www.the-sun.com",
-   "lang": "en",
-   "published": "2026-12-21T12:28:55Z",
    "summary": "",
    "firstSeen": "2026-12-21T14:02:31Z"
   },
@@ -6116,33 +6215,6 @@
    "firstSeen": "2026-12-21T14:02:31Z"
   },
   {
-   "id": "d1145fe0f46e702d",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "The Houston lawyer at the center of SpaceX’s record-breaking IPO",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeS1yVGNsaU41M29yc3Y4MzRWaUQ3emtRVlNsV0E0cmZGUjVrZnNVSDVOU3ZNNlJGV3VWM3pzcGsxTWVYNHZJUTdheS1OX0pvalozNDF1MG5Gcm5kUHVSSnZyR2swaXhzMjlVYm5nSlBZQmhMTGZ0MzNtb3ZkN0toYld4TkU1SWQxeUJpQVR1WQ?oc=5",
-   "source": "Houston Chronicle",
-   "lang": "en",
-   "published": "2026-12-21T12:09:07Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T12:59:06Z"
-  },
-  {
-   "id": "fb8c66d2ab08f38c",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk warns of more unpopular changes to X",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkF0MXVfc1MxMFRManpqOVR3cnBhai1YMklIa21Nc1ZBZ05Hblc0YVpHWG1leFYwb0VQYzBxZ29zUmtzSUgzWGpWOGtNSnF6bGZmeU55OUVreEJ5UFExQ0hER29ITW1xVnNoeEFoMWllamtNa0RIT2sxTmt2WTNDMXc0eGlwbzQ2SllV?oc=5",
-   "source": "thecomeback.com",
-   "lang": "en",
-   "published": "2026-12-21T12:08:07Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T12:59:06Z"
-  },
-  {
    "id": "9b9a1ab8dc99383c",
    "kw": [
     "tesla"
@@ -6154,19 +6226,6 @@
    "published": "2026-12-21T12:00:00Z",
    "summary": "",
    "firstSeen": "2026-12-21T15:51:12Z"
-  },
-  {
-   "id": "a917938f0288971e",
-   "kw": [
-    "musk"
-   ],
-   "title": "If you enjoy seeing how many likes your X post got, Elon Musk has bad news",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQi1fZEw4LWtoUEkydmNrZkF5ZTZZMHJWTHo3YnQ3NFNLSzZLVFdyVzZQZmlxXzg3aXA1WjJoYldBS2tVaWtSSTZ3eXRScmpEOW9vOXhjQ0hQYVpRNmRjUTZfTy14OGZXNUw1UzZkbUd1NUFVVXNpZl96ZTg5SzF0RDUwUHdoX3hZd0VyQ0hWOVREUUNo?oc=5",
-   "source": "Business Insider",
-   "lang": "en",
-   "published": "2026-12-21T11:59:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T12:59:06Z"
   },
   {
    "id": "f35b6558d4475628",
@@ -6193,19 +6252,6 @@
    "published": "2026-12-21T11:45:01Z",
    "summary": "",
    "firstSeen": "2026-12-21T12:59:06Z"
-  },
-  {
-   "id": "cee4c0839fb9d1d5",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk plans to hide likes and reposts from X’s main feed",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONGxyN1p5T1pIOERsRDV1Y09EQng1V2VXUUxhaXdaaGp6Rzc4eDRvTWJHRmdlM0UzMGdFZTFOWVpJa01tWUxoMThGQ19WcHFYQmNLeEV1cnFCdVJNTUh6Qmdua3JLVnQwOVI2a1Q2RlpjNTk0MlVkNVNGMkZ3ckZnbzAwa1c3NU1LXzAzSlhsNlAxVlZjMlh5TlFkZW4?oc=5",
-   "source": "Indian Television Dot Com",
-   "lang": "en",
-   "published": "2026-12-21T11:44:42Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T11:48:50Z"
   },
   {
    "id": "87fd049dbb22ca5e",
@@ -6269,19 +6315,6 @@
    "source": "MotorBiscuit",
    "lang": "en",
    "published": "2026-12-21T11:33:16Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T11:48:50Z"
-  },
-  {
-   "id": "c38f890bbc9d6411",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk spent an entire lunch telling Charlie Munger why BYD would fail. That same day, Munger doubled his bet",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTjAyUGlYRW5Jb2FZSWQ0NlZRcjBSYk4talI0QThmSF9zRzZ0eUZYazl0ZEhQUFlJcnI5U0V0aWs0ZUlzU3FpcnJabmFXWkM0WlRCRFdWcURaamJ3X3gwLXhJWlYyeHdTZXZSXzNJbnhLbTRLcEhOWXpMOGVfQnFYYVZtTjI?oc=5",
-   "source": "MoneyWise.com",
-   "lang": "en",
-   "published": "2026-12-21T11:30:10Z",
    "summary": "",
    "firstSeen": "2026-12-21T11:48:50Z"
   },
@@ -6707,46 +6740,6 @@
    "source": "shattered.io",
    "lang": "en",
    "published": "2026-12-21T08:33:28Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T09:00:08Z"
-  },
-  {
-   "id": "143f34eee345a8c3",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla’s Assisted Driving gets EU green light",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUNlYUJuTk91dEtsdzVVYWVyV0FDTG5XamtHdHlxcnFkTGtjS1l2bk40NERWbS1LbnRtYmd4WVNPMENFZTFGM1laTm91dW4wclM3cFgtYkZrQXNybV9uWG51dTZiYXVpdnNLOU8xbkZTSWxtUE9iNVJNUF9xWldpek5VQ2ItZVRMR1p2TVlWb1hTaXVNVUp0V0NZTy1pWmFMMjBj?oc=5",
-   "source": "Fleet Europe",
-   "lang": "en",
-   "published": "2026-12-21T08:30:48Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T09:00:08Z"
-  },
-  {
-   "id": "33d2799e1347ede4",
-   "kw": [
-    "spacex",
-    "tesla"
-   ],
-   "title": "マスク氏率いるテスラ、スペースX株再び急落－民主勝利の影響を警戒 フォトギャラリー | TBS CROSS DIG with Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fcl9EZDFnSi1lSzExNkxpSTBUWTdGWElSTTItNkZLSEpUcFNfNjJVbzlYTGpfWlFlejFZa2NMd0NIY3RRMlU5SmJiX3hLZ2hTREV2eUI4V3JZUnh1aXFhdTZOTmdrN1o1MVRtTXk3NGhjaTBKV1hJQXZzSkE?oc=5",
-   "source": "TBS NEWS DIG",
-   "lang": "ja",
-   "published": "2026-12-21T08:08:32Z",
-   "summary": "",
-   "firstSeen": "2026-12-21T09:59:20Z"
-  },
-  {
-   "id": "ee0f021b4beb6237",
-   "kw": [
-    "tesla"
-   ],
-   "title": "「テスラ」の自動運転車両がビーチの遊歩道に侵入、男性が自転車で通行を阻止",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44aEcwdVVrazB3THpmVkdNNkk5ZURPanJLU0dHNzlubmJfdGRPTnoxNC01bHhpZ0tSUDAyb1BnZDdpb3pCZXcwX0FqYkZiLW1GVUJlUg?oc=5",
-   "source": "Switch news",
-   "lang": "ja",
-   "published": "2026-12-21T08:05:58Z",
    "summary": "",
    "firstSeen": "2026-12-21T09:00:08Z"
   }
