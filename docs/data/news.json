@@ -1,7 +1,230 @@
 {
- "updated": "2026-12-24T07:02:11Z",
+ "updated": "2026-12-24T08:10:46Z",
  "errors": [],
  "articles": [
+  {
+   "id": "76c872dd17d34321",
+   "kw": [
+    "tesla",
+    "musk"
+   ],
+   "title": "El Pulpo Magnifico Plays Elon Musk’s Tesla/SpaceX Holiday Party",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVJ3M2ZMWC1uby1WLXJqVHl0Vnh1SGUyTy1CZkk0Y0J5M1JITVNlWk85cDFqbHB5UUY3akxiODRoS2k4R1FLQnUyWE1lY2xUeXFDOWgxeE02Q2pvejBoY1N1c01MaXBVTkxac0Ryd1pTSXR0YmhFZmdLaE1PVDJUNi0zWFJyWURpZjdtd0Z4OS1tTklLcnBicEhGSUlVTThTRVRNZzhTWFIxVE5UZ0o3Yw?oc=5",
+   "source": "North Coast Journal",
+   "lang": "en",
+   "published": "2026-12-24T08:01:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "35201839e6bcd215",
+   "kw": [
+    "spacex"
+   ],
+   "title": "宇宙データセンター競争が過熱…米FCC、スペースXに続きグーグルやブルーオリジンなどの計画も承認検討",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVkpZU1lBdi02cUFxRHhOM3N5T25Jdk1NWi1BRllLa0JSaS10UUJrekY4T1ppZmY0RDAxMllxSGNoZzlJNXNvV1k5S0xOeVdDekx6eUQtZ04zcmhkUkxXRXFfODVVQU1rYzF0WFhtRGhMcXlSaHRob0RUdU9PME1BcmZ4dEJOYjQ1bXhOa3ZYQjk0UWtUMndPZnVUVkkybndTOGJSNkNjLXEtZw?oc=5",
+   "source": "Business Insider Japan",
+   "lang": "ja",
+   "published": "2026-12-24T08:00:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "c8601de0580e6ee0",
+   "kw": [
+    "spacex"
+   ],
+   "title": "「不可能を可能に」：スペースXのスターシップ達成でウィリアム・ブレアが強気評価を維持",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyVjVfWXdoUkcyTVM5NEFuREljNjlYMnZDVUI4V2QtMHZhTUNFbXZaQTdIQWgtWjFwODBsdzNuaVUtcS04V09JZ3Q0RFJkeHVwUVdPS0xETDdTWFpyUjlUalFxV1RDZGtJcWMtY0hoUHo?oc=5",
+   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "lang": "ja",
+   "published": "2026-12-24T07:58:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "bfcf1483d4776487",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla is now handing over Cybercabs to private buyers",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnRBM3lqMzlzS1lYODZXQ0ZYLVY2OElDdDlTemxMdjRwYWFxVG9JQVVuel9QZEQxNnI5OU81WVFuS2JpS0xTakpQbGtROVJCM0I3cUxIcGVPQ19xellNNTVfR0Vqc0lVSFZHWjd4a0Zxc1ZoT1VtZzNhLVVwSDV5OWRXb3ZwX3lMeU45UzVkYVg2RVFLMWc?oc=5",
+   "source": "ArenaEV",
+   "lang": "en",
+   "published": "2026-12-24T07:54:02Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "71441872c121c629",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "SpaceX、ウクライナでStarlinkに制限をかけたことを認める。ドローン使用で契約内容の認識に相違か",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMSE85M2ktaDljYTlSbERja2tEbDJVY0tIZ1h3VDlsZE16LXVaQlg0QW9DMDRaYkE0dXZ0NkI1QUlHVmJqNXFORXRnSWl5d1I1MEE?oc=5",
+   "source": "Gadget Gate",
+   "lang": "ja",
+   "published": "2026-12-24T07:50:54Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "560c99f21ee5659b",
+   "kw": [
+    "musk"
+   ],
+   "title": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXRfSHdIMG5lNnZfQXR4VnR5Y3Btd2pUX19PSDNCdHVyYV9BTDc0VzROZDF5WTFITzRuZkVDdmpKelFyUEdfaDNNSWpGQUctamNabmloV2RibVVYQXBwYUF1cWUwaGVGRl9PVUxBZjVXcUo2OEN5bm10SEx0aTg5c25HUzJUSGZGaGYzV1FDa25LQkRZLUtKUDF5UERNOFNCNGpxenBvMVBNU21aSTNTdVlwZUttMWg5c3c?oc=5",
+   "source": "Mashable India",
+   "lang": "en",
+   "published": "2026-12-24T07:44:20Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "51b2bb79231258f8",
+   "kw": [
+    "musk"
+   ],
+   "title": "イーロン・マスクは、アメリカの子供たちが45歳までに億万長者になるのを手助けしているのだろうか？",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTE9oeHU3Q3dVNzhSOUppb1BodW1zeEJqemUyRzQ0eHhuMzFtRnVGeVhvX0VVR2liWG8xUEh2YUdPUWRtSC1qcjBSbVJLOUppVWltSXVmQXQ2dFMzMVk3eGxPSHNaWndSTFUzdWxOSTQ1MVFkWWVQTng2RGpsNXhsMm5n?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "published": "2026-12-24T07:43:50Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "14afca729f8b35ff",
+   "kw": [
+    "tesla"
+   ],
+   "title": "【納車開始】テスラ「Cybercab」、工場から無人でオーナー宅へ〜「運転しないマイカー」が現実に",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91dnZiVGZZTzNGMW1ENnlwMzBLUzh6YXN3OXREYnVJRzAxLTRXREw5ME5zNGVOQ21KM0ZnQ0M2Ti1Vb2dmazlqbzFPUnZQUDlFNk9xdTVVaVVvYnc2Um9jUWE0VnJZakRIamd4M0x4eWtIYVZCQnc?oc=5",
+   "source": "Touch Lab",
+   "lang": "ja",
+   "published": "2026-12-24T07:41:24Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "35a2ef029cc890fc",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
+   "link": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
+   "source": "Teslarati",
+   "lang": "en",
+   "published": "2026-12-24T07:40:05Z",
+   "summary": "A downtown Dallas Cybercab lot with an estimated 60 to 80 Tesla vehicles surfaced Wednesday. The post Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge appeared first on TESLA…",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "e97e1f71a6f057f1",
+   "kw": [
+    "spacex"
+   ],
+   "title": "スペースX、ウクライナでのスターリンク制限を説明 | スマートニュース",
+   "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxNYmZUckhweFAzY3hGVkNNczdqekE1a0I4WXg0V1QwbGQ3SXZrS3VRTmNxbXI3Qnd6SGxrTEcxV2RSSzdYV1ZGNy13akZOaU53WU9OQXZ5bXRHOVB5cmRhV2x4b3BISmxhX1lvdDIzSjZMNHBXclNBaEt6ZVEtVkdWQjR3cFJmckJpUkdRTzQybVBMXzNjczJCSEZ1d1l1WFlLZERQY1RNZjBmLVV0MmJwb3hiRUo5Z1VqX3lFTWxxNTNRTWxwMkNHU3ltMTVlMEw5R1ZORGlZR2w4Y2FmdG1JLXViMGlHSTZnSVNrN0x6Rnp6QkRaUHZHSGFFbWhJQnd3eXUzVVVtMHpRZk9DYUgyVkhuNlp5TFlCcjNXeGVfZEJmeGpZNVhDZUo4WHQ5Z09feGJLLV9CTG1kdUszOXptQ3BxZElWNWVzUWtOa2NBU3NjeVhtLThTNXJZMGkxNXdTcDhPQmRReTNlVzdCODI1X0RYM3labW5yRUQtZlp3d1o?oc=5",
+   "source": "SmartNews",
+   "lang": "ja",
+   "published": "2026-12-24T07:38:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "9c81eb27a1bcece9",
+   "kw": [
+    "spacex"
+   ],
+   "title": "世界初、宇宙船・ブースターのダブルキャッチ スペースＸ、コスト削減へ一歩",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TekRDOTF3cWJyTzhOdDhEU1lzZGxPcWJ6Y2pzUzVfejcyV3RnQUUwN3hORFlPQXpnclRDS2ktV20tRjV5ZklCQ2g4a3E4c1ZMLTJESUZ0QjFqV1IxSGU1dzk0ZHNGc0lqRC1CbFgwOUJtLURiaUtLWGJmZnJsUQ?oc=5",
+   "source": "朝日新聞",
+   "lang": "ja",
+   "published": "2026-12-24T07:30:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "acbfeaa3806cac7a",
+   "kw": [
+    "tesla"
+   ],
+   "title": "テスラがハンドル・ペダルなしの「Cybercab」を個人に初納車 自律走行で家に到着",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yN1RzcWR0dVJqQjZuTF83Z3NPUmVYV1FET2JtbHhkeTBhVG5veDZqZEJJNEVhME9jZWJzZkNZR05wMFgwTURQVnBXU18tRzYwRHc3Y3FlOHZZbnRfVDFycGJWcWxnTnRTOUh3XzBmQTNRV3NEOWhYNU1sLWNxUE0?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "published": "2026-12-24T07:26:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "77ddf14dbcbda0c3",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Mag 7 Weekly: S&P Cuts Nvidia, Tesla Delivers First Cybercab",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEZBY290NkN6RHN5d1NIdFQ2Mk1pcDJ6Z21tbXdVT0JJRi1reEwxREc5U2JGR2ZBZE1vYmZoNDFUaTFSUXhvLWpjZ1FGLUUtcGptYW15MkNQd18xb0ZLWmtadUhaRDI5LUhZSjd4T2ZmZlRxZTdVb25DUmlwUlljVHNnUnZuY2s?oc=5",
+   "source": "Money Morning",
+   "lang": "en",
+   "published": "2026-12-24T07:22:24Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "cdbfed8fd1372d56",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Cybercab Reaches Its Buyer",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xanZvNEx6cVJ0ZjhkbWRManhCbmVGU1JsTmdCWTBFZmV2TnNxeHh2OE4zOFBJeUtvTUh6RlVkakJ0SDRWU2lqVE1JVS1TMmpyZWpNcFF3elVRN3J1alpldnV4LXNDX3RoOUZESjR6YmFXdw?oc=5",
+   "source": "Nasdaq",
+   "lang": "en",
+   "published": "2026-12-24T07:11:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "6c366712cdfd7b53",
+   "kw": [
+    "tesla"
+   ],
+   "title": "テスラCybercabの個人向け1台目が自走で納車 自宅では充電できず",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSFRyYzNId0tXUTVHZEwtU0ZPWkFSNWwxcU1QTG5MWVNSTXRkNXBzOGs0S2Z1TThVa1BrNm9CRjVwYm1TU2ZsS0x5RlNCNmZPMW1ZNXZFOXdYQnhWTERWMDRYanpqYUEzTzMzWjF0Mjdia3VBMlJLT2pSUFlsaXNkSlBjSkhfQXNtYTQxYV9UdDhEdjZsdnUxeUFtUTZFTXp6NGpMb0lMVTNRbUtaQlJndU5wTjJ4b3N2SXFiaEFreUh4YzRZSzFlNnJKY3I1S2J6NEVtX0FYNmVjNEk3YXVKQVVDVU4zX09SSXZzYWdPS05kQnVVWG5jMTgwOTVLLUk1WmJMWnBaVGZYLTBQRWN0c2NZblB0UE1RbmNzZUxn?oc=5",
+   "source": "Martin Cid Magazine",
+   "lang": "ja",
+   "published": "2026-12-24T07:06:33Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "776adc2f2b97b03a",
+   "kw": [
+    "spacex"
+   ],
+   "title": "“Insane”: New view of SpaceX’s iconic Starship catch from below the tower",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GVHpUM3pqUEZuQTkwQkQ0UnpQZ0J2WUd5OG5qS0Fld1o5Z1BrOXVGUnNoX2Q5SEFKaEc5NUQxLUhKbXl1M1JhTUVvcnpqUThrZmoybQ?oc=5",
+   "source": "Starlust.org",
+   "lang": "en",
+   "published": "2026-12-24T07:04:58Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
+   "id": "8a424479a3690829",
+   "kw": [
+    "musk"
+   ],
+   "title": "Elon Musk's SpaceX ignored Americans with Disabilities Act, alleges mother of 24-year-old employee sufferi",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNWkkzUkY3cTY1bVMyREZhcC1jWngyVHZvcjZCY000M2w0UFJBVWVicmZ1ZjhKYVd1X2lFbmNkSWRoQkNJN09KZWc1NnJFWFVxZHZ4My1PLXN0QXpyeF9EbFNXNU5kWUdVUU9nQVhYUFZCSm0tR0lTSnJWeDdodFVBYm44SFJQeTdqUHp1QW94azk2ZVhjblFQZndROV9TWXM4V0ZoazJoSXlLcGJBZlJDeTVad2QyVGg1SkJVLTRtU3dVR3BVMjFWNkVrWmZ0S0p0TmlsSXJiYmkzU0tEa3RkbkpxdWRZSWVNZk9ZMzhLQ0RmcTkwcy0yVGVya0E5VHJtSGxldWdOSGFXQWs5UFlIWHlQUk1lc2RpbkhPNnpFWFp6Xy04OVBSQ2htLWMtMkpOWE4wMEEybmhBbTV2Nk95cjVSZUprWkFFS1dGdDJYY19JcWkyYk9qcWJEcFV3djAyTHhmZWVMUXJmUdIB7wJBVV95cUxOODlZRjh1NUZZZlJqRW1fdFJmRnFuQ1FPVi11WkFhcC1FdU9qV2ZqNXRCZDZLZWdvTHFaMkkySWhubm5zRDhZdU14WjZxMDF6d3VycVpsVWh1WHJDaDVGcm4zdDNpcGlZVG90MDliZXJhVzl2Vm5zeFBMNE84Z19DcmRXR1c2TDJBZUZVWmVVaHJjNXNSUTlZa0hSZExBM3gwTDc5Uk10OWs4LU0wY21SRGxlSXhWTDJyTGhzOTMwSzk2aDVEdXpoa2kzc1BqLUg0cF9FcDFmdGFXWXFpY2JLV0VyUUZKWmczajFjRzhoLVR4bVhiNjNqRUE3cDF5V1hCYUg1dEIzSmdUYzM3TGwxNjRscnZkNzdNTHliNVBSLVh4RF90UkJkZkJvMVJrMk1CQ3lfNC1kWmtydk5UUTNPTi1YVG0wcFZ3aWZ5N2hrZk1QYTlMTjE4TU9PVm9xV3c4dERaVkM2bHU3aEhhU0tZ?oc=5",
+   "source": "The Economic Times",
+   "lang": "en",
+   "published": "2026-12-24T07:02:40Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
   {
    "id": "067fcdd7cdebbe1d",
    "kw": [
@@ -27,6 +250,19 @@
    "published": "2026-12-24T06:47:35Z",
    "summary": "",
    "firstSeen": "2026-12-24T07:02:11Z"
+  },
+  {
+   "id": "9b5218bb8c03defd",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX lawsuit — 24-Year-Old Technician’s Family Sues Over 80-Hour Workweeks",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yYTk5SVgzbkVCcWszaGNQdUhScUhiSW4yMDJ3Q2x1N09MTTJKMEdYdUg2Qi1kZ29wS1RvNVhvY1lZNmpMRUU5TVRVakJqaGZBZkhPWXRFZFgwTHU4ZXpFUWhRTDBLQlRuc2VQUXhwMlNTOTh3ZlpNZThCajk?oc=5",
+   "source": "The Korea Daily",
+   "lang": "en",
+   "published": "2026-12-24T06:45:32Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
   },
   {
    "id": "85fe694ed77feb27",
@@ -96,7 +332,8 @@
   {
    "id": "26557797f534c166",
    "kw": [
-    "musk"
+    "musk",
+    "spacex"
    ],
    "title": "Elon Musk's SpaceX sued by mother of 24-year-old employee who died by suicide: He allegedly worked 80-hou",
    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOM0xVZk1RdnJYVUw1cHJwaUF5alhTNEMtcXM1UkdtQTQ1UDY5YmcwMms0Y25vSVhxcElKYkZ5VDFLSi1fRkRudGRwc1FvRVZUQVlSWnFmb0ExUTVyOXd5cnd1TzhlM3J4RlNDTmhGeEhwaHl6b1o5WWpzamFzYlB0NmxlNVJxbE5fNWFtZ1VuSjZvbURmTU9jTWNTVXlQSHFuMTdPN01ZZVpSS1RRWkRLNHdSVEl5YnR5aGlEVUFIdVRPQl9SSUZwVnNfZ09GMGkyRkZiMWx0R1EweXEzYTNtal9XZGsyaXhVVUxNRFZNNkJWVklISlBOR1dYWW1LMF9iZF90LV9WNmJxZkNNUmFOMUlRSFFrLXhhTldHbndXbHFfWTBrQUxrc09WMFBjTjkxS05LODhwaU4yNFM1Z3J3aTBjZzdLQ21NRHNVU1dvRmpJeXdFNXfSAdsCQVVfeXFMUFV1OENENDJoYWxVR21fS2I5N09xczBfd3VDT0dyMHhMY2ZTLVdNcUNqTTNJSXBlU040SjBvcFdfUDlWSUYzNWRzMndWTUNmZUt3empyVnVxdFBmTzVtemNJUk4yb3Q5T1VEVDI5WWlVSHVTV1pyMlpHXy10VXdPT21sNktLeGZSZmxHc2NOdGp5MXQzcGJPQkNOOGRvNUpRdlhIT3hCeHZmdlNUZlZOakt1QWNxQnEwVzN5S3FGeXB3Z0tnMFZCdW9fWHduaENabXNKemNIalBHTjJUS1o0TzllZzJVdElJdW5MRlcyZm5pa04zOWE5Ymx2ZnNpQXNaRDhNOW0wcUl4SFg2MF9qNE42ZUxORmpxTi1ueXEzNmRWTU03ZGR6UXVUbzV1MHdyOFJFeFlQRGdBTWd5bldzVWZDaUJ1WUlCUVdYTlhCZUZiVE1nUHI4LS1IbVU?oc=5",
@@ -144,6 +381,19 @@
    "published": "2026-12-24T06:02:10Z",
    "summary": "",
    "firstSeen": "2026-12-24T07:02:11Z"
+  },
+  {
+   "id": "f4ff9a5b3049af3c",
+   "kw": [
+    "tesla"
+   ],
+   "title": "北米のテスラはFSD v15の時代に入った。日本の車に届くもの、届かないもの｜bluelion0516",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PWGV0dmZmWFA5eE1xQjlrVE82VnNNZy1ReEhJcHdGUjlaTkhtNmg1QVRXckZaRFJSeUxn?oc=5",
+   "source": "Howl.link",
+   "lang": "ja",
+   "published": "2026-12-24T05:47:01Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
   },
   {
    "id": "5ff4fbe5971bfd6f",
@@ -318,6 +568,19 @@
    "firstSeen": "2026-12-24T07:02:11Z"
   },
   {
+   "id": "faa38d760ef6440d",
+   "kw": [
+    "spacex"
+   ],
+   "title": "【米国株】2035年に1.8兆ドル市場へ―打ち上げコストの低下で広がる宇宙ビジネスと注目企業",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hc2lwc1RsWEhhOVJ1WWg0ODA5dklHRGpiaWtwZTJVbDZ4bzJvVk9aRTk3OUQ0ZTEzbjFLNnltOTR5Und6anpoZC1wZFBOTEY3RXU1NNIBV0FVX3lxTE54UE4yWjY0SlliQXEzRm1OWFNMU056N29Pa2pvRVV2dUtSWlhQVzc5amNjd2YzSlFidkh6ODlZLXRDTVVkQk1OQ0pfRUs2NENsTklmQkt2cw?oc=5",
+   "source": "マネクリ",
+   "lang": "ja",
+   "published": "2026-12-24T04:50:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
    "id": "0ee93a56d888675e",
    "kw": [
     "spacex"
@@ -461,6 +724,19 @@
    "firstSeen": "2026-12-24T04:55:42Z"
   },
   {
+   "id": "a12a24b4fbb284f0",
+   "kw": [
+    "tesla"
+   ],
+   "title": "セブン‐イレブン、佐賀・山口・富山の3店舗にテスラの急速充電設備を設置 佐賀県初、山口・富山県では県内コンビニ初",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qLUJxQUhMaTY0eEZmeEZHSnl5enpORTctZnB1b1ZrbHZRU1BDZFVkZlYzWFM3OE9BS3dBRWpCVUpQZTR1RHo5THBzMWxFLVotUThjNzhoRXVpdWEyb2xR?oc=5",
+   "source": "AMP[アンプ]",
+   "lang": "ja",
+   "published": "2026-12-24T04:03:47Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
+  },
+  {
    "id": "c460cde7543b9cb2",
    "kw": [
     "musk"
@@ -511,6 +787,19 @@
    "published": "2026-12-24T03:59:36Z",
    "summary": "",
    "firstSeen": "2026-12-24T05:52:26Z"
+  },
+  {
+   "id": "c8ec2645aa3091fe",
+   "kw": [
+    "tesla"
+   ],
+   "title": "【画像】テスラのFSD、後から買った人が先に使える？ 提出資料にある「2～3か月」の意味",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9STmJtMEpuNHAzcWVTcTlRQklhbERDLXVmNVpfNEp1cG1vbHpuV0J0SS0wWi1wazl2WVJRenYwMGpWTUFWQ2Y1RnBqd0RLMi1WWFB3bG55NWFHY29aUkhiUEJTSWw2aUxPRDIyOFl1dVNMRDJGUE9zdGl6bFA?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "published": "2026-12-24T03:59:36Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
   },
   {
    "id": "fe754e20fb3e9cbe",
@@ -1156,6 +1445,20 @@
    "published": "2026-12-24T02:12:00Z",
    "summary": "",
    "firstSeen": "2026-12-24T02:53:02Z"
+  },
+  {
+   "id": "535275675e597964",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "米通信3社、AST SpaceMobileと提携…Starlinkに対抗",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYdXI0X2tCTDZWcHl6dWNMWDF4cHN2Wm5mQk9ndlJQLV85UDdzQVlCUHJ2c04wQlh2ZzZZTTdocHZUMlctS0tSblRQWG0ya3RESTJpOENHeFczY2ZZb2xlc2d0cldVbmJic0J3WnU1RHpvTWZM?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "published": "2026-12-24T02:06:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-24T08:10:46Z"
   },
   {
    "id": "a20d6b764a1ae079",
@@ -2937,7 +3240,8 @@
   {
    "id": "c0b43961a68287b7",
    "kw": [
-    "spacex"
+    "spacex",
+    "musk"
    ],
    "title": "スペースX株が一時6.3%高 スターシップの完全回収に市場が高評価",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9leEdOYUVhWGc0NW8zWmpFc0pyY2R4UmZETUNBMHhCMkY0elJ3NzY2NHJwbF9wSFF0S0FGU1d2Wmhadkd3WGQ2Z2lXTmh0SG5HR1FCNktFTmI1bUYwaERNTmExM0pZclBlUEI0dA?oc=5",
@@ -5237,19 +5541,6 @@
    "firstSeen": "2026-12-23T17:47:09Z"
   },
   {
-   "id": "3347dcbb421cdd6c",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX share donations put 'Trump Accounts' for kids in spotlight",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzRTU2l5WExNbUJDNWNXNXpHOXlJMTdWVS1adHFXekZ1YVFrcUg0cjJnYlNBMzdTNE8wWGYtUHRPU1RRRmdyLVBtRVVJYXZQQ0w4Uk5NUm9DNThvOHIycm1CVzNnZGdaWE9NdVQybzhvd0hkbkU2TC1Zc01LSHRoSDByWE9ES0ZmTjViX05WMlFuTUhNMXBScHJDVWlpM2hE?oc=5",
-   "source": "The National",
-   "lang": "en",
-   "published": "2026-12-23T16:25:48Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T17:47:09Z"
-  },
-  {
    "id": "10477c60c718cafb",
    "kw": [
     "tesla"
@@ -5302,45 +5593,6 @@
    "firstSeen": "2026-12-23T16:51:11Z"
   },
   {
-   "id": "19bff463457df27d",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Stock Forecast: Could SPCX Reach $250 in 2027?",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlNZaDhSd2VQYVJxc0dZUXJia3VlMURQVk8zV0NlSjY5cHFNRXJOYnJMamFQVTF4MWUybGhRUUNsd1RsYldIaWFwa1FsYnJQZjdyR2ZxR1VLTl96RE9KVlBIaGU2dmlSRkJSLThjTUZXbjMwaUVtaXZBejFMaVJKRGRuZ3Vydw?oc=5",
-   "source": "Coinpaper",
-   "lang": "en",
-   "published": "2026-12-23T16:17:32Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T17:47:09Z"
-  },
-  {
-   "id": "f59b2d3888127a22",
-   "kw": [
-    "spacex"
-   ],
-   "title": "$スペースX (SPCX.US)$",
-   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPN05wYlJHV1prSXZuMUY2MUFjOVJuRDl5NlVfYnBYSTd1bVdZUkl4dHJDWWZkTFBxY2o1SWwtbEgtZC0wa1pZWWtRZm9kNmpLaHN4RFdYSmMyV1hPMVRYOTE3QVJHRkFqRzV1M2dKMlVMcFh5QXVPaUVILUNBNzBXX3NZY2hCcklVME5FUHhMZzlqOEpfTGFOeENvXzNRZ0otdkRGdzlhRUgtaktaNFBRdVlqREFOVFRXYjU2c0FKeWlBYU9YQlhnaW82eFlsS3ZtX1c4LTJXbGM5LTl0YkQtQmlKMTFvbmstMWpYNjY4ZkhpcDF5VlJWVXM4NUF3T25BZjI1SG9jdUhfRjVXXzBSd2oxVkJZNzIxZmlfQllpWVhMNTVXTE03MV95RGpDQkFNMUtxUzdqR2pEY0t3MGExYTdtR3VTQ2h0ZkhkVzlyR3pCaXRzRElWd01Fd0RyVXRIdlhmX0wzRmlnQzU3cUZYT0hNdVhFdUV0ZkVTV25RUXgwbm1ubFpQYXhYNGdGLUlSNWc?oc=5",
-   "source": "Moomoo",
-   "lang": "ja",
-   "published": "2026-12-23T16:16:36Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T22:42:21Z"
-  },
-  {
-   "id": "ffa6baf9d87b2bfd",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX catches both stages of Starship rocket in South Texas",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOajUwaFJSdTVlZ1o1NHZ4OF9iUDFQMkF4LUNQeEpJTUM5YnFIdk9qdURuOWhJM2dPUWZ4cTI5RzB2SjFGY3JwcmRmdG1NcmVpWlVEUi1MSEtIMHdzd0JhZ09lV2kwajlZOGtYN1U1M0dZMlpkaERKMVlEdDdGVkVXUEFsaWxUUVpQM0RDeE5SQjNrdXpvZDUxcjA5a0V6dHRPeUtvZ1A4RXYxc2lDM0pFWTVpZTRlckprMk8tdFZyb00wd2dEYmxyUFEyN3RSQnhHSG0xTTlR0gHeAUFVX3lxTE5MNGZrZGxDd3o0bWpheFQ2Y0FKQ3gwWTg5eTY5UmtuUnJfcWl6eHFHc25INzdMOTRub2FxS1daOG5jbjRuYXRkMm8wcHhVaWRlTkxweWl6ZjBkeUFBeGxPVURpc2JVaWkzTVU2S2hMZFhvOTk1Tld6bUxHOUlMZGo5ZDBWeW1VSGEzdkVnM1EyY2ZqVmRDRkdfdzU5OWNRVERGUkNzNm83cC1qakdUSVpOV2xkbGdhSENURzlUWFU1c2hMekxuVGVFWVpYdHUzMF81X1hsYXYyYXdZS21jdw?oc=5",
-   "source": "Houston Public Media",
-   "lang": "en",
-   "published": "2026-12-23T16:15:45Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T18:52:26Z"
-  },
-  {
    "id": "81dc437265c68f66",
    "kw": [
     "tesla"
@@ -5381,19 +5633,6 @@
    "firstSeen": "2026-12-23T16:51:11Z"
   },
   {
-   "id": "44d9f5af0ed72549",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX says unauthorized drone use on Starlink in Ukraine was extensive",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdjQ2REJjb01kRG85YzZvY0w1MW1mV3U0OTJ6QS1qWkE2V1BQVlZDeGE4WTV5azA3VlhnNVhsYmhXQnNPckhqMU5uNm1HQWdfeGg5aWhWMTJuSXZfdmtNOS03UXpSNEF0bG1KbXRwZkhPc2paREJ0RXQ2UGpBNnJPdlM2bGx2ZmVvemtUdGMzdFl0cGw1X29ZMzJyakw?oc=5",
-   "source": "Yahoo",
-   "lang": "en",
-   "published": "2026-12-23T16:13:52Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T17:47:09Z"
-  },
-  {
    "id": "531e415cc02da5f1",
    "kw": [
     "musk"
@@ -5418,32 +5657,6 @@
    "published": "2026-12-23T16:12:15Z",
    "summary": "",
    "firstSeen": "2026-12-23T16:51:11Z"
-  },
-  {
-   "id": "50f790cd3beb965d",
-   "kw": [
-    "spacex"
-   ],
-   "title": "スペースX、ウクライナで不正ドローンがスターリンク多用と発表",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wSnd5WER4bC1TRjlZa2UxRFhiY25PcldsYU1rdzlkakQ4VGZPSk5xS2VIdVIxOE1OYlVBVlRUSWROdzVnWVBBUVp2TXdCUE1WUWhxck5YSEJ6YUR0TGwtNktBbW5ZVmE4Q2lnaFJub05SeURhdkdzaQ?oc=5",
-   "source": "TradingView",
-   "lang": "ja",
-   "published": "2026-12-23T16:11:02Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T19:48:16Z"
-  },
-  {
-   "id": "7891bc3264c36c0a",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Breaks Down Starlink and Starshield's Role in Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc3AzV1lqUVc4SGRhSlBjU1Zvc1ZzR1VXX1pzRzR2dlprUXJfaXhnOW1lcW90SGFNSUFXNHo0M1JBWjJoUmd4SGRNTy02TGdqTE5LTGQxVzVmZkVRVkJ3NnVJQUpsNDJKZEtYM2VfLUhXWklOUmZpY3pudEZGc1BrVkR0ZTY0WTQ4TkpqZFhFekI3RzBTbVUxWkhn?oc=5",
-   "source": "BASENOR",
-   "lang": "en",
-   "published": "2026-12-23T16:07:43Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T17:47:09Z"
   },
   {
    "id": "7335cf664a41d3df",
@@ -5484,19 +5697,6 @@
    "published": "2026-12-23T16:05:49Z",
    "summary": "",
    "firstSeen": "2026-12-23T16:51:11Z"
-  },
-  {
-   "id": "9eeabe6255de4e15",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX on track to buy $250B worth of Nvidia chips in 2027: Report",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY0VFN2hUT0JwQ0ZTTlBVNEZiLTNNenVHVmdjWXkxN2pQZ0hlNEVOeGUzaUNWYmNvWG92dnQwTFNGemltelA1eV9nR0QxNWpZUkQwVHlpc21vSGpVOWUweUU1YWRxcXN4bExoLTlwSGk0VThNcHB5RjVwUW8zbHZpUHJqRlV5QnoxWURIdzlaZmQtTmJST0FIYXF3LWlMelIwck53Vg?oc=5",
-   "source": "Anadolu Ajansı",
-   "lang": "en",
-   "published": "2026-12-23T16:05:17Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T17:47:09Z"
   },
   {
    "id": "8c65e9a894775ca3",
@@ -5949,32 +6149,6 @@
    "firstSeen": "2026-12-23T14:54:52Z"
   },
   {
-   "id": "e142a16841289fad",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Vehicle-to-Load Europe: Model 3 & Y at 3.7 kW",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWGt5YnF5cGJDSExIdXAzRTEyLTZlTi1ienFqenM4ZWRiY3BKb21tTHJEU1VWWHg1QmtjZDE3RFZXNGJ1V2Q1Zkx4UlhkbkFhYy1CWXg2UWpwa3B4c3NxU0R3c2FjSlBaOWJGWkRHd0RHUjBaTUc1UkF1S1JnWnd2UGxLVmYzakh1Y29yYWlTMzZBVE10MVZZQkNyNmxGY1hVb2xsb0NFcTJscUFjU3lfY1BnYU5vUTU4WVRZcXZNM2stTVp4RWlaN3I0MWJFNWZHWEl4YmhpWmd1SjRIYWc?oc=5",
-   "source": "Fuel Cells Works",
-   "lang": "en",
-   "published": "2026-12-23T14:42:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T15:50:58Z"
-  },
-  {
-   "id": "7cca6ef51376a9e4",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Added to Wrongful-Death Lawsuit Over Fatal Autopilot Crash in Illinois",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNUxPdDktZ0tsX21IejBwb3MtdUhQYmVZMEhGSjlhMmJZVVFNMXQ3TDZKU0ZPRzV2alFXSUZjdEFtV2NpTHJjd05hM0xWWFZReDFNOC1Nb2lJcDF5aFhwRWItU0NZdF95cVRUc2t5VURINlZoMTBVSGJkNnJBcmpqZTZfcWs4V1diQUNVT1paWV92VGZhVDFuQjByODlvanNlM0FSdnNhcnpqcUpoQ2pmSmJDUjZPREtJZm1fTXVjb1p3Qm5Hb1Zxbw?oc=5",
-   "source": "marketscreener.com",
-   "lang": "en",
-   "published": "2026-12-23T14:32:24Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T15:50:58Z"
-  },
-  {
    "id": "2cc1ee6f35742bff",
    "kw": [
     "musk"
@@ -5986,19 +6160,6 @@
    "published": "2026-12-23T14:32:00Z",
    "summary": "",
    "firstSeen": "2026-12-24T04:55:42Z"
-  },
-  {
-   "id": "f7bc542ea2b94344",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Doctor's Tesla Death Lawsuit; Diabetes Drug and Penis Symptom; Looming Tripledemic?",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KVUFaRV8yX1J4eFlDOFptVzRHRmMyZE5iVnJleTZwNjc5a1FhU0xGdWVscDVMMkxTZHRMaFVJcGxueVpjVnhvaW9wdXBaMWdlM01SNWMzSDZpel91dk42ZXBrUmJjX2QtdXRHVWpWUjBHUQ?oc=5",
-   "source": "MedPage Today",
-   "lang": "en",
-   "published": "2026-12-23T14:31:34Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T17:47:09Z"
   },
   {
    "id": "fa0dc96c904ff5bc",
@@ -6015,32 +6176,6 @@
    "firstSeen": "2026-12-23T14:54:52Z"
   },
   {
-   "id": "c65fc5aa0e730fb5",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Google, Meta And Tesla Are Back In Front, And Dan Niles Says Wall Street May Have To Chase Them",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNXzFISHd5TzdYUFJoTDlRMElXMi1xVHMtUElqSkYxN01aNzZKZGdQRVNkSlVPVGdxa3BQekZ3RjkyeE5sZFA2c0hYRjRrWldRek54Vnl4blhicy1OUjMtbjV4RHptZ2FJX052T2kxRTdwRDRhdHpKUWtyb0MzS0lnRXh3eHhOR0VDZ1F3eUgwMV9TVlAtWGNvSm9YUFdLRE44cjEtTVlHODVUaDRRTG1FQTkzclNjOWUxQ05aNm85MVhxYUFyQnpn?oc=5",
-   "source": "The Wealth Advisor",
-   "lang": "en",
-   "published": "2026-12-23T14:27:11Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T14:54:52Z"
-  },
-  {
-   "id": "cc8c142930df9524",
-   "kw": [
-    "tesla"
-   ],
-   "title": "2027 Tesla Model Y L Road Test: 4.2s 0-60, 195.6 In",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZFJHcElTQUdjYW9aWmYtRDBfam1DdjdTaURqQ3Z4bURJbTBtOHkwdlNxOUFFc3hhX3lJQTQ0eDNnSkRXbUx6dHl4Z2QxU09MY1gyLWxhcFB2Ql90bEZzZElhaC02VWtvdlhzT0JMdkZDaDhiUXRpQzJGRk5CeVFKMzl5SFhqQ0lIOXFfdFZ4OGxXQlFUaWR4Vg?oc=5",
-   "source": "shattered.io",
-   "lang": "en",
-   "published": "2026-12-23T14:21:39Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T14:54:52Z"
-  },
-  {
    "id": "c3fdf06a0adf7709",
    "kw": [
     "spacex",
@@ -6053,71 +6188,6 @@
    "published": "2026-12-23T14:21:18Z",
    "summary": "",
    "firstSeen": "2026-12-23T17:47:09Z"
-  },
-  {
-   "id": "515f08a83ab33972",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla interested in obtaining a robotaxi operating licence in Hamburg",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZVBvYTFYcS1WVldaUVZwVFhyb25hZWdJakRhaE9MMkhHdnBQbWtjQWNaSVIzZHA1QkpGUTROUFg2MVd0YzlVNTBfM3QtbmJjaVRFbGJQWmhEakVLeFdROXozRThkbTc0Yzc4OTVUR18xdF9obFpUdERWTEtUVV9hS3RiZV9mUnR5b05OazhWWlBxV2tjVk00UzdOYVVuRXFFMlktOQ?oc=5",
-   "source": "Yahoo",
-   "lang": "en",
-   "published": "2026-12-23T14:18:29Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T14:54:52Z"
-  },
-  {
-   "id": "b50c76216257a341",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla FSD Launches in Germany as 14th European Country",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYVZoSlV0dE96dm9GQUl5UlhRY2U2WVdCQnl6UmgwV2R6azdoQndSTW1mN05oWGhId1l1S2F2SWp0Rk5nOHcySVFjX2NQdUM1S0wxb080YzBhamd3QllDeE1JQW5iSlpmVE9yaUtrcTJNTlM2RVIxZEtPUk12TXY5MDFjamZEZDlvQ1A1ZGFTWW5UbWM?oc=5",
-   "source": "BASENOR",
-   "lang": "en",
-   "published": "2026-12-23T14:12:13Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T14:54:52Z"
-  },
-  {
-   "id": "c2c5a61ca7181fff",
-   "kw": [
-    "tesla"
-   ],
-   "title": "2027 Tesla Model Y L Road Test: Tesla Adds Length To Model Y So More People Can Enjoy Not Driving",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuOXJnVzRqN3dFSlp0RUdtMklMNnNsNjlsczl2UEQtcTF6Y3RzdzFvWm9LZjRmbkt6MV9KRzdERG4wV0hTWHBiNmFvVlZMVzIwRXJOVVJsT0lDZ2RQQk53MzBmSGQ?oc=5",
-   "source": "MotorWeek",
-   "lang": "en",
-   "published": "2026-12-23T14:04:29Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T14:54:52Z"
-  },
-  {
-   "id": "01f84511ba4af231",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Adds Record 416 Cybercabs to Austin Fleet in a Single Day",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV1ppTU9kOHBrX1J2OUFlclp2U0ZUVDFMMGdMM0NFUDB6SlhnUDl3TlJldVVfcGdnZmV3ejhNT21MVnhZRmVLZ25XSjNjcEUxSklpTUZlMTQwM1BiekFkcUtBMk5ZSjl1LW1EUXJUVldVbGt6Mlh5TnV1eW1WTFlhYUlPdWdUNHpJSnB4aDU5dC1rbWVldlJPQ0Q4QUFGNGs?oc=5",
-   "source": "BASENOR",
-   "lang": "en",
-   "published": "2026-12-23T14:04:25Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T14:54:52Z"
-  },
-  {
-   "id": "86b3d9c0ca3a132e",
-   "kw": [
-    "tesla"
-   ],
-   "title": "WATCH: South Korea Is Holding Back On Tesla's FSD Certification So Hyundai Can Catch Up",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zRmRzSTZjSmZZOVhMVnJmdzVlUlRfMkF1SWRTbFFfQjRnSHlMRzdKMFlyZW53UVVLMXRJVWZ6QnFHWVlFTF9KVU9XeGc3SGI2UktkY1FBZnlSOWRCMzhzZlZQMk9rTjFmWGd5bFp3?oc=5",
-   "source": "Auto Spies",
-   "lang": "en",
-   "published": "2026-12-23T14:03:13Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T14:54:52Z"
   },
   {
    "id": "61541ff11d99b97a",
@@ -6957,100 +7027,6 @@
    "published": "2026-12-23T02:38:00Z",
    "summary": "",
    "firstSeen": "2026-12-23T02:52:15Z"
-  },
-  {
-   "id": "1976d2653ea49b68",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "マスク氏、SpaceXのBroadcomとのAIチップ開発報道を否定",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNC1xOVFwTTZOd1prWnZpSGFDUjR0c1JQNHlWTGtCV2w2ZUdiWUg1ZmdYRlBTaWo1V0U0Y3hwdEY3aXpiVXVnd3cxUmV3aTlSUndsY2E1VU92ZGtlU3VrdVZDY3Q1OExuaksySEJIa0ExeEJaZ1MzcmVBRGtxS3hTNDlpQlRodld4Y1FUTzN5QXlVSm8zRXJsZlNSODVOTlBvSlhhWThubw?oc=5",
-   "source": "디지털투데이",
-   "lang": "ja",
-   "published": "2026-12-23T02:22:50Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T04:54:37Z"
-  },
-  {
-   "id": "870869443aa44cd5",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "スペースX、ロケット上下の「ダブルキャッチ」初成功 再使用へ前進（朝日新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0czdKdGVXMjJTc2NwY180cHlBUFpaNTlkakNHclQzTVVhV2p6NlpFYWNBZXdVYVlPUUJ3Q2pQU3cxc1NPMGsxWjFYTUx4OGFnQi1Wb2RNUmVseHpuRGJROHdYSWJrOVo0SExjQ21BRmRnS2lSWlo3MmQyTXpLaU0?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "published": "2026-12-23T02:18:35Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T02:52:15Z"
-  },
-  {
-   "id": "90221cf05b1db484",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "Elon Musk’s SpaceX catches Starship rocket and booster for first time",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVVlWTRfWkJ6TV8tZTJTWjlKNlgzMmNiX1JVcmI4dS10bUEzX2ZUUDBPYWptMXZFY0RucG9RMnZnWF9pRElHaEZIUmRsR0NfZUhNcng0VnNneGx3YldnYTVSMzhIek5PSGRmbTJQZzFwWFJUN0FURUdaLWJiYVlGUVpzYmRmT0FYVkFFdkI5MHpseFI4UElxWERsakVYZUxTYi1kLWpPR3RObDVmWjRvUGhha3g?oc=5",
-   "source": "The Washington Post",
-   "lang": "en",
-   "published": "2026-12-23T02:14:56Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T02:52:15Z"
-  },
-  {
-   "id": "ec187c7ab9048506",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk's SpaceX makes history, catches both Starship and Super Heavy rocket",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRUI1cmtpREhIaXZwaHhHSUd3SnhucmdPb2ZrUnBPcWoxanROQXdILTdlZUVNdHdUbDBUQmFnUWxGRFA4azczM1hMbW9wYUhEMGFxdVEtbU1lVU9OSXZ2U0lVRjhXSzBOajNZLU93MDM0cnhLNjhpTmltT3FBUmx3emwtQ05ONFZTMzFEQzhDZHl5cUdway1iLUNSX3RMcmZ1LWstR25hQ0JSNWVxaHQtSEJ3ZFBLZFByeVUtWWpBNk1od3dNZEI4dUJRb1NNemdt?oc=5",
-   "source": "India Today",
-   "lang": "en",
-   "published": "2026-12-23T02:11:46Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T02:52:15Z"
-  },
-  {
-   "id": "a8b448242718b6a7",
-   "kw": [
-    "musk"
-   ],
-   "title": "イーロン・マスクはバフェットからの投資を望んでいた…実現しなかった理由と両者の敬意（海外）",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX3pfRWlYbzFNa1VfZkwxemJZVUNTeGVSRkxjM1BneWpQbmdGUGZvRF9DTUVpSERoSFB2WVlLV1FmclZpT05XZkVwTVJHSEg3YlV5aHkxV3hUdm9zZzl0ZERtVUVPbVJrZGFXNVp6d0lNajF2bEx2MFllR2pDemJHbmU4Y3FtbV9l?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "published": "2026-12-23T02:10:02Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T04:54:37Z"
-  },
-  {
-   "id": "1db16df197168357",
-   "kw": [
-    "musk"
-   ],
-   "title": "米スペースＸが宇宙船の「完全回収」に初成功、マスク氏は「ロケットの丸ごと回収は史上初めて」投稿（読売新聞オンライン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GeTRwbmRGSDRtU0Y1U2s4dTZxeDI4dmNVVnF2dmp2WVZLbllsVzZXMTZ3VXotNlpVY1lMdEw2TnJpSnpTM2g3VzlEUnRGa3YwTjI2S3hnWS1aV3Vrei02UE5kMW1HUFlhTGx1OWhfMlRVX29SWE5vNlg3WkZ0Q0k?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "published": "2026-12-23T02:02:10Z",
-   "summary": "",
-   "firstSeen": "2026-12-23T02:52:15Z"
-  },
-  {
-   "id": "1fe72665a4a608c0",
-   "kw": [
-    "musk"
-   ],
-   "title": "スペースX スターシップ16回目の試験で世界初の完全回収 (2026年12月23日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RX1dNUmFUenk5QTdYaUxYRVRKQ2NLcC1kMnpWN180ODZvYVphLWxyZ3hhd0RDVkVjMGVpUUlId01OR3ZxZTJDZlIxakk3UHhZS3ZNX0hIVVV4NGprb3c?oc=5",
-   "source": "ライブドアニュース",
-   "lang": "ja",
-   "published": "2026-12-23T02:01:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-24T04:55:42Z"
   }
  ]
 }
