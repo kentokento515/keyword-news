@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-29T08:56:41Z",
- "errors": [],
+ "updated": "2026-12-29T09:53:43Z",
+ "errors": [
+  "Googleニュース[ja] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] イーロン・マスク: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] イーロン・マスク: HTTP Error 503: Service Unavailable"
+ ],
  "articles": [
   {
    "id": "494d1e9743560edf",
@@ -3715,7 +3722,7 @@
    "source": "Teslarati",
    "lang": "en",
    "published": "2026-12-28T15:49:59Z",
-   "summary": "",
+   "summary": "Tesla Cybercab is perhaps Tesla’s most revolutionary project to date. But judging on the company’s past accomplishments, it is safe to see why many Tesla bulls are skeptical that even something like a car without manual…",
    "firstSeen": "2026-12-28T15:51:58Z"
   },
   {
@@ -4360,7 +4367,7 @@
    "source": "Electrek",
    "lang": "en",
    "published": "2026-12-28T14:14:00Z",
-   "summary": "",
+   "summary": "Tesla (TSLA) has to deliver 483,900 vehicles in the fourth quarter just to match its annual delivery record. That record is from 2023. Wall Street’s consensus for Tesla’s Q4 2026 deliveries is 479,600, which would leave…",
    "firstSeen": "2026-12-28T15:51:58Z"
   },
   {
