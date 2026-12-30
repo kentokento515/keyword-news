@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30T18:52:01Z",
- "errors": [],
+ "updated": "2026-12-30T19:52:03Z",
+ "errors": [
+  "Googleニュース[ja] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] イーロン・マスク: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] イーロン・マスク: HTTP Error 503: Service Unavailable"
+ ],
  "articles": [
   {
    "id": "862bbf4b0425e3f5",
@@ -500,7 +507,7 @@
    "source": "Teslarati",
    "lang": "en",
    "published": "2026-12-30T17:29:41Z",
-   "summary": "",
+   "summary": "Elon Musk says Tesla will adjust its terms so riders can bring pets in Cybercabs. The post Tesla Cybercab will open up to pets, not just service animals, Musk says appeared first on TESLARATI .",
    "firstSeen": "2026-12-30T17:45:07Z"
   },
   {
@@ -1230,7 +1237,7 @@
    "source": "Electrek",
    "lang": "en",
    "published": "2026-12-30T16:08:00Z",
-   "summary": "",
+   "summary": "Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train…",
    "firstSeen": "2026-12-30T16:48:32Z"
   },
   {
@@ -1707,7 +1714,7 @@
    "source": "Electrek",
    "lang": "en",
    "published": "2026-12-30T15:18:00Z",
-   "summary": "",
+   "summary": "Marques Brownlee (MKBHD) now owns a Tesla Cybercab, and he says Tesla told him the $29,990 two-seater won’t take highways, go over 50 mph, or drive in heavy rain or below 28°F. That’s on top of the geofence. And Austin…",
    "firstSeen": "2026-12-30T15:51:09Z"
   },
   {
@@ -4074,7 +4081,7 @@
    "source": "Teslarati",
    "lang": "en",
    "published": "2026-12-30T09:15:17Z",
-   "summary": "",
+   "summary": "Phil Duan says Tesla FSD will get a home charger option, with no timing given. The post Tesla FSD is getting a home charger destination option appeared first on TESLARATI .",
    "firstSeen": "2026-12-30T09:51:21Z"
   },
   {
