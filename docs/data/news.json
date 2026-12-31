@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-30T23:38:39Z",
- "errors": [],
+ "updated": "2026-12-31T00:57:15Z",
+ "errors": [
+  "Googleニュース[ja] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] イーロン・マスク: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] イーロン・マスク: HTTP Error 503: Service Unavailable"
+ ],
  "articles": [
+  {
+   "id": "23e4ae74e1f3c7bc",
+   "kw": [
+    "tesla",
+    "musk"
+   ],
+   "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
+   "link": "https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/",
+   "source": "Teslarati",
+   "lang": "en",
+   "published": "2026-12-31T00:56:58Z",
+   "summary": "Tesla topped the Consumer Reports owner satisfaction ranking with 86% saying they would buy again. The post Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest appeared first on T…",
+   "firstSeen": "2026-12-31T00:57:15Z"
+  },
   {
    "id": "f4be51459aa137dd",
    "kw": [
@@ -6550,19 +6571,6 @@
    "published": "2026-12-30T02:00:00Z",
    "summary": "",
    "firstSeen": "2026-12-30T02:53:09Z"
-  },
-  {
-   "id": "8f2fd62c3bc38eeb",
-   "kw": [
-    "musk"
-   ],
-   "title": "米AI大手、トップが公聴会へ マスク氏ら、来年2月",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbWxPeFNER1dfU0ZrUXdTS29jN1g0NW00RkY1andSTEtsZV9LRHI4dHZxbi1NNlNUMm1nZ19lM3BCX0NEYWFKYndXNHlrRERRR2JrS1diTVZaQVJQYkg1SHQyZmxPbmlHbGJtNHlDWnZObmdBNVpOTjJXM045TlFwUXFIaDZCM0dWemlwY0p30gGTAUFVX3lxTFBRN1FDMEE5OHVJa0Q5bEFhRDBjM1NPczNBMU9QcTg3MFZZMFV5S1doSkJUcy14WU4xa1lXTDcwZGFEaWc5WWNhQzZGblJzMEtvUV9iZ0NIMURKaTJ6N1JTeVk3ckxyRUxWQ2dJT3p4aXJDVXdaZWgtOVBaYXRrOE9jSmI1cm5QWlkzZFBmX0lRS2xXQQ?oc=5",
-   "source": "ｄメニューニュース",
-   "lang": "ja",
-   "published": "2026-12-30T01:55:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T21:42:08Z"
   }
  ]
 }
