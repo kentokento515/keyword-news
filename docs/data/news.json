@@ -1,9 +1,191 @@
 {
- "updated": "2026-12-31T16:50:19Z",
- "errors": [
-  "sorae: mismatched tag: line 93, column 2"
- ],
+ "updated": "2026-12-31T17:46:46Z",
+ "errors": [],
  "articles": [
+  {
+   "id": "c4246f4b8e776bbf",
+   "kw": [
+    "musk"
+   ],
+   "title": "Anthropic clashes with Musk’s companies SpaceX and Tesla over alleged use of Claude to train Grok",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kSDdkWkl6dEhOZmtDQkxJS1ZwYzVnckxVNEFpVVI4Q0lIY2RuQVVwX3huQjJqUlhiWnE5RFNuQmR3cndnZVZDcXJvLWFzcDcwOU9EZ0Joc0VKeHlTN2JtMFN6WmpsN2RLNnl6Nw?oc=5",
+   "source": "Ynetnews",
+   "lang": "en",
+   "published": "2026-12-31T17:38:13Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "fa2685ff79411eb6",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Trump Account families can still claim and get SpaceX shares",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLWU2QnVPUk1zaGQwcFZIOHVDb1QybFBYTFAxdHV1Tno4Y0h2dDFwa2lDeGJ5Nnhka1A2X1pNc0p4NGYtSkJrUUdvX0NPSk1MdWRLZVBadHhNenRMWlRwZXozcVVSSzdaN3J1b3o5OWFNRXlfM3RhUjRMWHRPNW1lMmx5MkpXT28?oc=5",
+   "source": "qz.com",
+   "lang": "en",
+   "published": "2026-12-31T17:30:25Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "1d830f93074d7197",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Stock Slips Below Its First-Day Opening Price: What's Going On?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORTgwRktsbGFpc0VTOEtiX1V6bmQ5Yk1EcEdKSjBPSlQxR1JXSzk1SmpvajFoVC0yYXFNdFk4VU1NcVBxYmh5Tl9HazBCaVIyYmwwT2FMNml4VzFWTTE2eDdWVTI1OFRMdUZNd2k5ck9hRi1vUjVmSVRrYmtGUHg4YVBsdDhsTGY4TWdjOGtFcG1YU1BOa1puMUs1TVhuR1ozbkRLTk1UR1dOMUM5bzIzM19VM2Z6Q3ZUbjhWMlZKMTBDWUJfVHJ3?oc=5",
+   "source": "Benzinga",
+   "lang": "en",
+   "published": "2026-12-31T17:12:28Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "ded99aa0c0764c33",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Unveils Optimus Gen 3, Running Fully On-Board With No Teleop",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3BSVnRubHU2Nmh5M1hQTzlldjY2b2lPZXFYX1RTMmZxY29JUzRKbFdhNWs2ZnI0aW5VSFhJeXprRml5Zi04MTF6VkdIZENTd19Id3RTblFtMkt2M3U0dERyYmlUaUdtX0RqY0pNYVdBcWtUMjJFQThvU3dJVVdhd0ZVdGxCWERDaGstU0ZBY01MaVkwTDRHQ3ExNXNYaDJrZ2c?oc=5",
+   "source": "BASENOR",
+   "lang": "en",
+   "published": "2026-12-31T17:05:36Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "1b375333481284c6",
+   "kw": [
+    "spacex"
+   ],
+   "title": "OpenAI targets 2027 IPO as SpaceX, Anthropic set record listings",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cTR1ZWRWN3ZfMHBhQnlzVm9SSUVfdWh3M1FSazZnTTV5MlJVcnI4ZjlpSlUtemMya1I4X0VsUldTSlpWc0taWXctX2RDU2xOanh1cXRvcEhpQ00?oc=5",
+   "source": "Fox Business",
+   "lang": "en",
+   "published": "2026-12-31T17:04:18Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "122aec4d028babe4",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkZTFoWGVqQm1pdTA2YU1xT2dRc1cteXZmTGxBbkhiYmRMR0t0LVlJTmNRUEdHOHZWMGlaYWQ2V0puTzlJZmZrRXlDNW04MWZVcm9HcjM0REZzeTZ2bUJYR0R1ZHhqT1pu?oc=5",
+   "source": "Teslarati",
+   "lang": "en",
+   "published": "2026-12-31T17:03:05Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "2c02c1de1f7faa56",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla's Q4 Delivery Fate Rides on Model Y",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tdlJFeDhaeEY0M3lXS2J3ZzRGS2xNd3JubkdfdjJ5RTdTVVlkNVQxUHgyM2ZKYS1qMTdubVFVR042T2tsZXpZSmFHclhTSzdLY2FWNVhoR1l0WFBKb3NzM2FVX21LaHk4T2JEaURyVlZoc2lhb2hNbg?oc=5",
+   "source": "Briefs Finance",
+   "lang": "en",
+   "published": "2026-12-31T17:00:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "75fc13ed2739a048",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "Elon Musk gives 9.2 million children $300 in SpaceX shares: These other companies are also joining the pot",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPY1BhQ0duS01acG5CZ3cxaE9JN3ctZmxwYi1HTDhXenlSMUFlNkU5WmRvbG1FbG5GR0pLV3VfX1ZDSGZDNE52eVBfVndwYzJDZTFQeDJnaW1MT2phZ2NMX3dieWVaZGsyaTFldEVTWDhaUzFzNUE0aFBQY3hRcnZnNlhMNGdmT1oydXYwZ1gzNExNclQxNDNKbldiWW5zTzNxcFU3cnBIVFNPYlQ3bjBickVuVzBVYll6YXZBMnNiYnE1cXRIMVk5N0ptUVE0Y3BKX3p6RU80VVBsOC1iQi1vOS1pX3Bvcmkyem1pN19iQ1pxM2w1Y0pFNm9IMDlnYlpjV25ackk2S1NOQnpvUXRFV1VyZHdJSDZIS0pER3hTcEdTOTJRajdjM21Gc0tkQ1Q1YmFwMldR0gG7AkFVX3lxTE51cU4wem1mWExoRWxFdjVPYURuMTZTdFhpYUR6Z1JuSHZ5VTVXczV1MUphYkZjOWJkaGt1R1lneW40LTZDS1dXZEZqNXV1b1Q5V2tMaTVPWWpnTjBMNmhfVGozeHdXenNjMlRwNzRERVBfQjdvX2FjVHlrUHR1bUdrVXFpcWlwbkhIWFJOVmtqUVBFLXdLRE1RSjZ4X1p5NUxVOHFDaXpBbmtLcDRFb0x0TXF5UGdVSWtSdkRYT3FkSGJibmcySThWVjVEMWtQVlBpdU55YTJBUHJxYTY1ZFFnM2l6WlVDR1BwNGV6ZTgzbHVlSTVWY0U3bXJOV0tYVDMxUXZTVFllS0dHUnl3SFN3ZVFxbmlzZkZzbzhWaVdBRFBzakFFT2RfNE80MXZ6M2hZVkVGOXg2RUk2RQ?oc=5",
+   "source": "The Economic Times",
+   "lang": "en",
+   "published": "2026-12-31T16:59:30Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "750181be0f649df6",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkg1ZVJMSVV4LWxYZDN2dUVWRXhCQnRlODducXl3cTNib0hBSmdfYk9teHZxc2dQTzl5VzZDM2pkdFE3ZzlNSzNEUDFBRTdSSVNJNFlyU1Z5Qkx1Z2tkOFpnS1VYY1NlUk9sV0VwMXhrZE1EdHhMOGZ2THotTGRTc1RMWG1CeTBZM3BsMmxKWllwVlMwamZrTXloSHpDYkk?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "published": "2026-12-31T16:57:58Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "e29ba1afae6d1aef",
+   "kw": [
+    "tesla"
+   ],
+   "title": "A Tesla site charges guests $42.50 for 50 kWh in the afternoon; Walmart down the road charges $29",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZzRsNmNIcDBPM2dhSlpNV3FUaHA2T1c0RkdpcGdLTHVUQ1FvSWJjWXU4bzlCR3JNZnJmVkE2NjFsbkpTOXhZYW9YRy1GLW9BblROb1dndko0czVfNldRUm9QYmVXSDJjQTNvVDJMTVc0dHlCbzdlR1VrSlU4T0VkaE5YRQ?oc=5",
+   "source": "The Cool Down",
+   "lang": "en",
+   "published": "2026-12-31T16:52:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "a869f1c40355675b",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUlJTXZUOXo0TVJJSTRhM2kyZEtpVnlsaUlzV1B1VTQ4X3Y1cExtMDYxc1ktZGhzdFJSX2ZReEVlbTZuRjhtd0htM1hTNlVLUTVNb2VaWUQ3UF9EQzc0c2l6d3pqQ3hYTW1zdGNYWlVXY1BvcmJmOV9HNDBxb3RpLTFfdk5BbFhpMnFLMkxYMnBPT2hSUTl4WVBZTWc5VDQwRi05YXRtUmh5RUpwRlY3RF8yam53TEc2SDUzMEp3?oc=5",
+   "source": "Data Center Dynamics",
+   "lang": "en",
+   "published": "2026-12-31T16:51:46Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "8da9f724f126c487",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "億万長者のイーロン・マスク氏は、月面に「文明を築く」と宣言した。",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUs5SjM3M2phd1RyaHZfS1JJbDk0TEthYmRRenZoUzc2ZnV6a3JpNFdxcHRNTmNsOUpFYjY0b194YzdsUEktNWU3dnFXQ2lfVDhfdm1XWHA1RDlqXzF4eC1qeXU3dzYwS01jeFgtSFp1M21YZk85bnVOT0hFSkh1WjFiUXdzdWJtdW0xcGlQUQ?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "published": "2026-12-31T16:51:33Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "442c5e6a2dae6890",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla FSD in Saudi Arabia: Price and How to Get It",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2luOFdmT1hMQVF0QzNvaUZmYThmT2VTM1VwbnBXWklpeFRORUFuVlVxMkZpR1lMVHlSV2hvVDRtZlRwUkhvcWtHS293M3ZIM3dzbS0yRVV2SG9GcWFER2NJUHpleFpwVG9XeUdPWmdkM1N6NnhEVThsWTg2cDRIVVhRRQ?oc=5",
+   "source": "Tesla North",
+   "lang": "en",
+   "published": "2026-12-31T16:49:43Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "d445cb62ef708e22",
+   "kw": [
+    "tesla"
+   ],
+   "title": "$テスラ (TSLA.US)$ ありがとうございます 🙏",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNODJ6eVl0TzctUGFnUDNTcjVWWTNnSGYxUmxkTlJiT3JFcnYtWW5RMWVxbVNUZkdkSlNRWFU0XzBsVHU1T0dSeGY1MHJSOGtEWE5aUWRod1VERFlpVWszNVE0MTN0V20xUXk5b2xZSk54WWMyOF9MeGZwczV1ZTVpRWh4MA?oc=5",
+   "source": "Moomoo",
+   "lang": "ja",
+   "published": "2026-12-31T16:48:42Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
   {
    "id": "5eb551673d43e80f",
    "kw": [
@@ -149,6 +331,19 @@
    "firstSeen": "2026-12-31T16:50:19Z"
   },
   {
+   "id": "3ddc99232c5b05e0",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX (SPCX) Stock Looks Fully Valued After Its 9% Rise",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTVVbDVzeEFIOFFUcmE2VEk1eGtKWl8yYTFIdk1IMWk1WTVXU2xxX3BjMEZveE1maE9CUW5TM1BfRXdtRW1STDVrUzhNQUZpcmY5aW5DclJVQVY2dUtGN3A5cnNyVEc5QjZmaGhGTE1MZHcxRzhfeEpQa1JoYmJiMW9zM21PdWFlLS1odlNPN09fLV96WlNCNlFR?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "published": "2026-12-31T16:07:29Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
    "id": "cf6d90223f677ac1",
    "kw": [
     "tesla"
@@ -227,6 +422,19 @@
    "firstSeen": "2026-12-31T16:50:19Z"
   },
   {
+   "id": "72131733982e4e9d",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Is there a deadline to claim Trump Accounts? What to know before 2027",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZElGX2JTRjBiTjFIZ0dhTm1WUk9tUXZqOEhId00zQlJVSU4xWE9Na1otVmNPRGVoYmF3aG5jWW1KMkotaURHM0hpaEFjMGVPWkZhOEZMdnNLM2gwNjF1VExoR3FwUS1rT0hwVGZLZjVvNU5yWndUUkhPT2xtNlFrTHV0U2tLem50MzVtNHhUTmdQVjhjN19XbFcycVBnb2c?oc=5",
+   "source": "USA Today",
+   "lang": "en",
+   "published": "2026-12-31T15:58:00Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
    "id": "c58f9f9abe5a810b",
    "kw": [
     "spacex",
@@ -239,6 +447,32 @@
    "published": "2026-12-31T15:52:00Z",
    "summary": "",
    "firstSeen": "2026-12-31T16:50:19Z"
+  },
+  {
+   "id": "18ebed5a9e499146",
+   "kw": [
+    "musk"
+   ],
+   "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "published": "2026-12-31T15:51:17Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
+   "id": "1a052c92d08a45c1",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Watch Tesla Heads for Yearly Decline; Micron Falls Again | Stock Movers",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYllDal8tQlhIYTFCLTQ0aTFpbzl1TURlMjZZRlBWQVNDdDBpLUlqblMwckhONHA2ZzdoU3JEdnJndjdCOUxQeXJaazZnVkZMT2lJSkJMUk02V2V5UkYxZVhUOS1zWWJkYk5JMkNBajdZdWE3MndpVXJ0aVBwdm9MNHZ3NHhSaGVfVWtINWxWOGFhMWlZOC1pUzFEU3RjSVllOWY0WEZYbw?oc=5",
+   "source": "Bloomberg.com",
+   "lang": "en",
+   "published": "2026-12-31T15:50:08Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
   },
   {
    "id": "1a94585ce4a50f17",
@@ -282,7 +516,9 @@
   {
    "id": "42c7a92e38e29fef",
    "kw": [
-    "musk"
+    "musk",
+    "tesla",
+    "spacex"
    ],
    "title": "Elon Musk Cuts Off Anthropic's AI at SpaceX and Tesla After Grok Training Dispute",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNlNieTJHSE1lcGxRZlFJaVR5R1h3a01BQ1lTbVhoT0JVcU9EN29YNkRRbk5XaU5QSHBTTDBlYU1wVmRQTTB6MmNoM1paWTRzZDRIY2xBUnZJbHVhMTNYY0xwNHBKanU1OWVEcUNsR0NEMFhsS3ZIV25LenJ0VHJ0SkQ0VElrazVDM2FBdnNPXzhNOVRiZ1lzVTJyMGpiU1lESGh0OTRxb3lrbW5sQl9xV2o5MUp2OUtPakZB?oc=5",
@@ -461,6 +697,19 @@
    "published": "2026-12-31T15:00:00Z",
    "summary": "",
    "firstSeen": "2026-12-31T15:50:04Z"
+  },
+  {
+   "id": "88b541f9080b6bc4",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Unveils Optimus Gen 3 in Video, Says Robots Are Fully Autonomous",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTU42TzFfRzZtYkhpcXJXWkxHemdOc1BMQjd0UF9aMUNkd29IQ1BzYmRMempxd3dkRTZuTnIyTlU5WmJiVlhJSWdzMklSaUFhN25WV2MxTXdOWFdZd0I3d0ZyYzBFb2J6dnduMVFKODBjWUNtTFNKVmZ5OUtXR25ZZTdDb1h0ZVA5bWpxSUYyTHlFV2FQc08zZHl5ekhHTzgzMER5YWsxX2o?oc=5",
+   "source": "eletric-vehicles.com",
+   "lang": "en",
+   "published": "2026-12-31T14:58:48Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
   },
   {
    "id": "99737cf5c1cd3448",
@@ -659,6 +908,19 @@
    "published": "2026-12-31T14:18:23Z",
    "summary": "",
    "firstSeen": "2026-12-31T14:54:39Z"
+  },
+  {
+   "id": "7cc23dbb540da41e",
+   "kw": [
+    "musk"
+   ],
+   "title": "EXCLUSIVE: Elon Musk’s Orbital AI Data Center Timeline Is Too Ambitious, Says Lonestar CEO",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGFwSjRsM083ZEFJaFRNVG1iTGF1dzlCSGJ2NWl4eHpHR01IUXhIX2VfdWdPaWxpN1pzM2RwRzlLY3ZzY01BLUZEVEVQdGNXczF0M3V5TEJZM3l5bzNYYWhlYVFJbXA2VktYZWtjYmxVZ1NmRHJCRjdxV0xRdm1Kc2tqbnVLOEhoQi1BaUZiM0hrTnk0bnVwNzJJWQ?oc=5",
+   "source": "Benzinga",
+   "lang": "en",
+   "published": "2026-12-31T14:18:23Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
   },
   {
    "id": "6762ea61bbb542df",
@@ -1161,7 +1423,8 @@
   {
    "id": "9516df04b1132169",
    "kw": [
-    "spacex"
+    "spacex",
+    "musk"
    ],
    "title": "Musk hits back at SpaceX secretly using Claude to train Grok report: 'Half-truths'",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGthWjNXbmZtdkZVV3JweUF0YmlvYVViZWpaYWZkTkhxZzl5OHBraS1jOUpNQUZrMjlZX21jVXFyblNSUV8wdTkwRHlFTFhkdDhzY3ZXWFhSTEduOFlTb3c0TUxLcWx4cHRPNV81QW5nZjNPeEI3dUk5UWptYkp2TUJQNjBpMjBGTzNZUnJuekUyY1RDdDE0cHR5dXQ5UEpOdHh5WnQ0dzVxc25mZTg2Y25WcUM3Y0VoM2c?oc=5",
@@ -1579,6 +1842,19 @@
    "published": "2026-12-31T11:21:58Z",
    "summary": "",
    "firstSeen": "2026-12-31T11:45:23Z"
+  },
+  {
+   "id": "89c435a1a657fca0",
+   "kw": [
+    "musk"
+   ],
+   "title": "How Elon Musk Became A One-Man Superpower | The Wall Street Journal - newspaper",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQk04SGdnclgxbEcybzliaU10ZlJBdlQ3bXlNVjdqTXp3V09sRVU5TTg5TXJFM0Vta3VXeW44ejNaZzNiMmZSTDBQLXBTVDFpbWxKZlhFTnNaOFlmbEFveHFkU0NDMERST2dDNDdfZHd2OGRaZ2NnSTBFZDltcm5Dd2ZJSjVDelRjTlZiRzFnRUJyU1hEMDZBYXRJNmhPb2xIU0Uyc29pTEpTdw?oc=5",
+   "source": "Magzter",
+   "lang": "en",
+   "published": "2026-12-31T11:20:33Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
   },
   {
    "id": "30652a96874fa9e6",
@@ -4347,6 +4623,20 @@
    "firstSeen": "2026-12-31T01:59:09Z"
   },
   {
+   "id": "8fb37eb5bca178a0",
+   "kw": [
+    "spacex",
+    "musk"
+   ],
+   "title": "マスク氏、グロック巡る対立「アクセス遮断は自分」と反論",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN2JxaTNYbjJjbktld2IwR1BuT25feU1IeG9ua3NUYUNZMkYyR0pJRWl4RjZQcUotaV9Ic2J3LVdoM3NmeS1CYlNMRmdBLWYzWE92ckQwTFVVQTVzMWxQUjlEeFI2dDV4VGZGd0hzRjYxalhab1I4UGlBQURFbWZTVWhGZ09OMlIySXBzVlQyVzAySE9MajNiV1NNWGpjMmRYWGxnaW1BdmpWQ1I1LXc?oc=5",
+   "source": "CEO Economy",
+   "lang": "ja",
+   "published": "2026-12-31T00:58:34Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
+  },
+  {
    "id": "4b8091e320906dad",
    "kw": [
     "spacex"
@@ -5007,6 +5297,19 @@
    "published": "2026-12-30T22:57:46Z",
    "summary": "",
    "firstSeen": "2026-12-30T23:38:39Z"
+  },
+  {
+   "id": "8adcfb40f6b94e20",
+   "kw": [
+    "musk"
+   ],
+   "title": "イーロン・マスク の最新動向（174 ページ目）",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ed1RwaUhmRnVwYVBxelJ2SjVwLXFxTng0VEdOWXo3aEc1VV9zaUdOZ08wTUF3TWxDeDMwRkFFdlJjZTV4eDFjTlNGT2NPa0d1MVdqbFBtQWRBQWlQYUx2eHlIbHU?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "published": "2026-12-30T22:56:41Z",
+   "summary": "",
+   "firstSeen": "2026-12-31T17:46:46Z"
   },
   {
    "id": "94331677bd59d19d",
@@ -5713,7 +6016,8 @@
   {
    "id": "c6edfd3134bc3d62",
    "kw": [
-    "spacex"
+    "spacex",
+    "musk"
    ],
    "title": "スペースＸ、アンソロピックのＡＩを秘密裏に利用 「Ｇｒｏｋ」学習に＝報道 | ロイター",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWZRWnRVQXpWMVMxVkRKNnhxTWZzNU0tOUJUeDl5cDh3U0x5Wl9kVHhsZEJoTEtmQ2x0SDVqdjdxRVpwMXVpbU1pRmJBaDFsRFBSbFdNcENzemYtVmI1WUNOY2hsbEZXbmw1OU9XQl9ucWtJajJoX2c3bHNoajBrVGVrWTh2U181UzRtMThn?oc=5",
@@ -6083,32 +6387,6 @@
    "firstSeen": "2026-12-30T22:42:37Z"
   },
   {
-   "id": "fbb011cbc073ff30",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceXのGrok、Claudeで訓練か 報道の経緯を整理",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14MnlURGVLT1JxekQyNUdFU3c5OTA5azNvbzlpZVk5TFlvaldCZHN2cnZCMjZFWHZvUnZGRmtyTHFVNTZUZXlzWUkteklwa0RaQWZDc2pwS2tOWldmZ3lrU04yQk5hcFJadjRQa2R2YkZ0Vkw2NFVJSENWSDU?oc=5",
-   "source": "Meteora Web",
-   "lang": "ja",
-   "published": "2026-12-30T19:55:07Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T01:59:09Z"
-  },
-  {
-   "id": "266fce25c32f4539",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceXがClaudeでGrokを訓練か、ニューヨーク・タイムズが報道",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14MnlURGVLT1JxekQyNUdFU3c5OTA5azNvbzlpZVk5TFlvaldCZHN2cnZCMjZFWHZvUnZGRmtyTHFVNTZUZXlzWUkteklwa0RaQWZDc2pwS2tOWldmZ3lrU04yQk5hcFJadjRQa2R2YkZ0Vkw2NFVJSENWSDU?oc=5",
-   "source": "Meteora Web",
-   "lang": "ja",
-   "published": "2026-12-30T19:55:07Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T04:56:56Z"
-  },
-  {
    "id": "cb679a7486d71319",
    "kw": [
     "musk",
@@ -6179,20 +6457,6 @@
    "firstSeen": "2026-12-30T20:45:23Z"
   },
   {
-   "id": "9e94fe248b3784d8",
-   "kw": [
-    "spacex",
-    "tesla"
-   ],
-   "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaDNmODc2THJiVDZiemVHN3hqU0NLanNZV3o4dlp4Z0tZNzExMjhnNGNfUFNkNWp2eGFqMnhNdWNFWDhWUHhPR2tmeUNjaEVIbzVKTTZXRDV2R1NNay1haXA0MGFROWgtQW9uZnNDMHNjTEN4dGNYaDJlQnRmMUxIaWc2cTFzb3JRUkFGQjdWWFJhZw?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "published": "2026-12-30T19:47:38Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T20:45:23Z"
-  },
-  {
    "id": "1ee6092affc50a3a",
    "kw": [
     "musk"
@@ -6202,19 +6466,6 @@
    "source": "finance.biggo.com",
    "lang": "en",
    "published": "2026-12-30T19:45:16Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T21:42:08Z"
-  },
-  {
-   "id": "5fec5b342f0037aa",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla FSD Approved in 3 New Countries in Asia & Middle East",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2xFcTRMZTg2MTRvdGZTbHZvVDlvRzRBWTZQczBGZk9udWNfOEwtd1JhZDJSWWRtTTIyWlU1YTdvV1UwakVtTjdqbVBaaTdMbkhsc0RrcGFNdC1zY0Rxb3U1VHpFUkxIVDhZeVZRODZveGJvSzJ0NmxyWUhmRjNDTEczNDRRMjdZaGVya0ROLWN6UlBQTHpuQVFQOEk?oc=5",
-   "source": "Not a Tesla App",
-   "lang": "en",
-   "published": "2026-12-30T19:44:00Z",
    "summary": "",
    "firstSeen": "2026-12-30T21:42:08Z"
   },
@@ -6246,19 +6497,6 @@
    "firstSeen": "2026-12-30T20:45:23Z"
   },
   {
-   "id": "c4b8929a2da88a20",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Giga Berlin Cybercab Factory: Tesla Asks to Build Early",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanYzZGVsNG9nd00zYkJDQTZadXItcWRYYnZGVHRPdFlzaHZESWs3N3EzenBJczhmT0Fyb1ZkdUdiV196UjgzZWdjN1ZvaFdMTlgzNFZmRTdDZFA3MXg5Q1ZvZDFwaU02aEJha3VUQUJ2MWhyUFU3R0VLVDEtYjRCbEUyTi1qNkF0?oc=5",
-   "source": "Tesla North",
-   "lang": "en",
-   "published": "2026-12-30T19:37:49Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T21:42:08Z"
-  },
-  {
    "id": "01b911c2f7fc1daf",
    "kw": [
     "tesla",
@@ -6287,32 +6525,6 @@
    "firstSeen": "2026-12-30T20:45:23Z"
   },
   {
-   "id": "fa6415b48d0785ba",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Seen With Key Catalysts to Watch in 2027 -- Market Talk",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd1pqSnFDVk5pTmc2U1FhZEtxUV9SQWRjV1hSVGJhc0dpTF9WYjRqaUR0eEY0LVV3RkxST1RmS2lyZmdqeF9FUHdWeUFEbHE0cGpjckxwUFVvcXVPZV9MbmNVX09DNlBCNXoycUx5aVlyOElWWjhhU05zaXhaYklGTEswVmFsYzBBa25pcUJ2eUtmbjV1SUh1VXNIYlhaQQ?oc=5",
-   "source": "Moomoo",
-   "lang": "en",
-   "published": "2026-12-30T19:31:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T21:42:08Z"
-  },
-  {
-   "id": "e4b207d0c183baf2",
-   "kw": [
-    "spacex"
-   ],
-   "title": "Coinbase’s CEO Says SpaceX And Anthropic IPOs Were ‘Great For The Companies’ and ‘Not So Great For Average Investors Who Can Only Buy At IPO Prices’",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUXdubkZnUG9LUHJwQTZ6WFhsSGlad3JfV3NQXzBHNFduMGZrM3ZwcTk0c2lIOG9XTkg3ZEJFTlR3S1F5WjUxN0pMMVR1eURDdmxic3ZvajhxaDVNU1JtRlJBQXJFOXViM1Rqc0t3UjI3Rnp3R1ZBUG04Rld0YlBmQU5Cd1JpQS13WDZoME1jNEo2NzR1Mk9pNTdfVUM2NndJ?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "published": "2026-12-30T19:24:42Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T01:59:09Z"
-  },
-  {
    "id": "500fbc418e93932a",
    "kw": [
     "musk"
@@ -6339,19 +6551,6 @@
    "firstSeen": "2026-12-30T20:45:23Z"
   },
   {
-   "id": "63cee9bc563232b2",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Allegedly Used Anthropic’s AI to Train Grok",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEV2WnE4RGhvdnFWUGRwbEV6OWNmNWlfb0NyRjd6eWtGOFRBZzZVN0Z4d01fQ3Y5THJ1VjEyb2p2dFMwMjRUcVVySmhELXZBbEhBUkFhSXdPakpWQkxOSEkwUmxOaHBnZHAyOWVZWWNKSG9WNWNjeEpYYjhscUJDcm15Mjc0TFVwWHlmWDdHZzlDNnpINnc?oc=5",
-   "source": "Yahoo Tech",
-   "lang": "en",
-   "published": "2026-12-30T19:21:10Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T20:45:23Z"
-  },
-  {
    "id": "b070ca1006e91684",
    "kw": [
     "musk"
@@ -6365,45 +6564,6 @@
    "firstSeen": "2026-12-30T20:45:23Z"
   },
   {
-   "id": "4e1b4a83322ed156",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Musk Discloses Tesla’s Long-Term Anthropic Deal After Data Clash",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQREFIN3ZqN0k4a2oxQUI4ZmlDVFJzWk1VdVhOTUdsZXZPaGNUM2pmZjNoc3NmaE14MHAyZ0tRMERqbmFRWkIxd0YzcEZkdjI5Y3R2RmtDaEJNRWhRY1NkT3NGRlNCRW1jb1dGUWpjQ2xkZlN4QkhlT0Y5bWZGMkRXVWIySjJFNzlYNFAxRWpR?oc=5",
-   "source": "Unite.AI",
-   "lang": "en",
-   "published": "2026-12-30T19:21:01Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T21:42:08Z"
-  },
-  {
-   "id": "2779f937b6dc079d",
-   "kw": [
-    "spacex"
-   ],
-   "title": "Pentagon’s AI Office Handed SpaceX a No-Bid Deal Worth Up to $2.84 Billion",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnFTQ2dIOVdmYjRDRFEyNzRCMlNuZjg1eGx2RGVSTFVzU3lOMG1SS1NFNGVfV2xESkZuVGI0SjU2d0U5eDVad3VxWFNHT1k2WUtvc0tab2NOeTNEekFaUE1CUTRVQ3BMWTMwcEJVYWFKOGdtbG44ZEU5SHdGSDJyazNUUEg4UFF3OGJkV1pwWVRsc2k4TGNB?oc=5",
-   "source": "Yahoo",
-   "lang": "en",
-   "published": "2026-12-30T19:19:58Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T20:45:23Z"
-  },
-  {
-   "id": "fee3dc21a7b08d7e",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Researchers Warn Tesla’s Inconsistent Software Could Put Drivers at Risk on Dutch Roads",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakNkOGV0Ylk3OTU1SmphbWV0SklDVlhsQzdKNDRkc1JkNXRvekxBTFJkejkwSmN1a1lydTlwdGRPMzFEUjlPZjJHNHNJZFd3bVJUNldQUFI3cGphSEUtVDI0R1hTM1ZZUGs1TDlwVEkwRnlPSVJfOThXVHFOT0ljSjR4U1hsZGhxWkNDcFE3alFkaHBhWjExa1liNjlQalR3dGx2WUs0MWJsMXVIYW9pWV9XamlKdw?oc=5",
-   "source": "Gadget Review",
-   "lang": "en",
-   "published": "2026-12-30T19:18:07Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T21:42:08Z"
-  },
-  {
    "id": "87264bdc5abf6bd3",
    "kw": [
     "musk"
@@ -6415,19 +6575,6 @@
    "published": "2026-12-30T19:16:08Z",
    "summary": "",
    "firstSeen": "2026-12-30T20:45:23Z"
-  },
-  {
-   "id": "90ff98b1f0968c9b",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Cybercab Sales Agreement Includes a $50,000 Resale Penalty Among More Intense Terms",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HdnFSQUtodjRKeHFUUno4VV9xWXhCNFFSYWswdnVuc0JDV2ZvbVhway1UeHVCYnJzV1p6cXNQdnF0UGlFaHRNVlVZN0VxVDN6NDRWZTNZRUtleERldm9OeVpmSnktRWswTno5UldadEpHWko0dGx4Q1U5aDRXYjA?oc=5",
-   "source": "Car and Driver",
-   "lang": "en",
-   "published": "2026-12-30T19:15:50Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T21:42:08Z"
   },
   {
    "id": "2c9b677a09b93745",
@@ -6552,146 +6699,6 @@
    "published": "2026-12-30T18:52:51Z",
    "summary": "",
    "firstSeen": "2026-12-30T20:45:23Z"
-  },
-  {
-   "id": "4bceb1f7240f1801",
-   "kw": [
-    "spacex",
-    "musk",
-    "tesla"
-   ],
-   "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "published": "2026-12-30T18:50:59Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T20:45:23Z"
-  },
-  {
-   "id": "128f31116151c486",
-   "kw": [
-    "musk"
-   ],
-   "title": "イーロン・マスク の最新動向（65 ページ目）",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jY0NRZENKY0NFOXZma3pIb0MtaS1QOUExWEJiQmRFbnkydzBFOWJIcE4zdTlaaWNra3NScGZ0UC1kU2xYQlZzcW1ucDJoQ1l3bDdHYUhlNUp1b3VpNmQzTHJ0WQ?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "published": "2026-12-30T18:50:51Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T16:50:19Z"
-  },
-  {
-   "id": "79f7df5afe7aaa58",
-   "kw": [
-    "spacex",
-    "musk",
-    "tesla"
-   ],
-   "title": "Musk says he, not Anthropic, cut off SpaceX, Tesla access to AI models (SPCX)",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1p6WGlIdERjY3VJbVRwR0NBQ3VjcWxTTVV0TjhIS2lDZmVGd2RuejY4dFVfSy01LWtjMFo2MUNMdzRicHFKQTVfNkgxZUt3LUE1YmxLVC1YWG81Rm52cDZKZ21URC1weWRlSnhENWZNaG1yc3lpQlJ3UHM4UVRRY0tfUGZCQVJnV2hVTmlJX1d5OFBxUHMxcEtVU2RiM2EzSGltTVNXWDY?oc=5",
-   "source": "Seeking Alpha",
-   "lang": "en",
-   "published": "2026-12-30T18:50:24Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T20:45:23Z"
-  },
-  {
-   "id": "0da2ccfeb115d433",
-   "kw": [
-    "tesla",
-    "musk"
-   ],
-   "title": "Musk reveals long-term Tesla deal with Anthropic after report that SpaceX secretly used Claude to train Grok",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWd1UUhGY2E5R3Y5WlhtN01VQzVzTEYxZ2tqZXNyZ0gzQnJIV3dmcE12b0ZNakpnZWthREhiSXJjUHQzWWFXQVhucU9rcTZTNld5emNSOGxSMl9KZVU1R1ZFLWNnQks0T19KcmdEQ0pVY2JTb2xCZ1FzNVJWUHFMNzlwT3lTWVlGVkwzMF9Eci11alp6ZDI0SUo2aHF2dmdmRFphdmtlQkptQk1BaE9ucTI3VWhSUUJOeVNTQzNWVnJsTF9VSHRuZFFR?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "lang": "en",
-   "published": "2026-12-30T18:50:20Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T22:42:37Z"
-  },
-  {
-   "id": "862bbf4b0425e3f5",
-   "kw": [
-    "tesla",
-    "musk"
-   ],
-   "title": "Elon Musk says Tesla signed a 'long-term' agreement with Anthropic after a brief dispute",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekFZOGpTVlFYaUx2VDJ2QVJIclRrLUEtM1h3bGlsUFdULTRpXzVvaThDUGYzZFVZaGpTeWFXb081cjA2SWRtTXNCTjJkRGZ6a3dzeU5kV0h0ZlpjNjdGaDBHUVlfaklfVHVLaFI5X19DUFFyeENGWDAzSGpyeGkzLWd5S2FsQVZJWExEck1YeDlkZ1owYnd6YXY3dUlBcDVxaFppMVV2SQ?oc=5",
-   "source": "Business Insider",
-   "lang": "en",
-   "published": "2026-12-30T18:48:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T18:52:01Z"
-  },
-  {
-   "id": "1d04ce0cd3a58bbd",
-   "kw": [
-    "tesla",
-    "spacex",
-    "musk"
-   ],
-   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
-   "source": "The New York Times",
-   "lang": "en",
-   "published": "2026-12-30T18:35:09Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T15:50:04Z"
-  },
-  {
-   "id": "d38a78d2fa2becb1",
-   "kw": [
-    "tesla",
-    "musk"
-   ],
-   "title": "Musk Slams NYT Report, Says Tesla Signed Long-Term Anthropic Deal",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUVdBSGZVMkQyeWphRU5tSHd6YjlsV3ZPOXVJNEtzaXRTanhCWFlYamQ2VG02Z2o5bEh2a3hOdlFEOFRGY1dlWWtkLTBrSWxWMks1NkNsX2hVSFpreGVVdlk1MjhORE9uODk1OUJGT2haVW5jUldjMjg4Wkpvbm5mYWQ1V0lHTjZHdTJKSExoSDdMUk1CV3gtQmFSWHg4Q1dyYUE?oc=5",
-   "source": "eletric-vehicles.com",
-   "lang": "en",
-   "published": "2026-12-30T18:34:53Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T18:52:01Z"
-  },
-  {
-   "id": "d9b734df5a2db2f8",
-   "kw": [
-    "tesla",
-    "musk"
-   ],
-   "title": "Musk Jabs Tesla FSD Critic Dan O’Dowd Amid Cybercab Widescale Rollout",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ1NORURweU9YYUFvbzVOTEF1aHkzY3Y5THBiaTYwU0FHNThGNzZ0WThzME0ya0FBTWlKc05ISGpOeTIyNWh6Q2o3bHhTaElTeE1sUFJsSVhaSWZjZnNmVG9vWjZFSm10UGJZQzBmcTZySFVzb0gxZk1WVWdybHEwcGxTQzVvUE91SmRxY0xWeEN4RGVpNVlWQzExVWc1cDlmQ0xmbktVbw?oc=5",
-   "source": "eletric-vehicles.com",
-   "lang": "en",
-   "published": "2026-12-30T18:34:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T18:52:01Z"
-  },
-  {
-   "id": "a92e840cf1436ffe",
-   "kw": [
-    "musk"
-   ],
-   "title": "How Elon Musk's Starlink Has Trump, Putin And Zelensky Playing For His Favour",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQm5xTW1FbTFkdk93RHVHbWlrYTkxdmVMOWpNUWswZVQ4Q09ObzJvNEs1dVFabHpyaUk3Ulh3X2U4Zl8ydjRkc1oxaWRXLUdyV0JBRUhlaGJwRW81eDFqbFAwQXNmMndVeWVDTTRDVThpbTJfM3hxWUpoaDgwZG1XY3h0ajhJRWNKamprcGljQlNDc1Z4TFBSX01UYnJKZDFLMzlfZlBtNm03Z2dhWnpzUkxZUk5SLUVFQTRIRkhmRW5OajJlQ3JRTGEyUnlRU0kxUUNCUnhNaE4wUdIB4gFBVV95cUxOUmQtcFBEd3Y4MDhNY1Y3S2pYeEc3RHE3VENMTTNBaGRzaFdHNm1HdE1oaGNzNC16Wkl5Y1h4bUJCWlVzaW1PTEgwR2o2WjNCRDVUVUVSdHFKQlI1NFVHeFdvR2JFTGZiZW9Sc0VCV3VpNXV4VmtwMEpnYVUxRkdNSHQyN0N0dDJ0dE9nNkR3aUVMWGQ5T3hrcVZ5d1BERjZlUUFvNGZQNjhJSmdJOEdWdmEtM2xFUTNnR3hqUFJYOHYxbTlsLUNqam1EUXNXQWVUNzRlQ1paODAwczIzMElZRkln?oc=5",
-   "source": "NDTV",
-   "lang": "en",
-   "published": "2026-12-30T18:30:04Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T18:52:01Z"
-  },
-  {
-   "id": "d73e15cf7d8244de",
-   "kw": [
-    "musk"
-   ],
-   "title": "イーロン・マスク の最新動向（159 ページ目）",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tbEJwYzdaWGxieDk1aDU2RnhLVGxqZ1BCNVVuc2hxeFczWTE4MU5jQl9pdjU3YWdfcGw3NmRMYmV6VmRTQmhtX29IekJUQ2ZJbUMycUxOUm5BM1FZV01YNjlUdWU?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "published": "2026-12-30T18:26:28Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T21:42:08Z"
   }
  ]
 }
