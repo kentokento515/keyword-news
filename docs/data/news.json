@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-31T19:45:31Z",
- "errors": [],
+ "updated": "2026-12-31T20:41:16Z",
+ "errors": [
+  "Googleニュース[ja] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] イーロン・マスク: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] イーロン・マスク: HTTP Error 429: Too Many Requests"
+ ],
  "articles": [
+  {
+   "id": "dcec5889441186a8",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+   "link": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
+   "source": "Teslarati",
+   "lang": "en",
+   "published": "2026-12-31T20:21:17Z",
+   "summary": "Tesla’s new Tap to Go feature that was introduced with the Full Self-Driving v15.2 update solved what was previously my biggest complaint about the suite. I’ve had my Tesla for about a year and a half now, I’ve subscrib…",
+   "firstSeen": "2026-12-31T20:41:16Z"
+  },
   {
    "id": "52eaef075cc72e7f",
    "kw": [
@@ -587,7 +607,7 @@
    "source": "Teslarati",
    "lang": "en",
    "published": "2026-12-31T17:03:05Z",
-   "summary": "",
+   "summary": "Tesla unveiled Optimus Gen 3 running autonomously on onboard cameras and compute without any teleoperation. The post Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps appeared first on TES…",
    "firstSeen": "2026-12-31T17:46:46Z"
   },
   {
@@ -6151,19 +6171,6 @@
    "published": "2026-12-30T22:34:52Z",
    "summary": "",
    "firstSeen": "2026-12-30T22:42:37Z"
-  },
-  {
-   "id": "5e160f129e81e37a",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla FSD Hits Speed Bump in Austria Despite EU Approval",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNczVGV0NoRjZCNXRyVjhUbS15RVFzLWdSRXJJdkp6MkZYZF82dmhRakE5d2x1ejBkVnNJWHVPRVhjLVNZblF2dU0tam40TWQwNk9KZHY1V1g5UU0ySk5UT18tZXZOMmk2RVJuSE9ZM3pqSF9RczM2RUlwTEdONFBhRUVoLUlYN0hsbndPLWxUV2lwdmtkdGJfLWxsZw?oc=5",
-   "source": "Not a Tesla App",
-   "lang": "en",
-   "published": "2026-12-30T22:33:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-30T23:38:39Z"
   },
   {
    "id": "6dcf5c872a219ecf",
