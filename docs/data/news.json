@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T21:37:34Z",
- "errors": [],
+ "updated": "2027-01-01T22:38:41Z",
+ "errors": [
+  "Googleニュース[ja] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] テスラ: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] SpaceX: HTTP Error 503: Service Unavailable",
+  "Googleニュース[ja] イーロン・マスク: HTTP Error 503: Service Unavailable",
+  "Googleニュース[en] イーロン・マスク: HTTP Error 503: Service Unavailable",
+  "sorae: HTTP Error 403: Forbidden"
+ ],
  "articles": [
   {
    "id": "7d545ea29c9a1c3b",
@@ -168,7 +176,7 @@
    "source": "Teslarati",
    "lang": "en",
    "published": "2027-01-01T20:08:23Z",
-   "summary": "",
+   "summary": "Tesla seat patent shows wiring built into the frame to save manufacturing time and cost The post Tesla seat patent reveals a quieter way to build cars faster appeared first on TESLARATI .",
    "firstSeen": "2027-01-01T20:40:16Z"
   },
   {
@@ -4807,7 +4815,7 @@
    "source": "Teslarati",
    "lang": "en",
    "published": "2026-12-31T23:00:50Z",
-   "summary": "",
+   "summary": "Tesla unveiled Optimus Gen 3 running autonomously on onboard cameras and compute without any teleoperation. The post Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps appeared first on TES…",
    "firstSeen": "2027-01-01T16:47:03Z"
   },
   {
