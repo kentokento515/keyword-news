@@ -1,7 +1,99 @@
 {
- "updated": "2027-01-02T05:43:56Z",
+ "updated": "2027-01-02T06:54:36Z",
  "errors": [],
  "articles": [
+  {
+   "id": "2443e21fb1886b3e",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX Proposes 605-Satellite Network for Moon",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkdxa0pnSXNQZEh3U2Q5RlNpS1pUWk9tQkx6ZU96YTV2S2RwVF84TGJUWVlLSmc4LXpBRDJ5R2F0NDJvaGdCMU9BbWhBcnF3TUw3ZnhmQkUtRnUwSThHQi03blRwTXNIZmR1T1dfcnd6YUZxa204bndWaWh4eFRpMWlPaVUwTWx0c1h3ZzFUZWd5Q3o0Y3liQTFvQ3BCd0dwR042UkFzS2ZBeGl0a3lkYQ?oc=5",
+   "source": "New India Abroad",
+   "lang": "en",
+   "published": "2027-01-02T06:49:40Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
+   "id": "4876a1ea4e4b79a8",
+   "kw": [
+    "tesla",
+    "musk"
+   ],
+   "title": "イーロン・マスク氏がオプティマス・ジェネレーション3を披露：印象的な性能だが、疑わしい欠陥も明らかになった。",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd3NSeVhxZEhOY3BzaWdFaFNOQjZ4aW8zMlhKcWxQSTVJYU1LZFVoWEllMDFMOFhrOGcyNHl4NGJ4Q1NhcGIxTWpETVByTzhxeERXMlJBSlpBc2MxVVI4LUFuX1FkM0F3SlhxaVFpSDl1Z25FalNrMXl2MkxFLWpTaF80NEpZLUJzRDRyd0pBMjZ2OFRqZkZ6YnFVUjBDMVFFZE9F?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "published": "2027-01-02T06:47:49Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
+   "id": "90a718937a331387",
+   "kw": [
+    "tesla"
+   ],
+   "title": "テスラはベトナム近郊で自動運転車のテストを行っており、正式な発売日を待っている。",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzc2SlZranp0bHZlcnRPUFhmZE56eUYyLTNvVUtvSFZMX3VGb2lkZHNlcTBtRkRVZGVYSGtITjZPZi1NaXo2aEtNTGwyUVBITnpzMFQyZ0hoQ2ZVTlY5N01iVjkwM09LeGR4bGVmUW5maklfN3JOSFJpUEhnOXZ4Mzk1NzVZNmdYZHQxMXExRko4dThEd05PcmxMaF8zQQ?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "published": "2027-01-02T06:27:52Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
+   "id": "584eb60ab8f05730",
+   "kw": [
+    "musk"
+   ],
+   "title": "世界長者番付、マスク氏1位…ジェンスン・フアン氏16位、李在鎔氏95位（朝鮮日報日本語版）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RRUlrSUhTRFVReW5mNDUxZFE1Q1YzVzJfZ2VXblJjNC16SFJkdkdqbVdFQ2QtZGpoZTB6elR5MlpObGJtZEVfWlpDOUlFckxXamh5ZGdUS3E4VVdWMlVSMkpYYUd4cHRwbzFXQkp2ZWt4eGs4b1pFdkxBTXNpMkE?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "published": "2027-01-02T06:05:00Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
+   "id": "47798eb350d460e0",
+   "kw": [
+    "spacex"
+   ],
+   "title": "スペースX、605基の月通信網「ルナリンク」申請 測位や撮像も狙う基盤構想",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TeTFKY1JSaFJXTlpEU3N6dmJaZElOM1hiN2xZVVl4S1VFc2ZIOUUzd05sU3c4SkVEbDhWak1JRzBvOFUyMFYtZUR3cDZzUWJ3Uk9B?oc=5",
+   "source": "東京報道新聞",
+   "lang": "ja",
+   "published": "2027-01-02T06:04:36Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
+   "id": "209d1a88a377d663",
+   "kw": [
+    "musk"
+   ],
+   "title": "The First Trillionaire Admits His Mistakes. Washington Never Does",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRDB5Y0VJXzhyd09ZV0hHOElzdVNhWHBDQU1ONlNlRXpjSFJqU21JLUpqZkp0czZONVAzMDQ4XzZzM1NRMVN4ekQ2bi10YVFycTVMcVRlQ2J2UF81NGlrbU0yR0tLUmQyYVU4V1pzQ0dfMmw5QWNQVmE5R2JJVXFMb2NQektZaFk?oc=5",
+   "source": "RealClearMarkets",
+   "lang": "en",
+   "published": "2027-01-02T05:59:14Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
+   "id": "631054a5174ab5fd",
+   "kw": [
+    "musk"
+   ],
+   "title": "Elon Musk misses deadline for AI generated version of The Odyssey",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNblprT3B3S09YcHpOREZTckZwSGgtdWRQWUpMWW1ZRUVYcWMyRkpXX1dKb3I2VFlHTVdpLTBuVi0xS2lnUENja3NDMkFQXzZIcEIzeHprS3dFYml1THNOY3Z6TVpmTG83Z2c0LWRPTmR3TXY4TU0wanc1RFJsQzFuMWlUSVFfSzRXTHZNZEl2V2dIRnlPczJGWFdxTXZxTzFTSllUZA?oc=5",
+   "source": "Indian Television Dot Com",
+   "lang": "en",
+   "published": "2027-01-02T05:56:51Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
   {
    "id": "9a2436acf65d20f2",
    "kw": [
@@ -44,7 +136,8 @@
   {
    "id": "c958a6f22436ccd3",
    "kw": [
-    "spacex"
+    "spacex",
+    "musk"
    ],
    "title": "SpaceX Accused of Training Grok on Claude Outputs as Musk Pushes Back",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MMzVLTk1CVnJaZnQtLVl2aEI0dkU1SWVJUDM0cVRRRHJuTDVaMzJqVE0xZnJFdTMwSXZReFZGQnVIMUVPX2dxRUVrY0swSGdKTmpJ?oc=5",
@@ -92,6 +185,19 @@
    "published": "2027-01-02T04:31:16Z",
    "summary": "",
    "firstSeen": "2027-01-02T04:48:14Z"
+  },
+  {
+   "id": "5429b26f24ccf8d0",
+   "kw": [
+    "musk"
+   ],
+   "title": "マスク氏、共和党と距離 巨額献金「愚かだった」",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53Sm14OG9EOVFUYlAtNkI4V3JEdms4NXh0dzZ2dkNpSTB6M1JiTzdlaTl3RFVDZEdDUkJtay15NEliTnd3UVBEMnRrTUFTYUtFZnJSVl9sYmRXZEhoRzRWSm1fZHM1M2xyRGFtZlhyWQ?oc=5",
+   "source": "山陽新聞",
+   "lang": "ja",
+   "published": "2027-01-02T04:27:38Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
   },
   {
    "id": "3b3d51317c8dcd77",
@@ -319,6 +425,19 @@
    "firstSeen": "2027-01-02T04:48:14Z"
   },
   {
+   "id": "b09fe68432402812",
+   "kw": [
+    "tesla"
+   ],
+   "title": "画像2 / 7＞テスラはなぜ日本で、まだ実装未定の「Cybercab」をお披露目したのか？ テスラジャパン社長が明かした理由とは",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zWk9fZUFEMUZTOXVPTGVlckRXbVFIRXNWTC1ubmtib3k2R1VnVG14WGlOb1JVWkU4R3V5Yzl5U1VLSVREVzNNMlZFcTVxeWdXYkZPUDFPaUMxMHBzdWp6clVQOHVmT0pCc0xYM0ZR?oc=5",
+   "source": "ウォーカープラス",
+   "lang": "ja",
+   "published": "2027-01-02T02:23:28Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
    "id": "bd4f21f330093555",
    "kw": [
     "tesla"
@@ -343,6 +462,19 @@
    "published": "2027-01-02T02:14:44Z",
    "summary": "",
    "firstSeen": "2027-01-02T02:48:52Z"
+  },
+  {
+   "id": "340665cd8f429ae2",
+   "kw": [
+    "tesla"
+   ],
+   "title": "テスラの第3世代ヒューマノイド「Optimus」が大きく進化 サッカー、自律動作、多指ハンド、失敗からのリカバリーを披露 3枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hY3hUcFhoZFZ2ZzNfY3ZjdXgyTTk1YV9NcDQxZVpzeUdzV2RIZFJxR04zVkhzRE5tdHNvclNjTzBxYmNEcnRTUWhlV01xRGQ3SmpsSmJuTHdBbExCMzN0N2hjbHVwakZwR3dVZXR6VHJMNWc?oc=5",
+   "source": "ロボスタ",
+   "lang": "ja",
+   "published": "2027-01-02T02:14:44Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
   },
   {
    "id": "ff259936e6f1dd3a",
@@ -395,6 +527,19 @@
    "published": "2027-01-02T01:22:57Z",
    "summary": "",
    "firstSeen": "2027-01-02T01:56:32Z"
+  },
+  {
+   "id": "992fb61187e708e5",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Cybertruck crashes into Green Lake in Seattle",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXl3WGJuLWFHWllfa3dvY2xJallBajVvLTNWV1pjQW1aUm9vc2FPcm03dHBCSTVyU1ZTN1N0UVRsWmt3LWdzNnVRbldLLVRoQVZtUUczcTNSTXNHUWJsRUNCMW5lZ1UtYVptVm1NbkNOMzUyNFJfeDN6UUxETzVpdHRfbFd5anRqMEY2d2JnYXIzVnRaZE1heTA2Q2hnMnhZY0E?oc=5",
+   "source": "The Seattle Times",
+   "lang": "en",
+   "published": "2027-01-02T01:22:57Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
   },
   {
    "id": "a2f23b2251da85ef",
@@ -1182,6 +1327,19 @@
    "published": "2027-01-01T20:07:43Z",
    "summary": "",
    "firstSeen": "2027-01-01T20:40:16Z"
+  },
+  {
+   "id": "1c3dd59c0a8de366",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFFONnY0WGFtMjFUOFhpTnBGd1JMNXNFQzl5Y1VmRUtUelRjUVZrYU9uMHU0VTh2Yl9FUlBOXzZtZ3k0YXk3N0xVMEk0aFVLbnk2cjJBLVZ0dm1DZkg?oc=5",
+   "source": "InsideEVs",
+   "lang": "en",
+   "published": "2027-01-01T20:06:24Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
   },
   {
    "id": "17fc4f3a157cfe35",
@@ -3373,6 +3531,19 @@
    "firstSeen": "2027-01-01T16:47:03Z"
   },
   {
+   "id": "c072dd284c94af0f",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYUVjQzhFa25iQXdYbC1XSHk2Z21tbWd3ZVAtY1RhdVFuMUt4dDVRUVRQZ1c4NzBqTGFIQncyNW1IUU9zR2lrRzVhTzcwVG9IaE84NGRJdFZ2ZkpmMUNIQlY4dFo?oc=5",
+   "source": "Barron's",
+   "lang": "en",
+   "published": "2027-01-01T11:51:48Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
    "id": "82bc06440d57d8e4",
    "kw": [
     "tesla"
@@ -3610,6 +3781,19 @@
    "firstSeen": "2027-01-01T11:43:41Z"
   },
   {
+   "id": "088e805f7cbcacdd",
+   "kw": [
+    "tesla"
+   ],
+   "title": "グラナイトシェアーズイールドブースト・テスラETF【TSYY】株価・チャート",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmdjJYSUw3Nmt0Z0VQa1V1QWdfb1daeWZ1dzRXTHJZNFR6ZFhPVGFMSHJmOTNBbW5ZODdBN3hsQ1RKVHVzaFp6aGJOYjJkVmxJNERuSFhvRk1mYUxD?oc=5",
+   "source": "Moomoo",
+   "lang": "ja",
+   "published": "2027-01-01T10:57:35Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
    "id": "d73d492cc4ad94ee",
    "kw": [
     "musk"
@@ -3842,6 +4026,19 @@
    "published": "2027-01-01T10:02:49Z",
    "summary": "",
    "firstSeen": "2027-01-01T10:48:45Z"
+  },
+  {
+   "id": "58b9ae948e3a4c98",
+   "kw": [
+    "musk"
+   ],
+   "title": "いくつ知っている？ スティーブ・ジョブズやイーロン・マスクら、テック界の先見者たちによる最も有名な名言10選",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kdlRndEJhem5XM3V3cVdiR1FlRWtQa3hXX3B2ZGd6dmxtY1hsS2NSbFJDRmlzRW8tR0U0QWFPY3R6OGkwaERvZUo0eGRNNVk2ZFNsdkthRUpfS0RDb20wMmhNUW80QUg5blE?oc=5",
+   "source": "Samsung Magazine",
+   "lang": "ja",
+   "published": "2027-01-01T10:02:16Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
   },
   {
    "id": "5d2c8f6fb028c5ba",
@@ -4908,19 +5105,6 @@
    "firstSeen": "2027-01-01T05:58:15Z"
   },
   {
-   "id": "58bb34d1192f0067",
-   "kw": [
-    "tesla"
-   ],
-   "title": "米テスラ７～９月期、５６％減益 ＡＩ投資重荷、ＥＶ販売は堅調",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2UTh2dzBoaC1EZU1LOC1mSW8ySExPODNRbGtHNUVzMzRYVWpnVGVORmdHQmtNcTRpYnowOE94NUdSbGNBbXZPX3dySm15ZTBtejFLZmpfclNROEJFcUVnLXZsa3pGQzA?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "published": "2027-01-01T05:33:45Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T13:56:57Z"
-  },
-  {
    "id": "3c874eda9f0f7a51",
    "kw": [
     "musk"
@@ -4932,58 +5116,6 @@
    "published": "2027-01-01T05:31:56Z",
    "summary": "",
    "firstSeen": "2027-01-01T21:37:34Z"
-  },
-  {
-   "id": "a6bf256adb604780",
-   "kw": [
-    "tesla"
-   ],
-   "title": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVBCcVhaSlRuNnVPeDVXYnltVGJwZ3I5MENmWVcwWHhpR2twT2FVTUNleW5hZFRzZTJjeDdrWm5RNzRiLUUtdTNWTVZ4Y3dsUlFhT2ROYmlyYlBXSF9KQWd5SGhOYUUtdzQ5bXdxZ1dIS0dpelJLcE1XWDhHWG1BcmFzUXNhRWM0Y3dicXBiRk01UQ?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "published": "2027-01-01T05:28:03Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T05:58:15Z"
-  },
-  {
-   "id": "1c6874195de6c453",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDVUekNoQllDU0ZtUEtueHVfYmc2QWlNbTdldXVFRTY1SHA0RmdCR0xwLWwxM1FDYnRDOXRmQzR0R1hkYnFyeHFJY0xma291ZVdxSnBIckZCSUJTVDFEOEJDVUR6dlkwQ05MYlNyQ3BXb3ZnbF9OZWVlSkVLZzhjNk9kYXFTdkY3dG80Y05ZdTlOVFpDeUYtRnpPQTlLMkRvY1dQZmVidkJYUzEwTzJac3N3WFdHTGJidDJBMFNLWdIBxAFBVV95cUxONTFsbWVBekRidF9WWkR4WGZXSlE1UWlHZGtLUUFzVjg2OTRBWFMyRlZiRmozTGxNc2VQejVvWHMxY2xnOVZ0aThsek5fWndxVDNvREdNMlBfS3lzOEJwcVhuTzZpWXF6LXRXYmJuS3lHMG4yN3dvREtqdTUtUTRRRll0eHdJcGlNSllJQWNOYk1kaHpkZVdQc3pabmZrdmxKYkxZNE0ycDNqVDVITkFxc2RJWWtWUWM5RXBOOFVhbWRjb0JO?oc=5",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "published": "2027-01-01T05:27:19Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T05:58:15Z"
-  },
-  {
-   "id": "605788ab6fa1da76",
-   "kw": [
-    "tesla"
-   ],
-   "title": "テスラは、顧客によるサイバーキャブの転売を禁止し、10億ベトナムドンを超える罰金を科すと警告した。",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0MwU3FjNmh0aFN4aWlwQW10QlphX1ZiejJkdmJsN0w1VmZDQ0QwUTlLTzJkc3M3bEtPRWVsMzRaLVoxampqTXRiXzVkMldIWV9zbmVITWdnOThiUWN3cUwtSHY0YnRfTGxwRXhhcmJCSzJCWTlwbVJrUkFYS2hRSzlHSnNvOVRYVDdQdg?oc=5",
-   "source": "Vietnam.vn",
-   "lang": "ja",
-   "published": "2027-01-01T05:16:10Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T11:43:41Z"
-  },
-  {
-   "id": "90f6f2b432dc5fa8",
-   "kw": [
-    "tesla"
-   ],
-   "title": "テスラOptimus Gen 3がサッカーを披露 ― フィジカルAIの実用化を左右する「失敗からの回復力」 – World News Daily",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9YX1hLckNTNmpySTJ2N1hyTWNmR003VXV4U2NaY094RkpVQXY4VllmVHRET19GYng5U19Z?oc=5",
-   "source": "Howl.Link",
-   "lang": "ja",
-   "published": "2027-01-01T05:14:14Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T11:43:41Z"
   },
   {
    "id": "514c5b4df666eb31",
@@ -5093,19 +5225,6 @@
    "firstSeen": "2027-01-01T05:00:07Z"
   },
   {
-   "id": "35626ff3c75f2a3b",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Gave Us a Video of Robots Playing Soccer and No Reason to Believe It’s Not Fake",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEREaVItTzBjN3BzYlFSYW1UQklqMEFrMzhUMlZtcGd1YnJHVzhHMmxvTjFFeE1rNHE3azZmdXpZaGVhR1FlWkljbHFjTXJlM2NHaG0tajVENlVwcEhCdkRobDl2Y0FONUVMWmNGMXlISi04d25jWHdaMFNtMUlUNWphVzk5RzYxbktWaFN5N3h2QXhlRDVIS3VIeFh4UVNYM08xanl6Q29aNlpxV0JHODNoZ1RWRDRLSXFIRWdTTGFWdw?oc=5",
-   "source": "Inc.com",
-   "lang": "en",
-   "published": "2027-01-01T04:51:26Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T05:00:07Z"
-  },
-  {
    "id": "eb04723659e71aef",
    "kw": [
     "musk"
@@ -5130,19 +5249,6 @@
    "published": "2027-01-01T04:41:25Z",
    "summary": "",
    "firstSeen": "2027-01-01T05:00:07Z"
-  },
-  {
-   "id": "3708403744fb9c70",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Was Supposed To Be Losing Europe. The Data Says Otherwise",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5UXlPRmFOX0ZScVZ3dzJiWWUxdWgtd1JwV01veXhTTk1DSnJ1dU5GX0ZZNmpKd2o5akxuRmJ6N0trckItSEV1T0RsRGNxUlVYZElUU3VHYTBNLVliVU0zLUxKUml4V2dyTzNQUmsxeXFsQQ?oc=5",
-   "source": "InsideEVs",
-   "lang": "en",
-   "published": "2027-01-01T04:32:28Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T09:50:51Z"
   },
   {
    "id": "f863715357364480",
@@ -6625,6 +6731,19 @@
    "firstSeen": "2026-12-31T21:39:09Z"
   },
   {
+   "id": "8f298ff095e95fb2",
+   "kw": [
+    "musk"
+   ],
+   "title": "Grok 5のベータを一部の利用者に開放、マスクが投稿 誰でも使える最新はGrok 4.7のまま",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IdkxIT2YyZmNQUG5YX3hMNVV4THcxc196dmxUdU5ORGxmVVVNZW43eC1UbjZHbnIzV3E4RURTQy04cjF6NGdXaEdEMjJwQVFHX3lxODBrRjhMRWdmbmk4?oc=5",
+   "source": "https://mediadogs.jp/",
+   "lang": "ja",
+   "published": "2026-12-31T19:41:20Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T06:54:36Z"
+  },
+  {
    "id": "478ab994b3f12bc1",
    "kw": [
     "spacex",
@@ -6639,20 +6758,6 @@
    "firstSeen": "2027-01-01T05:58:15Z"
   },
   {
-   "id": "bc1ba1006a0ee83b",
-   "kw": [
-    "tesla",
-    "musk"
-   ],
-   "title": "テスラ、Optimus Gen 3の自律サッカー映像を公開",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxV3NNTXpickxTTmRaOGN4RjZoMWZxVVFQcjN6ZTd5OW9nMzhNRTV4THR2dkZQTE45ak5vMFJ6aS0xTUluLWdGRkpqbGpKR2JVeG9iNDhzYw?oc=5",
-   "source": "X",
-   "lang": "ja",
-   "published": "2026-12-31T19:31:30Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T08:53:05Z"
-  },
-  {
    "id": "9f555f6391ed436b",
    "kw": [
     "spacex"
@@ -6664,19 +6769,6 @@
    "published": "2026-12-31T19:30:02Z",
    "summary": "",
    "firstSeen": "2026-12-31T19:45:31Z"
-  },
-  {
-   "id": "8af9eea34672aa01",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk’s X Sues Law Firm Over Twitter’s Blue Bird Logo",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEJzWGV0VE1rVmFKdFVYUDlxWE5uSlRDMFZBV09LMmZfME5IVTdsSVBoVFYySjhGX1pLdldhaW8wX0F0aVc0YkQ2LU1PQzhoN1RCckZRZFZpVXoxcTFtQnJDcFhhOUxROEg4QU5peGh4X3NoQi1CdTJuM2diWVRibUtscUluNDlE?oc=5",
-   "source": "Law Commentary",
-   "lang": "en",
-   "published": "2026-12-31T19:28:00Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T22:40:24Z"
   },
   {
    "id": "1c03508d48e2f97a",
@@ -6718,19 +6810,6 @@
    "firstSeen": "2027-01-02T04:48:14Z"
   },
   {
-   "id": "370a6add889b50c6",
-   "kw": [
-    "musk"
-   ],
-   "title": "Elon Musk Is Giving 2 Free SpaceX Shares to Millions of Kids. Here’s How Much It Dilutes SPCX Shareholders.",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DOThJUmF6blNSb202OWtldmVtWjZDM2M5d29UTldNX1FBZ3BKcEJwdFFxTDdLdGNnVmRCbG14aXdFeV9xd2NRTnQ3QVZyZFpKS25mZzhqbVo?oc=5",
-   "source": "Webull",
-   "lang": "en",
-   "published": "2026-12-31T19:01:07Z",
-   "summary": "",
-   "firstSeen": "2027-01-02T00:56:50Z"
-  },
-  {
    "id": "257ef01813a3f0fe",
    "kw": [
     "spacex",
@@ -6754,20 +6833,6 @@
    "source": "The Motley Fool",
    "lang": "en",
    "published": "2026-12-31T19:00:02Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T19:45:31Z"
-  },
-  {
-   "id": "7d7b6746a141891c",
-   "kw": [
-    "tesla",
-    "musk"
-   ],
-   "title": "'The Relationship With Anthropic Is Very Positive,' Says Elon Musk After Tesla Signed a Long-Term Deal. Tesla Stock Is Down 14% in 2026",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOekFIM2dSdXhHUm5rZVUzeUNwQk5OWnZGd2d1YTdnTnRsc1AzZi1JN2NDajFGeXVMcTljeGdYQzV4US1qODJSQjNHMGJOTE9uRU1lT2xUbi1hOHNyXzBHSkk2dGhyQ2VfNkdRYnk2V0g3cWx3RzFTV1ctdXlCV0ZaZzJKblFidGVJZmR5MVMtM3hkN01NRDNMWW9tN3Y2OVJUVXAwOEhXWmFYbGpwS25qbVUya25ZZ2V6bUV4dzAzWm42clZONzhJRVdUbUdXQ21uSkxFcEREN0tHUXREVE5GVmFmLVpLNnI0SjVMZkcyNkgzRnZGVGJQN244TU1RWGVjSTFtag?oc=5",
-   "source": "24/7 Wall St.",
-   "lang": "en",
-   "published": "2026-12-31T18:57:00Z",
    "summary": "",
    "firstSeen": "2026-12-31T19:45:31Z"
   },
@@ -6825,19 +6890,6 @@
    "published": "2026-12-31T18:37:00Z",
    "summary": "",
    "firstSeen": "2027-01-01T01:03:23Z"
-  },
-  {
-   "id": "ddc51702e548da87",
-   "kw": [
-    "musk"
-   ],
-   "title": "Report: Russia threatened Musk with attacks on Starlink satellites",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1JlbmZuZjJtUmZmZnNubGN0Y3VYclNHLUxmck9TcS05TGJtUXBYdGZMeU5JdjFhSExudTRpQzlDWUIzdGd6TjNsSnpVckZORUpUU3VmU3NUeV9EOVpfRThJYUNJenZrOXU1elpENS15b3hqX1VRRHRsNHpPQ05TclVPRlV1WkFyVW1pNWpTZlVRT2NnODUxdGdPS3FjankzTkE?oc=5",
-   "source": "dukagjini.com",
-   "lang": "en",
-   "published": "2026-12-31T18:36:40Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T18:47:32Z"
   },
   {
    "id": "814971e242c322d0",
@@ -7009,46 +7061,6 @@
    "published": "2026-12-31T17:12:26Z",
    "summary": "",
    "firstSeen": "2026-12-31T21:39:09Z"
-  },
-  {
-   "id": "09d9c2946715c939",
-   "kw": [
-    "spacex"
-   ],
-   "title": "スペースＸ、宇宙船回収に初成功 「スターシップ」完全再利用に道",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvdUVMWEM0YUVaSGdqRE40SlF2eDZLeC1CNVAtX19lOEZySnQ1U0N3em45RnhGajhudko2eVdRd0pFV1Y2MDZQVTJUYmxMSWdrLVRDVjJUZVkyOExQcDJaVDRLSlk1NDYtcDRCQU5CbHhTNTB1a1Z2ZWlqNEY?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "published": "2026-12-31T17:12:11Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T14:51:16Z"
-  },
-  {
-   "id": "1b375333481284c6",
-   "kw": [
-    "spacex"
-   ],
-   "title": "OpenAI targets 2027 IPO as SpaceX, Anthropic set record listings",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cTR1ZWRWN3ZfMHBhQnlzVm9SSUVfdWh3M1FSazZnTTV5MlJVcnI4ZjlpSlUtemMya1I4X0VsUldTSlpWc0taWXctX2RDU2xOanh1cXRvcEhpQ00?oc=5",
-   "source": "Fox Business",
-   "lang": "en",
-   "published": "2026-12-31T17:04:18Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T17:46:46Z"
-  },
-  {
-   "id": "75fc13ed2739a048",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "Elon Musk gives 9.2 million children $300 in SpaceX shares: These other companies are also joining the pot",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPY1BhQ0duS01acG5CZ3cxaE9JN3ctZmxwYi1HTDhXenlSMUFlNkU5WmRvbG1FbG5GR0pLV3VfX1ZDSGZDNE52eVBfVndwYzJDZTFQeDJnaW1MT2phZ2NMX3dieWVaZGsyaTFldEVTWDhaUzFzNUE0aFBQY3hRcnZnNlhMNGdmT1oydXYwZ1gzNExNclQxNDNKbldiWW5zTzNxcFU3cnBIVFNPYlQ3bjBickVuVzBVYll6YXZBMnNiYnE1cXRIMVk5N0ptUVE0Y3BKX3p6RU80VVBsOC1iQi1vOS1pX3Bvcmkyem1pN19iQ1pxM2w1Y0pFNm9IMDlnYlpjV25ackk2S1NOQnpvUXRFV1VyZHdJSDZIS0pER3hTcEdTOTJRajdjM21Gc0tkQ1Q1YmFwMldR0gG7AkFVX3lxTE51cU4wem1mWExoRWxFdjVPYURuMTZTdFhpYUR6Z1JuSHZ5VTVXczV1MUphYkZjOWJkaGt1R1lneW40LTZDS1dXZEZqNXV1b1Q5V2tMaTVPWWpnTjBMNmhfVGozeHdXenNjMlRwNzRERVBfQjdvX2FjVHlrUHR1bUdrVXFpcWlwbkhIWFJOVmtqUVBFLXdLRE1RSjZ4X1p5NUxVOHFDaXpBbmtLcDRFb0x0TXF5UGdVSWtSdkRYT3FkSGJibmcySThWVjVEMWtQVlBpdU55YTJBUHJxYTY1ZFFnM2l6WlVDR1BwNGV6ZTgzbHVlSTVWY0U3bXJOV0tYVDMxUXZTVFllS0dHUnl3SFN3ZVFxbmlzZkZzbzhWaVdBRFBzakFFT2RfNE80MXZ6M2hZVkVGOXg2RUk2RQ?oc=5",
-   "source": "The Economic Times",
-   "lang": "en",
-   "published": "2026-12-31T16:59:30Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T17:46:46Z"
   }
  ]
 }
