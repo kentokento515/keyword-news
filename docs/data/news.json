@@ -1,7 +1,73 @@
 {
- "updated": "2027-01-02T06:54:36Z",
+ "updated": "2027-01-02T07:54:30Z",
  "errors": [],
  "articles": [
+  {
+   "id": "25dc8176c26ecd2f",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBybHdqN0cyQVZyd3pwZFZVdVFtOExtNDZIUkYzckwwdWNZb3B0bDNULTZNUUpsclhFVkFSWVN5YzRMWTB6eE54RFZXdTFSYnVFNktBc2Q3SWdIMGl1dXVsa1hBX01yQQ?oc=5",
+   "source": "Teslarati",
+   "lang": "en",
+   "published": "2027-01-02T07:44:41Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
+  },
+  {
+   "id": "af5776bbf7b49fa2",
+   "kw": [
+    "tesla",
+    "musk"
+   ],
+   "title": "イーロン・マスクはいかにしてロケット技術をピックアップトラックに組み込んだのか。",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUDh6eHZhSVlYU1RUS1dWdGdnYVV3bjlCVGtrVERyTHRxaUlxQzI5aE9HcDhoUlhXcTc4c0d0OThvbFR5U2NqRWlLY3BuWlZOcWdoUXMzZ1F2cnNkLU5uRUJ5MHR1MnUwSjJXb0dYckdsZ3FrZmlueEdicmVqQVdKZHZLZw?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "published": "2027-01-02T07:44:16Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
+  },
+  {
+   "id": "dd9af2f6de1a5083",
+   "kw": [
+    "musk"
+   ],
+   "title": "Elon Musk’s Starlink Gets Nod For India Entry, Spectrum Allocation Remains Key Hurdle",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcV9TOEJ6bTFTZGJKVEMwU0YzM0EyVk5iYzVlNm5EaGdhR0lsc2pVWWg5bER1UWd6Q19JMGxGVWNJWVFLTHFINWx6NUVYdVU2VDYyUGxQUzNiT3puZ0x0U1E1TnE2Y3ZfTDE5VHU0WjZUUDhvN0ZiWXh6OGxkN1poQjlMbEZYdlpJTHNHa1Z0eU9uamZLcXNsckJpT3BhUHJFVWpaNVpTNFpsRVcyelFyRk85RmQ5NVItWHJJbXpNNHB1MVNRZWfSAcYBQVVfeXFMT3FfUzhCem0xU2RiSlRDMFNGMzNBMlZOYmM1ZTZuRGhnYUdJbHNqVVloOWxEdVFnekNfSTBsRlVjSVlRS0xxSDVsejVFWHVVNlQ2MlBsUFMzYk96bmdMdFNRNU5xNmN2X0wxOVR1NFo2VFA4bzdGYll4ejhsZDdaaEI5TGxGWHZaSUxzR2tWdHlPbmpmS3FzbHJCaU9wYVByRVVqWjVaUzRabEVXMnpRckZPOUZkOTVSLVhySW16TTRwdTFTUWVn?oc=5",
+   "source": "Pratidin Time",
+   "lang": "en",
+   "published": "2027-01-02T07:43:41Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
+  },
+  {
+   "id": "4cd830c34d70c054",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Optimus Gen 3 humanoid wants you to believe it's doing everything on its own this time",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOblh6MWpkM2FGSS0wZldEQUNsOHpCUnRZU2NoQ0FiWS05LVdmdEFXMnZpbTN6cXhUM01ub2EwOUIzRFdRclptUHA4WEstOUJZdi1FN1Q0eUxLU2k4LUxPdzJwY0FtaFdvT0F5VnNFblZDYWF2WHVCRlhVVkwwSEtVQkxJaHNTQzVjdDFudHIxTTlyMVc3RVRYQ2dfRWxBUzAtTGRKdWY4TUY1Q2FFaHpRcllWUlRPUjhaM0lMU240MnBQZ3JScEI0LQ?oc=5",
+   "source": "Digital Trends",
+   "lang": "en",
+   "published": "2027-01-02T07:33:38Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
+  },
+  {
+   "id": "967d3cb747e9a62e",
+   "kw": [
+    "musk"
+   ],
+   "title": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says — 'Scaling Laws' Are Back",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGpSdkNBLUxaUFdFMjI3dno2QVhSRWZ4R0NHTkNIdVExNF8xYkt1REUtTlc4dDdhUFJYTDlXT21jMXQwMzlDNW1weDFfQWlFRUNGWU9jV29pdmowX3FndWNkVW1IUk83cUdWRENZY1gyRnZGaktReWdJalY1RU1xWk9IUzdySzQ3a2VkSG5PS2g?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "published": "2027-01-02T07:09:32Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
+  },
   {
    "id": "2443e21fb1886b3e",
    "kw": [
@@ -477,6 +543,19 @@
    "firstSeen": "2027-01-02T06:54:36Z"
   },
   {
+   "id": "66360c4cb7cd9d31",
+   "kw": [
+    "tesla"
+   ],
+   "title": "テスラの第3世代ヒューマノイド「Optimus」が大きく進化 サッカー、自律動作、多指ハンド、失敗からのリカバリーを披露 7枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00M2VmR3FFUDZQYy1FUGw2dnRiUlROYm91Ri1pWnVFdHlOb3JvZ1d5ejliaHBkZXdGek85UXhIWjc5U3dGcmFuUDkybURVZzRHNEx5bHpTMGlNTmRJalFsWGhhZHBJemh5MDRJUU90WmhSMm8?oc=5",
+   "source": "ロボスタ",
+   "lang": "ja",
+   "published": "2027-01-02T02:14:44Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
+  },
+  {
    "id": "ff259936e6f1dd3a",
    "kw": [
     "spacex"
@@ -501,6 +580,19 @@
    "published": "2027-01-02T01:40:00Z",
    "summary": "",
    "firstSeen": "2027-01-02T01:56:32Z"
+  },
+  {
+   "id": "f6ad65d48d31340d",
+   "kw": [
+    "spacex"
+   ],
+   "title": "SpaceX data center in Cochise Co. faces 4 appeals",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTnJ3V0ZRaWVBdXZjdmhURS14R1UxbXowVnkxR2ozdThFZGRjS3VqajRwVDhXTVYxUWRfVTBGMDhPRzdVbVZNdUg4bHNTVkFqT3RJeTRmSlJjUVV4VHN1VzlfZnh6RFNubTh0R0hWV1Ffelk2MEhrU3c4elA1bnFZUHNrbENSb21Zb04yX0lJU2VGekNoSGVEdVZkaXFpdUllYmVhLW84WUNTeXc5ajFPMWlZeXplNGxWQjZuRHZiUWY5WWNhaUdkMmhQa0pzZXJ5X0lMMg?oc=5",
+   "source": "KVOA",
+   "lang": "en",
+   "published": "2027-01-02T01:37:27Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
   },
   {
    "id": "fee4f7917e2264e8",
@@ -777,6 +869,19 @@
    "published": "2027-01-01T23:53:26Z",
    "summary": "",
    "firstSeen": "2027-01-02T00:56:50Z"
+  },
+  {
+   "id": "c0b34af9dfd20f55",
+   "kw": [
+    "tesla"
+   ],
+   "title": "さと@テスラ (@sato_tesla) on X",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE00NGZkZzUwQ3dyMVlTcWZnYzFjNjA4eGFfR2lnbGZZQWtTVi1hd3ZRVmFyM0Q0YndtZ29v?oc=5",
+   "source": "Howl.link",
+   "lang": "ja",
+   "published": "2027-01-01T23:52:58Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
   },
   {
    "id": "26f74451f345884e",
@@ -1483,6 +1588,19 @@
    "published": "2027-01-01T19:05:46Z",
    "summary": "",
    "firstSeen": "2027-01-01T19:45:41Z"
+  },
+  {
+   "id": "1ed29ea43d65e2d5",
+   "kw": [
+    "spacex"
+   ],
+   "title": "Why Amazon Keeps Paying SpaceX to Launch Its Starlink Rival",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EbmpGR1BiS3Y5UjE3V3pTRm9JamZESEw0UGZDckFuTUVWNWtQRTNMa0JnT09pb09CY3VaVl9odDdRZ1VYOGxyemRuU0JsMk8xSEZVZ0p5MkotcUQ4RDNWYlEzc2xtTDcxZFV1MjUtSEFTXzVfM3c?oc=5",
+   "source": "Tesla North",
+   "lang": "en",
+   "published": "2027-01-01T19:05:46Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
   },
   {
    "id": "63c2fceb566e4ec8",
@@ -2612,6 +2730,19 @@
    "firstSeen": "2027-01-01T15:49:07Z"
   },
   {
+   "id": "3708403744fb9c70",
+   "kw": [
+    "tesla"
+   ],
+   "title": "Tesla Was Supposed To Be Losing Europe. The Data Says Otherwise",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5UXlPRmFOX0ZScVZ3dzJiWWUxdWgtd1JwV01veXhTTk1DSnJ1dU5GX0ZZNmpKd2o5akxuRmJ6N0trckItSEV1T0RsRGNxUlVYZElUU3VHYTBNLVliVU0zLUxKUml4V2dyTzNQUmsxeXFsQQ?oc=5",
+   "source": "InsideEVs",
+   "lang": "en",
+   "published": "2027-01-01T15:25:30Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
+  },
+  {
    "id": "cdd4ee3eed0ca6fd",
    "kw": [
     "tesla"
@@ -3212,6 +3343,19 @@
    "published": "2027-01-01T12:52:33Z",
    "summary": "",
    "firstSeen": "2027-01-01T12:53:51Z"
+  },
+  {
+   "id": "d8070c2e08252cc3",
+   "kw": [
+    "tesla"
+   ],
+   "title": "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3aENobGJQYlZpWUdTR1FfaXdHSk1HU3REWUg1NDdXZnVyYXRKSlBzWkt5MjhESnZqVXoyc1Eyb1FlQi1yYmxxajRIejF4dC1y?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "published": "2027-01-01T12:41:35Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
   },
   {
    "id": "d41a7d7b92da5e9d",
@@ -4801,19 +4945,6 @@
    "firstSeen": "2027-01-01T07:12:26Z"
   },
   {
-   "id": "33b4bfe87ee71f7a",
-   "kw": [
-    "tesla"
-   ],
-   "title": "テスラ、人型ロボット第3世代公開 自律作業能力を強化",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUUQyNDZUWElCOGRabGF3RWZ1c3hVRXB2WDVyMDhDenExODZaS0VmZkRwX1VPMVhERTBZcUc0MzlDNVNfNlZlODBwSlNBeHlXYVd3TzVtbHdJVjU4YmlEN3dueHNlR212cEtUdmxnQ0ZOcDRPNnRteE1sVXl5dTN1UGNn0gGWAUFVX3lxTE5RUkJCTVhYdl9rZVFlMTJmci1nY1lza1BTaVJQc2Y0RXBUOHFaUEdWTkdyMFEwemRYaTRyRThoU1hHSE9TR1pOMzlHRDg5WGpGeFNGZ1NTcFNDVUt2VEdRWnlFcVdVTm5ablZ1aXU0YXplOXJJWnNOblVTN21MdUFHajNIT1RwNnpWV3lDTml4UGlQOWhwQQ?oc=5",
-   "source": "Chosunbiz",
-   "lang": "ja",
-   "published": "2027-01-01T06:37:00Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T09:50:51Z"
-  },
-  {
    "id": "99737cf5c1cd3448",
    "kw": [
     "spacex"
@@ -4866,19 +4997,6 @@
    "firstSeen": "2027-01-01T07:12:26Z"
   },
   {
-   "id": "b1c350259a2027ee",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla debuts new humanoid robots",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05QjNOZ3ZZTmlXendEN1NxOGl4eFVPakoxOEI1azJOZzZ2U1lIYkYyMHRsdnhYNGZ0bEdPdnVUYVZuN2JCQmw2RzhsbWJWcnlPTW9vTGhQXzQ1bGE30gFiQVVfeXFMT1RiNXhldEF1S081TzRzanpYbkZvRDcxb0N4cmlzX3NSVDNuS19hZl94anJEYTh5UXZkLUI5U3VFbWQzSFNJbmIzU1VCaUJLZVNjOWJvaW44eG1hNTBYeHQ2Z1E?oc=5",
-   "source": "FOX 11 Los Angeles",
-   "lang": "en",
-   "published": "2027-01-01T06:29:43Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T07:12:26Z"
-  },
-  {
    "id": "26093e62ac376667",
    "kw": [
     "musk"
@@ -4903,6 +5021,19 @@
    "published": "2027-01-01T06:24:52Z",
    "summary": "",
    "firstSeen": "2027-01-01T16:47:03Z"
+  },
+  {
+   "id": "928df3b346e6d1a4",
+   "kw": [
+    "spacex"
+   ],
+   "title": "スペースX株は本当に10倍のリターンを実現できるか？ウォール街は数兆ドルを見込むが、リスクも迫る",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BZl9CRDVGNmpXZTNyVkV5MmplZkpqLW9ON3gzdFNudVhjYmdkLXpfc3dmbnpwQTF0MVp2UUU2YlVxUjZEWTA2cTJDSG52SnVwbkJrSEhlb2NCU0FYcFBPMUhQRkxWZlpYWnVHLTNyWUZLZDZa?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "published": "2027-01-01T06:23:21Z",
+   "summary": "",
+   "firstSeen": "2027-01-02T07:54:30Z"
   },
   {
    "id": "53bd84bf8e0c3dd8",
@@ -4984,19 +5115,6 @@
    "firstSeen": "2027-01-01T08:53:05Z"
   },
   {
-   "id": "9bcc987b7aaf96b8",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Optimus Gen 3 Revealed in Autonomous Demo",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa1NYV0dXQTRjNFpoMGRNOVpYa3VQZjFwUV82R1BURm56TmtWWHY0WEtWSjBIQXFzTnFYZlAzRVg4azE3NnAwXzhJUzNIN2l0WS1nS29TVy1RUVhaUWlRZ1VwRGFVWEJid0xVWGE5VWRHdVN0ZE1HRXFjQ253SWZOVjd6Zw?oc=5",
-   "source": "remio",
-   "lang": "en",
-   "published": "2027-01-01T05:56:46Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T05:58:15Z"
-  },
-  {
    "id": "0a68bc7d0ebf5253",
    "kw": [
     "spacex"
@@ -5022,32 +5140,6 @@
    "published": "2027-01-01T05:51:19Z",
    "summary": "",
    "firstSeen": "2027-01-01T05:58:15Z"
-  },
-  {
-   "id": "2284287ee7e4f0ca",
-   "kw": [
-    "tesla"
-   ],
-   "title": "サッカーはするけれど、工場での仕事はいつ頃…ベールを脱いだテスラのオプティマス",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNUGpUYjh6dEQtZ0h4b1VwMG9YeTYxRFFzMFN1RkxlamM5T0ZiLTNfZlpSdnF4Q1AzRHNiVk9RbzBBalN4d2VIcTNPTjRlVWJIdXhhVzlaRS0?oc=5",
-   "source": "ja.edaily.co.kr",
-   "lang": "ja",
-   "published": "2027-01-01T05:45:17Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T08:53:05Z"
-  },
-  {
-   "id": "1d8cb091a46c791c",
-   "kw": [
-    "tesla"
-   ],
-   "title": "Tesla Finally Breaks Its 13-Month Sales Losing Streak in Europe",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
-   "source": "InsideEVs",
-   "lang": "en",
-   "published": "2027-01-01T05:41:29Z",
-   "summary": "",
-   "firstSeen": "2027-01-01T10:48:45Z"
   },
   {
    "id": "f84936851e345900",
@@ -6731,19 +6823,6 @@
    "firstSeen": "2026-12-31T21:39:09Z"
   },
   {
-   "id": "8f298ff095e95fb2",
-   "kw": [
-    "musk"
-   ],
-   "title": "Grok 5のベータを一部の利用者に開放、マスクが投稿 誰でも使える最新はGrok 4.7のまま",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IdkxIT2YyZmNQUG5YX3hMNVV4THcxc196dmxUdU5ORGxmVVVNZW43eC1UbjZHbnIzV3E4RURTQy04cjF6NGdXaEdEMjJwQVFHX3lxODBrRjhMRWdmbmk4?oc=5",
-   "source": "https://mediadogs.jp/",
-   "lang": "ja",
-   "published": "2026-12-31T19:41:20Z",
-   "summary": "",
-   "firstSeen": "2027-01-02T06:54:36Z"
-  },
-  {
    "id": "478ab994b3f12bc1",
    "kw": [
     "spacex",
@@ -7021,46 +7100,6 @@
    "published": "2026-12-31T17:30:25Z",
    "summary": "",
    "firstSeen": "2027-01-01T10:48:45Z"
-  },
-  {
-   "id": "91d8d61fd9686843",
-   "kw": [
-    "spacex",
-    "musk"
-   ],
-   "title": "Musk: “SpaceX Will Build a Civilization on the Moon.” Critics Say SpaceX Is Why the US Is Losing. Who’s Right?",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDRmaU55dmJTU0lBWXJLaXVab2UxdnVHX0E5Y25tS3FYVXl5LXNLMFF1VEUxbmpOVENwbnU2aDlCY01DNXJNUk1uTlVfa2FkT2g2Zk41M0NFYVlsUUhMNVBWaXhTOFpoWDV6SE90RUp6VDRXM1d0NWtiOVkwYUVsdHJwTTNrTGJ5LXdJdkFfTGFtTWZiQ2RRU2luNXRCOU1IMEE?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "published": "2026-12-31T17:12:45Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T18:47:32Z"
-  },
-  {
-   "id": "1d830f93074d7197",
-   "kw": [
-    "spacex"
-   ],
-   "title": "SpaceX Stock Slips Below Its First-Day Opening Price: What's Going On?",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORTgwRktsbGFpc0VTOEtiX1V6bmQ5Yk1EcEdKSjBPSlQxR1JXSzk1SmpvajFoVC0yYXFNdFk4VU1NcVBxYmh5Tl9HazBCaVIyYmwwT2FMNml4VzFWTTE2eDdWVTI1OFRMdUZNd2k5ck9hRi1vUjVmSVRrYmtGUHg4YVBsdDhsTGY4TWdjOGtFcG1YU1BOa1puMUs1TVhuR1ozbkRLTk1UR1dOMUM5bzIzM19VM2Z6Q3ZUbjhWMlZKMTBDWUJfVHJ3?oc=5",
-   "source": "Benzinga",
-   "lang": "en",
-   "published": "2026-12-31T17:12:28Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T17:46:46Z"
-  },
-  {
-   "id": "47fc505450374aa5",
-   "kw": [
-    "spacex"
-   ],
-   "title": "Conservation groups ask Texas to open bidding on Boca Chica State Park as SpaceX seeks to buy it",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSWlYXzVXS2RXc01EY1NaMTZ3aE5kcmpoXzBBNUxKQ3Vod202WUI0bzl4SkRoaTBvcExiZ2lvd2NCZVBuRVBaakF4YS1OQWpRRXh2TldydVUwSjZXRHcwcWxPcEdXWWhRbDRpcjMtaFBfbXQ5di1SWHp3NW5ZWHVtVDUwRTF5RGU2WmZPT1ZoU29sLS1uSHVOeFlZSENIbmxqVmNxUEQtZHJld0liWWxJY09SU0JBeTNJcDNhTVd4RFhBU3UwbXBsLVh6dTRVUG1EbG9SODBn?oc=5",
-   "source": "Texas Public Radio | TPR",
-   "lang": "en",
-   "published": "2026-12-31T17:12:26Z",
-   "summary": "",
-   "firstSeen": "2026-12-31T21:39:09Z"
   }
  ]
 }
